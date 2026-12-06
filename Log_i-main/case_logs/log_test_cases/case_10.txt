@@ -1,0 +1,25 @@
+2026-11-19T11:00:00.100Z INFO  service=booking-app component=Startup traceId=- event=application_started message="Сервис бронирования запущен"
+2026-11-19T11:00:00.200Z INFO  service=booking-app component=Http traceId=j-001 event=request_started message="Запрошено бронирование" method="POST" path="/bookings"
+2026-11-19T11:00:00.230Z INFO  service=booking-db component=Transaction traceId=j-001 event=transaction_started message="Транзакция начата" txId="tx-01"
+2026-11-19T11:00:00.260Z INFO  service=booking-db component=LockManager traceId=j-001 event=lock_acquired message="Строка заблокирована" resource="room:42" mode="exclusive"
+2026-11-19T11:00:00.290Z INFO  service=booking-db component=Transaction traceId=j-001 event=transaction_committed message="Транзакция завершена" txId="tx-01"
+2026-11-19T11:00:00.310Z INFO  service=booking-app component=Http traceId=j-001 event=request_completed message="Бронирование создано" status=201
+2026-11-19T11:00:00.500Z WARN  service=booking-app component=Validation traceId=j-002 event=request_rejected message="Дата заезда не указана" status=400
+2026-11-19T11:00:00.700Z INFO  service=booking-db component=Transaction traceId=- event=transaction_started message="Начата транзакция фонового задания" txId="tx-77" owner="reconcile-worker"
+2026-11-19T11:00:00.730Z INFO  service=booking-db component=LockManager traceId=- event=lock_acquired message="Строка заблокирована" txId="tx-77" resource="room:42" mode="exclusive"
+2026-11-19T11:00:00.750Z INFO  service=reconcile-worker component=Job traceId=- event=batch_loaded message="Загружена порция записей" txId="tx-77" rows=20
+2026-11-19T11:00:01.000Z INFO  service=booking-app component=Http traceId=j-003 event=request_started message="Запрошено бронирование" method="POST" path="/bookings" roomId=42
+2026-11-19T11:00:01.030Z WARN  service=booking-db component=LockManager traceId=j-003 event=lock_wait message="Ожидание блокировки строки" resource="room:42" blockingTx="tx-77" timeoutMs=2000
+2026-11-19T11:00:01.100Z INFO  service=booking-app component=Http traceId=j-004 event=request_started message="Запрошено бронирование" method="POST" path="/bookings" roomId=43
+2026-11-19T11:00:01.140Z INFO  service=booking-db component=Transaction traceId=j-004 event=transaction_committed message="Транзакция завершена" txId="tx-04"
+2026-11-19T11:00:01.160Z INFO  service=booking-app component=Http traceId=j-004 event=request_completed message="Бронирование создано" status=201
+2026-11-19T11:00:01.800Z WARN  service=booking-db component=TransactionMonitor traceId=- event=transaction_state message="Транзакция открыта без активного запроса" txId="tx-77" state="idle in transaction" ageMs=1100
+2026-11-19T11:00:02.100Z INFO  service=booking-app component=DbPool traceId=- event=pool_state message="Состояние пула" active=1 idle=9 maxConnections=10
+2026-11-19T11:00:03.030Z ERROR service=booking-db component=LockManager traceId=j-003 event=lock_timeout message="Истекло время ожидания блокировки" resource="room:42" blockingTx="tx-77" sqlState="55P03"
+2026-11-19T11:00:03.050Z ERROR service=booking-app component=BookingService traceId=j-003 event=booking_failed message="Не удалось записать бронирование"
+2026-11-19T11:00:03.070Z ERROR service=booking-app component=Http traceId=j-003 event=request_completed message="Ошибка обработки запроса" status=500
+2026-11-19T11:00:03.200Z INFO  service=booking-db component=Transaction traceId=- event=transaction_rolled_back message="Фоновая транзакция отменена" txId="tx-77"
+2026-11-19T11:00:03.220Z INFO  service=booking-db component=LockManager traceId=- event=lock_released message="Блокировка снята" txId="tx-77" resource="room:42"
+2026-11-19T11:00:03.300Z INFO  service=booking-app component=Http traceId=j-005 event=request_started message="Запрошено бронирование" roomId=42 path="/bookings"
+2026-11-19T11:00:03.340Z INFO  service=booking-db component=Transaction traceId=j-005 event=transaction_committed message="Транзакция завершена" txId="tx-05"
+2026-11-19T11:00:03.360Z INFO  service=booking-app component=Http traceId=j-005 event=request_completed message="Бронирование создано" status=201

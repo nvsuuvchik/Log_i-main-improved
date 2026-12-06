@@ -1,0 +1,568 @@
+frontend | 2024-11-18T05:43:11Z home
+currencyservice | 2024-11-18T05:43:11Z Getting supported currencies...
+cartservice | 2024-11-18T05:43:11Z GetCartAsync called with userId=49eac425-0b6d-4e41-b8ac-4be1a27aeb58
+currencyservice | 2024-11-18T05:43:11Z conversion request successful
+currencyservice | 2024-11-18T05:43:11Z conversion request successful
+currencyservice | 2024-11-18T05:43:11Z conversion request successful
+currencyservice | 2024-11-18T05:43:11Z conversion request successful
+currencyservice | 2024-11-18T05:43:11Z conversion request successful
+currencyservice | 2024-11-18T05:43:11Z conversion request successful
+currencyservice | 2024-11-18T05:43:11Z conversion request successful
+currencyservice | 2024-11-18T05:43:11Z conversion request successful
+currencyservice | 2024-11-18T05:43:11Z conversion request successful
+frontend | 2024-11-18T05:43:11Z ENV_PLATFORM is: aws
+adservice | 2024-11-18T05:43:11Z received ad request (context_words=[])
+frontend | 2024-11-18T05:43:11Z request complete
+frontend | 2024-11-18T05:43:12Z request started
+cartservice | 2024-11-18T05:43:12Z GetCartAsync called with userId=65f4eef7-6576-4be2-805b-c27cafa8ee53
+cartservice | 2024-11-18T05:43:12Z GetCartAsync called with userId=adf41e5f-12f6-4c40-88a0-a1bcf421e416
+recommendationservice | 2024-11-18T05:43:12Z [Recv ListRecommendations] product_ids=['LS4PSXUNUM', '6E92ZMYYFZ', 'OLJCESPC7Z', 'L9ECAV7KIM', '0PUK6V6EV0']
+cartservice | 2024-11-18T05:43:12Z GetCartAsync called with userId=fd2169a6-17e7-4d0e-9b57-1a8b67c1ae1a
+frontend | 2024-11-18T05:43:12Z request started
+cartservice | 2024-11-18T05:43:12Z GetCartAsync called with userId=c216dec4-2181-4773-8cc5-aa587ee59fcc
+frontend | 2024-11-18T05:43:12Z request started
+cartservice | 2024-11-18T05:43:12Z GetCartAsync called with userId=acc735c5-72d0-48e6-b237-46a63eac4c4d
+cartservice | 2024-11-18T05:43:12Z GetCartAsync called with userId=58e83383-a5c9-4a61-9291-cb65bc2a888b
+shippingservice | 2024-11-18T05:43:12Z [GetQuote] received request
+cartservice | 2024-11-18T05:43:12Z GetCartAsync called with userId=e68474c6-7c27-4a5d-9e2c-d5e430b87e55
+frontend | 2024-11-18T05:43:12Z request started
+cartservice | 2024-11-18T05:43:12Z AddItemAsync called with userId=e68474c6-7c27-4a5d-9e2c-d5e430b87e55, productId=LS4PSXUNUM, quantity=7
+cartservice | 2024-11-18T05:43:12Z GetCartAsync called with userId=e68474c6-7c27-4a5d-9e2c-d5e430b87e55
+currencyservice | 2024-11-18T05:43:12Z conversion request successful
+cartservice | 2024-11-18T05:43:13Z GetCartAsync called with userId=82f11995-8adf-4db5-b1c6-416954168927
+currencyservice | 2024-11-18T05:43:13Z conversion request successful
+frontend | 2024-11-18T05:43:13Z serving product page
+cartservice | 2024-11-18T05:43:13Z GetCartAsync called with userId=33421b66-55b6-413b-9ba9-3230c85c58dc
+cartservice | 2024-11-18T05:43:13Z GetCartAsync called with userId=0727db9d-83b9-44b7-acab-68a4f8f289c0
+adservice | 2024-11-18T05:43:13Z received ad request (context_words=[hair, beauty])
+cartservice | 2024-11-18T05:43:13Z GetCartAsync called with userId=f3509d43-91d9-45a0-a174-70f597a55fb4
+currencyservice | 2024-11-18T05:43:14Z Getting supported currencies...
+cartservice | 2024-11-18T05:43:14Z GetCartAsync called with userId=79b6fc41-70d8-42ea-9810-1ae877ff7add
+cartservice | 2024-11-18T05:43:14Z AddItemAsync called with userId=79b6fc41-70d8-42ea-9810-1ae877ff7add, productId=OLJCESPC7Z, quantity=1
+cartservice | 2024-11-18T05:43:14Z GetCartAsync called with userId=79b6fc41-70d8-42ea-9810-1ae877ff7add
+recommendationservice | 2024-11-18T05:43:14Z [Recv ListRecommendations] product_ids=['LS4PSXUNUM', 'L9ECAV7KIM', '0PUK6V6EV0', '9SIQT8TOJO', '6E92ZMYYFZ']
+cartservice | 2024-11-18T05:43:14Z GetCartAsync called with userId=79b6fc41-70d8-42ea-9810-1ae877ff7add
+currencyservice | 2024-11-18T05:43:14Z conversion request successful
+cartservice | 2024-11-18T05:43:14Z EmptyCartAsync called with userId=79b6fc41-70d8-42ea-9810-1ae877ff7add
+emailservice | 2024-11-18T05:43:14Z A request to send order confirmation email to woodariel@example.org has been received.
+cartservice | 2024-11-18T05:43:14Z GetCartAsync called with userId=cc66be0e-8e02-45b2-add1-49cd8f1b4b03
+shippingservice | 2024-11-18T05:43:14Z [GetQuote] completed request
+cartservice | 2024-11-18T05:43:14Z GetCartAsync called with userId=d4e28c38-1561-4a66-b120-02013f892c20
+frontend | 2024-11-18T05:43:14Z request complete
+cartservice | 2024-11-18T05:43:15Z GetCartAsync called with userId=418ce0b6-15a4-4228-a6cf-27e322509121
+cartservice | 2024-11-18T05:43:15Z GetCartAsync called with userId=0ae6d9b6-4e7f-4d38-a0eb-042389dcac30
+currencyservice | 2024-11-18T05:43:15Z conversion request successful
+frontend | 2024-11-18T05:43:15Z request complete
+cartservice | 2024-11-18T05:43:15Z GetCartAsync called with userId=33421b66-55b6-413b-9ba9-3230c85c58dc
+cartservice | 2024-11-18T05:43:15Z GetCartAsync called with userId=65f4eef7-6576-4be2-805b-c27cafa8ee53
+adservice | 2024-11-18T05:43:15Z received ad request (context_words=[clothing, tops])
+cartservice | 2024-11-18T05:43:16Z GetCartAsync called with userId=adf41e5f-12f6-4c40-88a0-a1bcf421e416
+currencyservice | 2024-11-18T05:43:16Z conversion request successful
+frontend | 2024-11-18T05:43:16Z request started
+cartservice | 2024-11-18T05:43:16Z GetCartAsync called with userId=c216dec4-2181-4773-8cc5-aa587ee59fcc
+cartservice | 2024-11-18T05:43:16Z GetCartAsync called with userId=0ae6d9b6-4e7f-4d38-a0eb-042389dcac30
+shippingservice | 2024-11-18T05:43:16Z [GetQuote] received request
+cartservice | 2024-11-18T05:43:17Z GetCartAsync called with userId=d4e28c38-1561-4a66-b120-02013f892c20
+frontend | 2024-11-18T05:43:17Z request complete
+cartservice | 2024-11-18T05:43:17Z GetCartAsync called with userId=49eac425-0b6d-4e41-b8ac-4be1a27aeb58
+cartservice | 2024-11-18T05:43:17Z GetCartAsync called with userId=f3509d43-91d9-45a0-a174-70f597a55fb4
+shippingservice | 2024-11-18T05:43:17Z [GetQuote] received request
+cartservice | 2024-11-18T05:43:17Z GetCartAsync called with userId=58e83383-a5c9-4a61-9291-cb65bc2a888b
+recommendationservice | 2024-11-18T05:43:17Z [Recv ListRecommendations] product_ids=['6E92ZMYYFZ', '9SIQT8TOJO', '2ZYFJ3GM2N', '0PUK6V6EV0', 'LS4PSXUNUM']
+cartservice | 2024-11-18T05:43:17Z GetCartAsync called with userId=e68474c6-7c27-4a5d-9e2c-d5e430b87e55
+currencyservice | 2024-11-18T05:43:17Z conversion request successful
+frontend | 2024-11-18T05:43:17Z serving product page
+cartservice | 2024-11-18T05:43:17Z GetCartAsync called with userId=736a09b5-665e-4823-8520-b8602b0bdbff
+cartservice | 2024-11-18T05:43:17Z GetCartAsync called with userId=acc735c5-72d0-48e6-b237-46a63eac4c4d
+adservice | 2024-11-18T05:43:17Z received ad request (context_words=[accessories])
+cartservice | 2024-11-18T05:43:17Z GetCartAsync called with userId=b63bea0e-d05f-4589-be71-8fef43557432
+currencyservice | 2024-11-18T05:43:18Z Getting supported currencies...
+cartservice | 2024-11-18T05:43:18Z GetCartAsync called with userId=adf41e5f-12f6-4c40-88a0-a1bcf421e416
+cartservice | 2024-11-18T05:43:18Z GetCartAsync called with userId=0727db9d-83b9-44b7-acab-68a4f8f289c0
+frontend | 2024-11-18T05:43:18Z request complete
+cartservice | 2024-11-18T05:43:18Z GetCartAsync called with userId=f3509d43-91d9-45a0-a174-70f597a55fb4
+cartservice | 2024-11-18T05:43:18Z GetCartAsync called with userId=5e004f2d-a61a-45b2-840d-6bfd47a2be43
+currencyservice | 2024-11-18T05:43:18Z conversion request successful
+cartservice | 2024-11-18T05:43:19Z GetCartAsync called with userId=e68474c6-7c27-4a5d-9e2c-d5e430b87e55
+currencyservice | 2024-11-18T05:43:19Z conversion request successful
+cartservice | 2024-11-18T05:43:19Z GetCartAsync called with userId=fd2169a6-17e7-4d0e-9b57-1a8b67c1ae1a
+currencyservice | 2024-11-18T05:43:19Z conversion request successful
+cartservice | 2024-11-18T05:43:19Z GetCartAsync called with userId=49eac425-0b6d-4e41-b8ac-4be1a27aeb58
+frontend | 2024-11-18T05:43:19Z request started
+cartservice | 2024-11-18T05:43:19Z GetCartAsync called with userId=adf41e5f-12f6-4c40-88a0-a1bcf421e416
+currencyservice | 2024-11-18T05:43:19Z conversion request successful
+cartservice | 2024-11-18T05:43:20Z GetCartAsync called with userId=f3509d43-91d9-45a0-a174-70f597a55fb4
+cartservice | 2024-11-18T05:43:20Z GetCartAsync called with userId=cc66be0e-8e02-45b2-add1-49cd8f1b4b03
+currencyservice | 2024-11-18T05:43:20Z conversion request successful
+cartservice | 2024-11-18T05:43:20Z GetCartAsync called with userId=d4e28c38-1561-4a66-b120-02013f892c20
+recommendationservice | 2024-11-18T05:43:20Z [Recv ListRecommendations] product_ids=['9SIQT8TOJO', 'OLJCESPC7Z', '6E92ZMYYFZ', '66VCHSJNUP', 'L9ECAV7KIM']
+currencyservice | 2024-11-18T05:43:20Z conversion request successful
+cartservice | 2024-11-18T05:43:21Z GetCartAsync called with userId=0ae6d9b6-4e7f-4d38-a0eb-042389dcac30
+adservice | 2024-11-18T05:43:21Z received ad request (context_words=[hair, beauty])
+cartservice | 2024-11-18T05:43:21Z GetCartAsync called with userId=5e004f2d-a61a-45b2-840d-6bfd47a2be43
+currencyservice | 2024-11-18T05:43:21Z Getting supported currencies...
+cartservice | 2024-11-18T05:43:21Z GetCartAsync called with userId=82f11995-8adf-4db5-b1c6-416954168927
+cartservice | 2024-11-18T05:43:21Z AddItemAsync called with userId=82f11995-8adf-4db5-b1c6-416954168927, productId=OLJCESPC7Z, quantity=4
+cartservice | 2024-11-18T05:43:21Z GetCartAsync called with userId=82f11995-8adf-4db5-b1c6-416954168927
+recommendationservice | 2024-11-18T05:43:21Z [Recv ListRecommendations] product_ids=['L9ECAV7KIM', '1YMWWN1N4O', '2ZYFJ3GM2N', '6E92ZMYYFZ', '0PUK6V6EV0']
+currencyservice | 2024-11-18T05:43:22Z Getting supported currencies...
+cartservice | 2024-11-18T05:43:22Z GetCartAsync called with userId=acc735c5-72d0-48e6-b237-46a63eac4c4d
+cartservice | 2024-11-18T05:43:22Z GetCartAsync called with userId=79b6fc41-70d8-42ea-9810-1ae877ff7add
+frontend | 2024-11-18T05:43:22Z request complete
+cartservice | 2024-11-18T05:43:22Z GetCartAsync called with userId=adf41e5f-12f6-4c40-88a0-a1bcf421e416
+cartservice | 2024-11-18T05:43:22Z GetCartAsync called with userId=736a09b5-665e-4823-8520-b8602b0bdbff
+currencyservice | 2024-11-18T05:43:22Z conversion request successful
+currencyservice | 2024-11-18T05:43:22Z conversion request successful
+frontend | 2024-11-18T05:43:22Z request complete
+cartservice | 2024-11-18T05:43:23Z GetCartAsync called with userId=c216dec4-2181-4773-8cc5-aa587ee59fcc
+frontend | 2024-11-18T05:43:23Z request complete
+cartservice | 2024-11-18T05:43:23Z GetCartAsync called with userId=65f4eef7-6576-4be2-805b-c27cafa8ee53
+cartservice | 2024-11-18T05:43:23Z GetCartAsync called with userId=d4e28c38-1561-4a66-b120-02013f892c20
+recommendationservice | 2024-11-18T05:43:23Z [Recv ListRecommendations] product_ids=['6E92ZMYYFZ', '66VCHSJNUP', '2ZYFJ3GM2N', '0PUK6V6EV0', '9SIQT8TOJO']
+cartservice | 2024-11-18T05:43:24Z GetCartAsync called with userId=82f11995-8adf-4db5-b1c6-416954168927
+recommendationservice | 2024-11-18T05:43:24Z [Recv ListRecommendations] product_ids=['OLJCESPC7Z', '9SIQT8TOJO', '6E92ZMYYFZ', 'LS4PSXUNUM', 'L9ECAV7KIM']
+cartservice | 2024-11-18T05:43:24Z info: Microsoft.Hosting.Lifetime[0]
+        Application is shutting down...
+frontend | 2024-11-18T05:43:24Z request error
+cartservice | 2024-11-18T05:43:25Z info: Microsoft.Hosting.Lifetime[14]
+        Now listening on: http://[::]:7070
+cartservice | 2024-11-18T05:43:25Z info: Microsoft.Hosting.Lifetime[0]
+        Application started. Press Ctrl+C to shut down.
+frontend | 2024-11-18T05:43:25Z setting currency
+frontend | 2024-11-18T05:43:25Z request started
+cartservice | 2024-11-18T05:43:25Z info: Microsoft.Hosting.Lifetime[0]
+        Hosting environment: Production
+cartservice | 2024-11-18T05:43:25Z info: Microsoft.Hosting.Lifetime[0]
+        Content root path: /app
+frontend | 2024-11-18T05:43:26Z request started
+cartservice | 2024-11-18T05:43:26Z GetCartAsync called with userId=cc66be0e-8e02-45b2-add1-49cd8f1b4b03
+cartservice | 2024-11-18T05:43:26Z GetCartAsync called with userId=33421b66-55b6-413b-9ba9-3230c85c58dc
+cartservice | 2024-11-18T05:43:26Z GetCartAsync called with userId=fd2169a6-17e7-4d0e-9b57-1a8b67c1ae1a
+cartservice | 2024-11-18T05:43:26Z GetCartAsync called with userId=0ae6d9b6-4e7f-4d38-a0eb-042389dcac30
+cartservice | 2024-11-18T05:43:26Z GetCartAsync called with userId=58e83383-a5c9-4a61-9291-cb65bc2a888b
+cartservice | 2024-11-18T05:43:26Z GetCartAsync called with userId=b63bea0e-d05f-4589-be71-8fef43557432
+cartservice | 2024-11-18T05:43:26Z GetCartAsync called with userId=adf41e5f-12f6-4c40-88a0-a1bcf421e416
+cartservice | 2024-11-18T05:43:26Z GetCartAsync called with userId=418ce0b6-15a4-4228-a6cf-27e322509121
+cartservice | 2024-11-18T05:43:27Z GetCartAsync called with userId=0727db9d-83b9-44b7-acab-68a4f8f289c0
+frontend | 2024-11-18T05:43:27Z serving product page
+cartservice | 2024-11-18T05:43:27Z GetCartAsync called with userId=e68474c6-7c27-4a5d-9e2c-d5e430b87e55
+cartservice | 2024-11-18T05:43:27Z GetCartAsync called with userId=79b6fc41-70d8-42ea-9810-1ae877ff7add
+currencyservice | 2024-11-18T05:43:28Z conversion request successful
+currencyservice | 2024-11-18T05:43:28Z conversion request successful
+adservice | 2024-11-18T05:43:28Z received ad request (context_words=[kitchen])
+frontend | 2024-11-18T05:43:28Z request complete
+cartservice | 2024-11-18T05:43:28Z AddItemAsync called with userId=0ae6d9b6-4e7f-4d38-a0eb-042389dcac30, productId=6E92ZMYYFZ, quantity=10000000000
+currencyservice | 2024-11-18T05:43:28Z conversion request successful
+currencyservice | 2024-11-18T05:43:28Z conversion request successful
+cartservice | 2024-11-18T05:43:28Z GetCartAsync called with userId=65f4eef7-6576-4be2-805b-c27cafa8ee53
+frontend | 2024-11-18T05:43:28Z request complete
+cartservice | 2024-11-18T05:43:28Z info: Grpc.AspNetCore.Server.ServerCallHandler[7]
+        Error status code 'FailedPrecondition' with detail 'Can't access cart storage. System.OverflowException: Value was either too large or too small for an Int32.
+           at System.Number.ThrowOverflowException[TInteger]()
+           at System.Number.ThrowOverflowOrFormatException[TChar,TInteger](ParsingStatus, ReadOnlySpan`1)
+           at System.Number.ParseBinaryInteger[TChar,TInteger](ReadOnlySpan`1, NumberStyles, NumberFormatInfo)
+           at System.Int32.Parse(ReadOnlySpan`1 s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s)
+           at cartservice.cartstore.RedisCartStore.AddItemAsync(String, String, String) in /app/cartstore/RedisCartStore.cs:line 54' raised.
+frontend | 2024-11-18T05:43:28Z request error
+cartservice | 2024-11-18T05:43:28Z GetCartAsync called with userId=5e004f2d-a61a-45b2-840d-6bfd47a2be43
+currencyservice | 2024-11-18T05:43:28Z Getting supported currencies...
+cartservice | 2024-11-18T05:43:28Z GetCartAsync called with userId=49eac425-0b6d-4e41-b8ac-4be1a27aeb58
+cartservice | 2024-11-18T05:43:28Z GetCartAsync called with userId=0ae6d9b6-4e7f-4d38-a0eb-042389dcac30
+shippingservice | 2024-11-18T05:43:28Z [GetQuote] received request
+cartservice | 2024-11-18T05:43:28Z EmptyCartAsync called with userId=0ae6d9b6-4e7f-4d38-a0eb-042389dcac30
+checkoutservice | 2024-11-18T05:43:28Z order confirmation email sent to "zscott@example.com"
+cartservice | 2024-11-18T05:43:28Z GetCartAsync called with userId=736a09b5-665e-4823-8520-b8602b0bdbff
+currencyservice | 2024-11-18T05:43:28Z Getting supported currencies...
+cartservice | 2024-11-18T05:43:28Z GetCartAsync called with userId=c216dec4-2181-4773-8cc5-aa587ee59fcc
+frontend | 2024-11-18T05:43:28Z request complete
+cartservice | 2024-11-18T05:43:29Z GetCartAsync called with userId=f3509d43-91d9-45a0-a174-70f597a55fb4
+cartservice | 2024-11-18T05:43:29Z GetCartAsync called with userId=82f11995-8adf-4db5-b1c6-416954168927
+currencyservice | 2024-11-18T05:43:29Z conversion request successful
+cartservice | 2024-11-18T05:43:30Z GetCartAsync called with userId=5e004f2d-a61a-45b2-840d-6bfd47a2be43
+currencyservice | 2024-11-18T05:43:30Z conversion request successful
+cartservice | 2024-11-18T05:43:30Z GetCartAsync called with userId=b63bea0e-d05f-4589-be71-8fef43557432
+cartservice | 2024-11-18T05:43:30Z AddItemAsync called with userId=b63bea0e-d05f-4589-be71-8fef43557432, productId=LS4PSXUNUM, quantity=10000000000
+cartservice | 2024-11-18T05:43:30Z info: Grpc.AspNetCore.Server.ServerCallHandler[7]
+        Error status code 'FailedPrecondition' with detail 'Can't access cart storage. System.OverflowException: Value was either too large or too small for an Int32.
+           at System.Number.ThrowOverflowException[TInteger]()
+           at System.Number.ThrowOverflowOrFormatException[TChar,TInteger](ParsingStatus, ReadOnlySpan`1)
+           at System.Number.ParseBinaryInteger[TChar,TInteger](ReadOnlySpan`1, NumberStyles, NumberFormatInfo)
+           at System.Int32.Parse(ReadOnlySpan`1 s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s)
+           at cartservice.cartstore.RedisCartStore.AddItemAsync(String, String, String) in /app/cartstore/RedisCartStore.cs:line 54' raised.
+frontend | 2024-11-18T05:43:30Z request error
+frontend | 2024-11-18T05:43:30Z request complete
+cartservice | 2024-11-18T05:43:30Z GetCartAsync called with userId=d4e28c38-1561-4a66-b120-02013f892c20
+cartservice | 2024-11-18T05:43:30Z AddItemAsync called with userId=d4e28c38-1561-4a66-b120-02013f892c20, productId=L9ECAV7KIM, quantity=10000000000
+cartservice | 2024-11-18T05:43:30Z info: Grpc.AspNetCore.Server.ServerCallHandler[7]
+        Error status code 'FailedPrecondition' with detail 'Can't access cart storage. System.OverflowException: Value was either too large or too small for an Int32.
+           at System.Number.ThrowOverflowException[TInteger]()
+           at System.Number.ThrowOverflowOrFormatException[TChar,TInteger](ParsingStatus, ReadOnlySpan`1)
+           at System.Number.ParseBinaryInteger[TChar,TInteger](ReadOnlySpan`1, NumberStyles, NumberFormatInfo)
+           at System.Int32.Parse(ReadOnlySpan`1 s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s)
+           at cartservice.cartstore.RedisCartStore.AddItemAsync(String, String, String) in /app/cartstore/RedisCartStore.cs:line 54' raised.
+frontend | 2024-11-18T05:43:30Z request error
+frontend | 2024-11-18T05:43:30Z request started
+cartservice | 2024-11-18T05:43:30Z GetCartAsync called with userId=d4e28c38-1561-4a66-b120-02013f892c20
+shippingservice | 2024-11-18T05:43:30Z [ShipOrder] received request
+cartservice | 2024-11-18T05:43:30Z EmptyCartAsync called with userId=d4e28c38-1561-4a66-b120-02013f892c20
+cartservice | 2024-11-18T05:43:31Z GetCartAsync called with userId=f3509d43-91d9-45a0-a174-70f597a55fb4
+currencyservice | 2024-11-18T05:43:31Z conversion request successful
+cartservice | 2024-11-18T05:43:31Z GetCartAsync called with userId=acc735c5-72d0-48e6-b237-46a63eac4c4d
+currencyservice | 2024-11-18T05:43:31Z conversion request successful
+frontend | 2024-11-18T05:43:31Z request started
+cartservice | 2024-11-18T05:43:31Z GetCartAsync called with userId=b63bea0e-d05f-4589-be71-8fef43557432
+cartservice | 2024-11-18T05:43:31Z AddItemAsync called with userId=b63bea0e-d05f-4589-be71-8fef43557432, productId=66VCHSJNUP, quantity=10000000000
+cartservice | 2024-11-18T05:43:31Z info: Grpc.AspNetCore.Server.ServerCallHandler[7]
+        Error status code 'FailedPrecondition' with detail 'Can't access cart storage. System.OverflowException: Value was either too large or too small for an Int32.
+           at System.Number.ThrowOverflowException[TInteger]()
+           at System.Number.ThrowOverflowOrFormatException[TChar,TInteger](ParsingStatus, ReadOnlySpan`1)
+           at System.Number.ParseBinaryInteger[TChar,TInteger](ReadOnlySpan`1, NumberStyles, NumberFormatInfo)
+           at System.Int32.Parse(ReadOnlySpan`1 s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s)
+           at cartservice.cartstore.RedisCartStore.AddItemAsync(String, String, String) in /app/cartstore/RedisCartStore.cs:line 58' raised.
+frontend | 2024-11-18T05:43:31Z request error
+frontend | 2024-11-18T05:43:32Z serving product page
+cartservice | 2024-11-18T05:43:32Z GetCartAsync called with userId=736a09b5-665e-4823-8520-b8602b0bdbff
+cartservice | 2024-11-18T05:43:32Z GetCartAsync called with userId=adf41e5f-12f6-4c40-88a0-a1bcf421e416
+adservice | 2024-11-18T05:43:32Z received ad request (context_words=[kitchen])
+cartservice | 2024-11-18T05:43:32Z GetCartAsync called with userId=cc66be0e-8e02-45b2-add1-49cd8f1b4b03
+frontend | 2024-11-18T05:43:32Z request complete
+cartservice | 2024-11-18T05:43:33Z GetCartAsync called with userId=acc735c5-72d0-48e6-b237-46a63eac4c4d
+cartservice | 2024-11-18T05:43:33Z AddItemAsync called with userId=acc735c5-72d0-48e6-b237-46a63eac4c4d, productId=OLJCESPC7Z, quantity=10000000000
+cartservice | 2024-11-18T05:43:33Z info: Grpc.AspNetCore.Server.ServerCallHandler[7]
+        Error status code 'FailedPrecondition' with detail 'Can't access cart storage. System.OverflowException: Value was either too large or too small for an Int32.
+           at System.Number.ThrowOverflowException[TInteger]()
+           at System.Number.ThrowOverflowOrFormatException[TChar,TInteger](ParsingStatus, ReadOnlySpan`1)
+           at System.Number.ParseBinaryInteger[TChar,TInteger](ReadOnlySpan`1, NumberStyles, NumberFormatInfo)
+           at System.Int32.Parse(ReadOnlySpan`1 s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s)
+           at cartservice.cartstore.RedisCartStore.AddItemAsync(String, String, String) in /app/cartstore/RedisCartStore.cs:line 54' raised.
+frontend | 2024-11-18T05:43:33Z request error
+frontend | 2024-11-18T05:43:33Z request started
+cartservice | 2024-11-18T05:43:33Z GetCartAsync called with userId=fd2169a6-17e7-4d0e-9b57-1a8b67c1ae1a
+currencyservice | 2024-11-18T05:43:33Z conversion request successful
+cartservice | 2024-11-18T05:43:34Z GetCartAsync called with userId=418ce0b6-15a4-4228-a6cf-27e322509121
+recommendationservice | 2024-11-18T05:43:34Z [Recv ListRecommendations] product_ids=['2ZYFJ3GM2N', 'LS4PSXUNUM', '9SIQT8TOJO', 'OLJCESPC7Z', 'L9ECAV7KIM']
+cartservice | 2024-11-18T05:43:34Z GetCartAsync called with userId=f3509d43-91d9-45a0-a174-70f597a55fb4
+frontend | 2024-11-18T05:43:34Z serving product page
+cartservice | 2024-11-18T05:43:34Z GetCartAsync called with userId=79b6fc41-70d8-42ea-9810-1ae877ff7add
+cartservice | 2024-11-18T05:43:34Z GetCartAsync called with userId=c216dec4-2181-4773-8cc5-aa587ee59fcc
+shippingservice | 2024-11-18T05:43:34Z [GetQuote] completed request
+cartservice | 2024-11-18T05:43:35Z GetCartAsync called with userId=58e83383-a5c9-4a61-9291-cb65bc2a888b
+adservice | 2024-11-18T05:43:35Z received ad request (context_words=[kitchen])
+cartservice | 2024-11-18T05:43:35Z GetCartAsync called with userId=33421b66-55b6-413b-9ba9-3230c85c58dc
+frontend | 2024-11-18T05:43:35Z request complete
+cartservice | 2024-11-18T05:43:35Z GetCartAsync called with userId=65f4eef7-6576-4be2-805b-c27cafa8ee53
+cartservice | 2024-11-18T05:43:36Z GetCartAsync called with userId=e68474c6-7c27-4a5d-9e2c-d5e430b87e55
+frontend | 2024-11-18T05:43:36Z request complete
+cartservice | 2024-11-18T05:43:37Z GetCartAsync called with userId=0727db9d-83b9-44b7-acab-68a4f8f289c0
+currencyservice | 2024-11-18T05:43:37Z conversion request successful
+cartservice | 2024-11-18T05:43:37Z GetCartAsync called with userId=82f11995-8adf-4db5-b1c6-416954168927
+currencyservice | 2024-11-18T05:43:37Z conversion request successful
+cartservice | 2024-11-18T05:43:37Z GetCartAsync called with userId=fd2169a6-17e7-4d0e-9b57-1a8b67c1ae1a
+frontend | 2024-11-18T05:43:37Z request started
+cartservice | 2024-11-18T05:43:37Z GetCartAsync called with userId=f3509d43-91d9-45a0-a174-70f597a55fb4
+cartservice | 2024-11-18T05:43:38Z GetCartAsync called with userId=49eac425-0b6d-4e41-b8ac-4be1a27aeb58
+shippingservice | 2024-11-18T05:43:38Z [GetQuote] received request
+cartservice | 2024-11-18T05:43:38Z GetCartAsync called with userId=0ae6d9b6-4e7f-4d38-a0eb-042389dcac30
+currencyservice | 2024-11-18T05:43:38Z conversion request successful
+frontend | 2024-11-18T05:43:38Z request complete
+cartservice | 2024-11-18T05:43:38Z GetCartAsync called with userId=82f11995-8adf-4db5-b1c6-416954168927
+currencyservice | 2024-11-18T05:43:38Z conversion request successful
+cartservice | 2024-11-18T05:43:39Z GetCartAsync called with userId=c216dec4-2181-4773-8cc5-aa587ee59fcc
+currencyservice | 2024-11-18T05:43:39Z Getting supported currencies...
+cartservice | 2024-11-18T05:43:39Z GetCartAsync called with userId=adf41e5f-12f6-4c40-88a0-a1bcf421e416
+cartservice | 2024-11-18T05:43:39Z AddItemAsync called with userId=adf41e5f-12f6-4c40-88a0-a1bcf421e416, productId=1YMWWN1N4O, quantity=10000000000
+cartservice | 2024-11-18T05:43:39Z info: Grpc.AspNetCore.Server.ServerCallHandler[7]
+        Error status code 'FailedPrecondition' with detail 'Can't access cart storage. System.OverflowException: Value was either too large or too small for an Int32.
+           at System.Number.ThrowOverflowException[TInteger]()
+           at System.Number.ThrowOverflowOrFormatException[TChar,TInteger](ParsingStatus, ReadOnlySpan`1)
+           at System.Number.ParseBinaryInteger[TChar,TInteger](ReadOnlySpan`1, NumberStyles, NumberFormatInfo)
+           at System.Int32.Parse(ReadOnlySpan`1 s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s)
+           at cartservice.cartstore.RedisCartStore.AddItemAsync(String, String, String) in /app/cartstore/RedisCartStore.cs:line 58' raised.
+frontend | 2024-11-18T05:43:39Z request error
+cartservice | 2024-11-18T05:43:39Z GetCartAsync called with userId=5e004f2d-a61a-45b2-840d-6bfd47a2be43
+currencyservice | 2024-11-18T05:43:39Z conversion request successful
+cartservice | 2024-11-18T05:43:40Z GetCartAsync called with userId=d4e28c38-1561-4a66-b120-02013f892c20
+frontend | 2024-11-18T05:43:40Z request complete
+cartservice | 2024-11-18T05:43:40Z GetCartAsync called with userId=e68474c6-7c27-4a5d-9e2c-d5e430b87e55
+currencyservice | 2024-11-18T05:43:40Z conversion request successful
+cartservice | 2024-11-18T05:43:40Z GetCartAsync called with userId=fd2169a6-17e7-4d0e-9b57-1a8b67c1ae1a
+currencyservice | 2024-11-18T05:43:40Z conversion request successful
+cartservice | 2024-11-18T05:43:40Z AddItemAsync called with userId=fd2169a6-17e7-4d0e-9b57-1a8b67c1ae1a, productId=LS4PSXUNUM, quantity=10000000000
+cartservice | 2024-11-18T05:43:40Z info: Grpc.AspNetCore.Server.ServerCallHandler[7]
+        Error status code 'FailedPrecondition' with detail 'Can't access cart storage. System.OverflowException: Value was either too large or too small for an Int32.
+           at System.Number.ThrowOverflowException[TInteger]()
+           at System.Number.ThrowOverflowOrFormatException[TChar,TInteger](ParsingStatus, ReadOnlySpan`1)
+           at System.Number.ParseBinaryInteger[TChar,TInteger](ReadOnlySpan`1, NumberStyles, NumberFormatInfo)
+           at System.Int32.Parse(ReadOnlySpan`1 s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s)
+           at cartservice.cartstore.RedisCartStore.AddItemAsync(String, String, String) in /app/cartstore/RedisCartStore.cs:line 54' raised.
+frontend | 2024-11-18T05:43:40Z request error
+cartservice | 2024-11-18T05:43:40Z GetCartAsync called with userId=acc735c5-72d0-48e6-b237-46a63eac4c4d
+shippingservice | 2024-11-18T05:43:40Z [GetQuote] received request
+cartservice | 2024-11-18T05:43:40Z GetCartAsync called with userId=736a09b5-665e-4823-8520-b8602b0bdbff
+frontend | 2024-11-18T05:43:41Z request started
+cartservice | 2024-11-18T05:43:41Z GetCartAsync called with userId=cc66be0e-8e02-45b2-add1-49cd8f1b4b03
+frontend | 2024-11-18T05:43:41Z home
+cartservice | 2024-11-18T05:43:41Z GetCartAsync called with userId=b63bea0e-d05f-4589-be71-8fef43557432
+frontend | 2024-11-18T05:43:41Z ENV_PLATFORM is: aws
+cartservice | 2024-11-18T05:43:41Z GetCartAsync called with userId=49eac425-0b6d-4e41-b8ac-4be1a27aeb58
+currencyservice | 2024-11-18T05:43:41Z conversion request successful
+frontend | 2024-11-18T05:43:41Z setting currency
+cartservice | 2024-11-18T05:43:41Z GetCartAsync called with userId=65f4eef7-6576-4be2-805b-c27cafa8ee53
+currencyservice | 2024-11-18T05:43:41Z conversion request successful
+cartservice | 2024-11-18T05:43:42Z GetCartAsync called with userId=58e83383-a5c9-4a61-9291-cb65bc2a888b
+adservice | 2024-11-18T05:43:42Z received ad request (context_words=[kitchen])
+cartservice | 2024-11-18T05:43:42Z AddItemAsync called with userId=58e83383-a5c9-4a61-9291-cb65bc2a888b, productId=6E92ZMYYFZ, quantity=10000000000
+cartservice | 2024-11-18T05:43:42Z info: Grpc.AspNetCore.Server.ServerCallHandler[7]
+        Error status code 'FailedPrecondition' with detail 'Can't access cart storage. System.OverflowException: Value was either too large or too small for an Int32.
+           at System.Number.ThrowOverflowException[TInteger]()
+           at System.Number.ThrowOverflowOrFormatException[TChar,TInteger](ParsingStatus, ReadOnlySpan`1)
+           at System.Number.ParseBinaryInteger[TChar,TInteger](ReadOnlySpan`1, NumberStyles, NumberFormatInfo)
+           at System.Int32.Parse(ReadOnlySpan`1 s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s)
+           at cartservice.cartstore.RedisCartStore.AddItemAsync(String, String, String) in /app/cartstore/RedisCartStore.cs:line 54' raised.
+frontend | 2024-11-18T05:43:42Z request error
+cartservice | 2024-11-18T05:43:42Z GetCartAsync called with userId=58e83383-a5c9-4a61-9291-cb65bc2a888b
+paymentservice | 2024-11-18T05:43:42Z PaymentService#Charge invoked with request {"amount":{"currency_code":"EUR","units":"7","nanos":952233525},"credit_card":{"credit_card_number":"4140715711770475","credit_card_cvv":265,"credit_card_expiration_year":2069,"credit_card_expiration_month":9}}
+cartservice | 2024-11-18T05:43:42Z EmptyCartAsync called with userId=58e83383-a5c9-4a61-9291-cb65bc2a888b
+frontend | 2024-11-18T05:43:42Z request started
+cartservice | 2024-11-18T05:43:42Z GetCartAsync called with userId=79b6fc41-70d8-42ea-9810-1ae877ff7add
+currencyservice | 2024-11-18T05:43:42Z conversion request successful
+cartservice | 2024-11-18T05:43:42Z GetCartAsync called with userId=33421b66-55b6-413b-9ba9-3230c85c58dc
+currencyservice | 2024-11-18T05:43:42Z conversion request successful
+frontend | 2024-11-18T05:43:42Z request started
+cartservice | 2024-11-18T05:43:42Z GetCartAsync called with userId=418ce0b6-15a4-4228-a6cf-27e322509121
+frontend | 2024-11-18T05:43:43Z serving product page
+cartservice | 2024-11-18T05:43:43Z GetCartAsync called with userId=0727db9d-83b9-44b7-acab-68a4f8f289c0
+cartservice | 2024-11-18T05:43:43Z AddItemAsync called with userId=0727db9d-83b9-44b7-acab-68a4f8f289c0, productId=LS4PSXUNUM, quantity=10000000000
+cartservice | 2024-11-18T05:43:43Z info: Grpc.AspNetCore.Server.ServerCallHandler[7]
+        Error status code 'FailedPrecondition' with detail 'Can't access cart storage. System.OverflowException: Value was either too large or too small for an Int32.
+           at System.Number.ThrowOverflowException[TInteger]()
+           at System.Number.ThrowOverflowOrFormatException[TChar,TInteger](ParsingStatus, ReadOnlySpan`1)
+           at System.Number.ParseBinaryInteger[TChar,TInteger](ReadOnlySpan`1, NumberStyles, NumberFormatInfo)
+           at System.Int32.Parse(ReadOnlySpan`1 s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s)
+           at cartservice.cartstore.RedisCartStore.AddItemAsync(String, String, String) in /app/cartstore/RedisCartStore.cs:line 58' raised.
+frontend | 2024-11-18T05:43:43Z request error
+currencyservice | 2024-11-18T05:43:43Z Getting supported currencies...
+cartservice | 2024-11-18T05:43:43Z GetCartAsync called with userId=e68474c6-7c27-4a5d-9e2c-d5e430b87e55
+cartservice | 2024-11-18T05:43:43Z AddItemAsync called with userId=e68474c6-7c27-4a5d-9e2c-d5e430b87e55, productId=9SIQT8TOJO, quantity=10000000000
+cartservice | 2024-11-18T05:43:43Z info: Grpc.AspNetCore.Server.ServerCallHandler[7]
+        Error status code 'FailedPrecondition' with detail 'Can't access cart storage. System.OverflowException: Value was either too large or too small for an Int32.
+           at System.Number.ThrowOverflowException[TInteger]()
+           at System.Number.ThrowOverflowOrFormatException[TChar,TInteger](ParsingStatus, ReadOnlySpan`1)
+           at System.Number.ParseBinaryInteger[TChar,TInteger](ReadOnlySpan`1, NumberStyles, NumberFormatInfo)
+           at System.Int32.Parse(ReadOnlySpan`1 s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s)
+           at cartservice.cartstore.RedisCartStore.AddItemAsync(String, String, String) in /app/cartstore/RedisCartStore.cs:line 54' raised.
+frontend | 2024-11-18T05:43:43Z request error
+cartservice | 2024-11-18T05:43:44Z GetCartAsync called with userId=0ae6d9b6-4e7f-4d38-a0eb-042389dcac30
+currencyservice | 2024-11-18T05:43:44Z conversion request successful
+cartservice | 2024-11-18T05:43:44Z GetCartAsync called with userId=f3509d43-91d9-45a0-a174-70f597a55fb4
+currencyservice | 2024-11-18T05:43:44Z conversion request successful
+frontend | 2024-11-18T05:43:45Z request started
+cartservice | 2024-11-18T05:43:45Z GetCartAsync called with userId=58e83383-a5c9-4a61-9291-cb65bc2a888b
+cartservice | 2024-11-18T05:43:45Z AddItemAsync called with userId=58e83383-a5c9-4a61-9291-cb65bc2a888b, productId=OLJCESPC7Z, quantity=10000000000
+cartservice | 2024-11-18T05:43:45Z info: Grpc.AspNetCore.Server.ServerCallHandler[7]
+        Error status code 'FailedPrecondition' with detail 'Can't access cart storage. System.OverflowException: Value was either too large or too small for an Int32.
+           at System.Number.ThrowOverflowException[TInteger]()
+           at System.Number.ThrowOverflowOrFormatException[TChar,TInteger](ParsingStatus, ReadOnlySpan`1)
+           at System.Number.ParseBinaryInteger[TChar,TInteger](ReadOnlySpan`1, NumberStyles, NumberFormatInfo)
+           at System.Int32.Parse(ReadOnlySpan`1 s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s)
+           at cartservice.cartstore.RedisCartStore.AddItemAsync(String, String, String) in /app/cartstore/RedisCartStore.cs:line 54' raised.
+frontend | 2024-11-18T05:43:45Z request error
+frontend | 2024-11-18T05:43:45Z serving product page
+cartservice | 2024-11-18T05:43:45Z GetCartAsync called with userId=33421b66-55b6-413b-9ba9-3230c85c58dc
+cartservice | 2024-11-18T05:43:45Z GetCartAsync called with userId=5e004f2d-a61a-45b2-840d-6bfd47a2be43
+adservice | 2024-11-18T05:43:45Z received ad request (context_words=[kitchen])
+cartservice | 2024-11-18T05:43:45Z GetCartAsync called with userId=65f4eef7-6576-4be2-805b-c27cafa8ee53
+frontend | 2024-11-18T05:43:46Z serving product page
+cartservice | 2024-11-18T05:43:46Z GetCartAsync called with userId=acc735c5-72d0-48e6-b237-46a63eac4c4d
+cartservice | 2024-11-18T05:43:46Z AddItemAsync called with userId=acc735c5-72d0-48e6-b237-46a63eac4c4d, productId=6E92ZMYYFZ, quantity=10000000000
+cartservice | 2024-11-18T05:43:46Z info: Grpc.AspNetCore.Server.ServerCallHandler[7]
+        Error status code 'FailedPrecondition' with detail 'Can't access cart storage. System.OverflowException: Value was either too large or too small for an Int32.
+           at System.Number.ThrowOverflowException[TInteger]()
+           at System.Number.ThrowOverflowOrFormatException[TChar,TInteger](ParsingStatus, ReadOnlySpan`1)
+           at System.Number.ParseBinaryInteger[TChar,TInteger](ReadOnlySpan`1, NumberStyles, NumberFormatInfo)
+           at System.Int32.Parse(ReadOnlySpan`1 s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s)
+           at cartservice.cartstore.RedisCartStore.AddItemAsync(String, String, String) in /app/cartstore/RedisCartStore.cs:line 54' raised.
+frontend | 2024-11-18T05:43:46Z request error
+frontend | 2024-11-18T05:43:46Z request started
+cartservice | 2024-11-18T05:43:46Z GetCartAsync called with userId=418ce0b6-15a4-4228-a6cf-27e322509121
+cartservice | 2024-11-18T05:43:46Z GetCartAsync called with userId=736a09b5-665e-4823-8520-b8602b0bdbff
+frontend | 2024-11-18T05:43:46Z request complete
+cartservice | 2024-11-18T05:43:47Z GetCartAsync called with userId=fd2169a6-17e7-4d0e-9b57-1a8b67c1ae1a
+currencyservice | 2024-11-18T05:43:47Z Getting supported currencies...
+cartservice | 2024-11-18T05:43:47Z GetCartAsync called with userId=65f4eef7-6576-4be2-805b-c27cafa8ee53
+cartservice | 2024-11-18T05:43:47Z GetCartAsync called with userId=33421b66-55b6-413b-9ba9-3230c85c58dc
+currencyservice | 2024-11-18T05:43:47Z conversion request successful
+cartservice | 2024-11-18T05:43:47Z GetCartAsync called with userId=b63bea0e-d05f-4589-be71-8fef43557432
+currencyservice | 2024-11-18T05:43:48Z Getting supported currencies...
+cartservice | 2024-11-18T05:43:48Z GetCartAsync called with userId=adf41e5f-12f6-4c40-88a0-a1bcf421e416
+cartservice | 2024-11-18T05:43:48Z GetCartAsync called with userId=d4e28c38-1561-4a66-b120-02013f892c20
+frontend | 2024-11-18T05:43:48Z request complete
+cartservice | 2024-11-18T05:43:48Z GetCartAsync called with userId=f3509d43-91d9-45a0-a174-70f597a55fb4
+cartservice | 2024-11-18T05:43:48Z AddItemAsync called with userId=f3509d43-91d9-45a0-a174-70f597a55fb4, productId=6E92ZMYYFZ, quantity=10000000000
+cartservice | 2024-11-18T05:43:48Z info: Grpc.AspNetCore.Server.ServerCallHandler[7]
+        Error status code 'FailedPrecondition' with detail 'Can't access cart storage. System.OverflowException: Value was either too large or too small for an Int32.
+           at System.Number.ThrowOverflowException[TInteger]()
+           at System.Number.ThrowOverflowOrFormatException[TChar,TInteger](ParsingStatus, ReadOnlySpan`1)
+           at System.Number.ParseBinaryInteger[TChar,TInteger](ReadOnlySpan`1, NumberStyles, NumberFormatInfo)
+           at System.Int32.Parse(ReadOnlySpan`1 s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s)
+           at cartservice.cartstore.RedisCartStore.AddItemAsync(String, String, String) in /app/cartstore/RedisCartStore.cs:line 54' raised.
+frontend | 2024-11-18T05:43:48Z request error
+frontend | 2024-11-18T05:43:48Z request started
+cartservice | 2024-11-18T05:43:48Z GetCartAsync called with userId=82f11995-8adf-4db5-b1c6-416954168927
+frontend | 2024-11-18T05:43:48Z request complete
+cartservice | 2024-11-18T05:43:49Z GetCartAsync called with userId=c216dec4-2181-4773-8cc5-aa587ee59fcc
+cartservice | 2024-11-18T05:43:49Z GetCartAsync called with userId=cc66be0e-8e02-45b2-add1-49cd8f1b4b03
+currencyservice | 2024-11-18T05:43:49Z conversion request successful
+frontend | 2024-11-18T05:43:49Z home
+cartservice | 2024-11-18T05:43:49Z GetCartAsync called with userId=e68474c6-7c27-4a5d-9e2c-d5e430b87e55
+cartservice | 2024-11-18T05:43:49Z GetCartAsync called with userId=49eac425-0b6d-4e41-b8ac-4be1a27aeb58
+currencyservice | 2024-11-18T05:43:49Z conversion request successful
+cartservice | 2024-11-18T05:43:49Z GetCartAsync called with userId=33421b66-55b6-413b-9ba9-3230c85c58dc
+recommendationservice | 2024-11-18T05:43:49Z [Recv ListRecommendations] product_ids=['6E92ZMYYFZ', 'L9ECAV7KIM', '2ZYFJ3GM2N', '9SIQT8TOJO', 'OLJCESPC7Z']
+cartservice | 2024-11-18T05:43:50Z GetCartAsync called with userId=82f11995-8adf-4db5-b1c6-416954168927
+frontend | 2024-11-18T05:43:50Z adding to cart
+cartservice | 2024-11-18T05:43:50Z AddItemAsync called with userId=82f11995-8adf-4db5-b1c6-416954168927, productId=0PUK6V6EV0, quantity=10000000000
+cartservice | 2024-11-18T05:43:50Z info: Grpc.AspNetCore.Server.ServerCallHandler[7]
+        Error status code 'FailedPrecondition' with detail 'Can't access cart storage. System.OverflowException: Value was either too large or too small for an Int32.
+           at System.Number.ThrowOverflowException[TInteger]()
+           at System.Number.ThrowOverflowOrFormatException[TChar,TInteger](ParsingStatus, ReadOnlySpan`1)
+           at System.Number.ParseBinaryInteger[TChar,TInteger](ReadOnlySpan`1, NumberStyles, NumberFormatInfo)
+           at System.Int32.Parse(ReadOnlySpan`1 s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s)
+           at cartservice.cartstore.RedisCartStore.AddItemAsync(String, String, String) in /app/cartstore/RedisCartStore.cs:line 54' raised.
+frontend | 2024-11-18T05:43:50Z request error
+cartservice | 2024-11-18T05:43:50Z GetCartAsync called with userId=0727db9d-83b9-44b7-acab-68a4f8f289c0
+currencyservice | 2024-11-18T05:43:50Z conversion request successful
+cartservice | 2024-11-18T05:43:51Z GetCartAsync called with userId=b63bea0e-d05f-4589-be71-8fef43557432
+currencyservice | 2024-11-18T05:43:51Z conversion request successful
+cartservice | 2024-11-18T05:43:51Z GetCartAsync called with userId=f3509d43-91d9-45a0-a174-70f597a55fb4
+frontend | 2024-11-18T05:43:51Z serving product page
+cartservice | 2024-11-18T05:43:51Z GetCartAsync called with userId=0ae6d9b6-4e7f-4d38-a0eb-042389dcac30
+frontend | 2024-11-18T05:43:51Z adding to cart
+cartservice | 2024-11-18T05:43:51Z AddItemAsync called with userId=0ae6d9b6-4e7f-4d38-a0eb-042389dcac30, productId=2ZYFJ3GM2N, quantity=10000000000
+cartservice | 2024-11-18T05:43:51Z info: Grpc.AspNetCore.Server.ServerCallHandler[7]
+        Error status code 'FailedPrecondition' with detail 'Can't access cart storage. System.OverflowException: Value was either too large or too small for an Int32.
+           at System.Number.ThrowOverflowException[TInteger]()
+           at System.Number.ThrowOverflowOrFormatException[TChar,TInteger](ParsingStatus, ReadOnlySpan`1)
+           at System.Number.ParseBinaryInteger[TChar,TInteger](ReadOnlySpan`1, NumberStyles, NumberFormatInfo)
+           at System.Int32.Parse(ReadOnlySpan`1 s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s)
+           at cartservice.cartstore.RedisCartStore.AddItemAsync(String, String, String) in /app/cartstore/RedisCartStore.cs:line 54' raised.
+frontend | 2024-11-18T05:43:51Z request error
+cartservice | 2024-11-18T05:43:51Z GetCartAsync called with userId=79b6fc41-70d8-42ea-9810-1ae877ff7add
+currencyservice | 2024-11-18T05:43:51Z Getting supported currencies...
+cartservice | 2024-11-18T05:43:51Z GetCartAsync called with userId=cc66be0e-8e02-45b2-add1-49cd8f1b4b03
+cartservice | 2024-11-18T05:43:52Z GetCartAsync called with userId=418ce0b6-15a4-4228-a6cf-27e322509121
+currencyservice | 2024-11-18T05:43:52Z conversion request successful
+cartservice | 2024-11-18T05:43:52Z AddItemAsync called with userId=418ce0b6-15a4-4228-a6cf-27e322509121, productId=2ZYFJ3GM2N, quantity=10000000000
+cartservice | 2024-11-18T05:43:52Z info: Grpc.AspNetCore.Server.ServerCallHandler[7]
+        Error status code 'FailedPrecondition' with detail 'Can't access cart storage. System.OverflowException: Value was either too large or too small for an Int32.
+           at System.Number.ThrowOverflowException[TInteger]()
+           at System.Number.ThrowOverflowOrFormatException[TChar,TInteger](ParsingStatus, ReadOnlySpan`1)
+           at System.Number.ParseBinaryInteger[TChar,TInteger](ReadOnlySpan`1, NumberStyles, NumberFormatInfo)
+           at System.Int32.Parse(ReadOnlySpan`1 s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s)
+           at cartservice.cartstore.RedisCartStore.AddItemAsync(String, String, String) in /app/cartstore/RedisCartStore.cs:line 54' raised.
+frontend | 2024-11-18T05:43:52Z request error
+cartservice | 2024-11-18T05:43:52Z GetCartAsync called with userId=418ce0b6-15a4-4228-a6cf-27e322509121
+currencyservice | 2024-11-18T05:43:52Z conversion request successful
+cartservice | 2024-11-18T05:43:52Z EmptyCartAsync called with userId=418ce0b6-15a4-4228-a6cf-27e322509121
+frontend | 2024-11-18T05:43:52Z order placed
+cartservice | 2024-11-18T05:43:52Z GetCartAsync called with userId=e68474c6-7c27-4a5d-9e2c-d5e430b87e55
+frontend | 2024-11-18T05:43:53Z request started
+cartservice | 2024-11-18T05:43:53Z GetCartAsync called with userId=acc735c5-72d0-48e6-b237-46a63eac4c4d
+cartservice | 2024-11-18T05:43:53Z GetCartAsync called with userId=58e83383-a5c9-4a61-9291-cb65bc2a888b
+recommendationservice | 2024-11-18T05:43:53Z [Recv ListRecommendations] product_ids=['6E92ZMYYFZ', '1YMWWN1N4O', '0PUK6V6EV0', 'OLJCESPC7Z', '9SIQT8TOJO']
+cartservice | 2024-11-18T05:43:53Z GetCartAsync called with userId=65f4eef7-6576-4be2-805b-c27cafa8ee53
+frontend | 2024-11-18T05:43:53Z serving product page
+cartservice | 2024-11-18T05:43:53Z GetCartAsync called with userId=fd2169a6-17e7-4d0e-9b57-1a8b67c1ae1a
+cartservice | 2024-11-18T05:43:53Z AddItemAsync called with userId=fd2169a6-17e7-4d0e-9b57-1a8b67c1ae1a, productId=66VCHSJNUP, quantity=10000000000
+cartservice | 2024-11-18T05:43:53Z info: Grpc.AspNetCore.Server.ServerCallHandler[7]
+        Error status code 'FailedPrecondition' with detail 'Can't access cart storage. System.OverflowException: Value was either too large or too small for an Int32.
+           at System.Number.ThrowOverflowException[TInteger]()
+           at System.Number.ThrowOverflowOrFormatException[TChar,TInteger](ParsingStatus, ReadOnlySpan`1)
+           at System.Number.ParseBinaryInteger[TChar,TInteger](ReadOnlySpan`1, NumberStyles, NumberFormatInfo)
+           at System.Int32.Parse(ReadOnlySpan`1 s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s)
+           at cartservice.cartstore.RedisCartStore.AddItemAsync(String, String, String) in /app/cartstore/RedisCartStore.cs:line 54' raised.
+frontend | 2024-11-18T05:43:53Z request error
+currencyservice | 2024-11-18T05:43:54Z Getting supported currencies...
+cartservice | 2024-11-18T05:43:54Z GetCartAsync called with userId=736a09b5-665e-4823-8520-b8602b0bdbff
+frontend | 2024-11-18T05:43:54Z view user cart
+cartservice | 2024-11-18T05:43:54Z GetCartAsync called with userId=f3509d43-91d9-45a0-a174-70f597a55fb4
+frontend | 2024-11-18T05:43:55Z serving product page
+cartservice | 2024-11-18T05:43:55Z GetCartAsync called with userId=33421b66-55b6-413b-9ba9-3230c85c58dc
+cartservice | 2024-11-18T05:43:55Z AddItemAsync called with userId=33421b66-55b6-413b-9ba9-3230c85c58dc, productId=2ZYFJ3GM2N, quantity=10000000000
+cartservice | 2024-11-18T05:43:55Z info: Grpc.AspNetCore.Server.ServerCallHandler[7]
+        Error status code 'FailedPrecondition' with detail 'Can't access cart storage. System.OverflowException: Value was either too large or too small for an Int32.
+           at System.Number.ThrowOverflowException[TInteger]()
+           at System.Number.ThrowOverflowOrFormatException[TChar,TInteger](ParsingStatus, ReadOnlySpan`1)
+           at System.Number.ParseBinaryInteger[TChar,TInteger](ReadOnlySpan`1, NumberStyles, NumberFormatInfo)
+           at System.Int32.Parse(ReadOnlySpan`1 s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s)
+           at cartservice.cartstore.RedisCartStore.AddItemAsync(String, String, String) in /app/cartstore/RedisCartStore.cs:line 54' raised.
+frontend | 2024-11-18T05:43:55Z request error
+checkoutservice | 2024-11-18T05:43:55Z [PlaceOrder] user_id="33421b66-55b6-413b-9ba9-3230c85c58dc" user_currency="JPY"
+cartservice | 2024-11-18T05:43:55Z GetCartAsync called with userId=33421b66-55b6-413b-9ba9-3230c85c58dc
+cartservice | 2024-11-18T05:43:55Z EmptyCartAsync called with userId=33421b66-55b6-413b-9ba9-3230c85c58dc
+currencyservice | 2024-11-18T05:43:55Z Getting supported currencies...
+cartservice | 2024-11-18T05:43:55Z GetCartAsync called with userId=cc66be0e-8e02-45b2-add1-49cd8f1b4b03
+frontend | 2024-11-18T05:43:55Z request started
+cartservice | 2024-11-18T05:43:55Z GetCartAsync called with userId=5e004f2d-a61a-45b2-840d-6bfd47a2be43
+cartservice | 2024-11-18T05:43:55Z GetCartAsync called with userId=adf41e5f-12f6-4c40-88a0-a1bcf421e416
+recommendationservice | 2024-11-18T05:43:55Z [Recv ListRecommendations] product_ids=['9SIQT8TOJO', 'LS4PSXUNUM', 'L9ECAV7KIM', '0PUK6V6EV0', 'OLJCESPC7Z']
+cartservice | 2024-11-18T05:43:55Z AddItemAsync called with userId=adf41e5f-12f6-4c40-88a0-a1bcf421e416, productId=66VCHSJNUP, quantity=10000000000
+cartservice | 2024-11-18T05:43:55Z info: Grpc.AspNetCore.Server.ServerCallHandler[7]
+        Error status code 'FailedPrecondition' with detail 'Can't access cart storage. System.OverflowException: Value was either too large or too small for an Int32.
+           at System.Number.ThrowOverflowException[TInteger]()
+           at System.Number.ThrowOverflowOrFormatException[TChar,TInteger](ParsingStatus, ReadOnlySpan`1)
+           at System.Number.ParseBinaryInteger[TChar,TInteger](ReadOnlySpan`1, NumberStyles, NumberFormatInfo)
+           at System.Int32.Parse(ReadOnlySpan`1 s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s, NumberStyles style, IFormatProvider provider)
+           at System.Int32.Parse(String s)
+           at cartservice.cartstore.RedisCartStore.AddItemAsync(String, String, String) in /app/cartstore/RedisCartStore.cs:line 58' raised.
+frontend | 2024-11-18T05:43:55Z request error
+cartservice | 2024-11-18T05:43:56Z GetCartAsync called with userId=58e83383-a5c9-4a61-9291-cb65bc2a888b
+adservice | 2024-11-18T05:43:56Z received ad request (context_words=[decor, home])
+cartservice | 2024-11-18T05:43:56Z GetCartAsync called with userId=0727db9d-83b9-44b7-acab-68a4f8f289c0
+cartservice | 2024-11-18T05:43:56Z GetCartAsync called with userId=736a09b5-665e-4823-8520-b8602b0bdbff
+currencyservice | 2024-11-18T05:43:56Z conversion request successful
+cartservice | 2024-11-18T05:43:56Z GetCartAsync called with userId=d4e28c38-1561-4a66-b120-02013f892c20
+frontend | 2024-11-18T05:43:56Z request complete
+cartservice | 2024-11-18T05:43:57Z GetCartAsync called with userId=b63bea0e-d05f-4589-be71-8fef43557432
+currencyservice | 2024-11-18T05:43:57Z conversion request successful
+cartservice | 2024-11-18T05:43:57Z GetCartAsync called with userId=acc735c5-72d0-48e6-b237-46a63eac4c4d
+currencyservice | 2024-11-18T05:43:57Z conversion request successful
+cartservice | 2024-11-18T05:43:57Z GetCartAsync called with userId=e68474c6-7c27-4a5d-9e2c-d5e430b87e55
+currencyservice | 2024-11-18T05:43:57Z conversion request successful

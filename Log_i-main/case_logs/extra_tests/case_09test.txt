@@ -1,0 +1,17 @@
+2026-11-18T17:00:00.100Z INFO  service=users-service component=Startup traceId=- event=application_started message="Сервис пользователей запущен" version="2.0"
+2026-11-18T17:00:00.300Z INFO  service=users-service component=DbClient traceId=- event=db_connected message="Подключение к базе данных установлено" host="users-db.demo.example"
+2026-11-18T17:00:00.500Z INFO  service=users-service component=Http traceId=k-001 event=request_started message="Получен запрос профиля" path="/users/101"
+2026-11-18T17:00:00.700Z INFO  service=users-service component=DbClient traceId=k-001 event=query_completed message="Профиль прочитан: SELECT id, name, phone FROM users WHERE id=101" durationMs=8
+2026-11-18T17:00:00.900Z INFO  service=users-service component=Http traceId=k-001 event=request_completed message="Профиль отдан" status=200
+2026-11-18T17:00:01.200Z INFO  service=users-service component=MigrationRunner traceId=- event=migration_started message="Запущена миграция БД от команды аналитики" script="V14__rename_phone_to_mobile.sql"
+2026-11-18T17:00:01.400Z INFO  service=users-service component=MigrationRunner traceId=- event=migration_completed message="Миграция успешно выполнена: ALTER TABLE users RENAME COLUMN phone TO mobile" durationMs=45
+2026-11-18T17:00:01.600Z WARN  service=users-service component=SessionCleaner traceId=- event=expired_sessions_removed message="Удалены истёкшие токены сессий" count=128
+2026-11-18T17:00:01.900Z INFO  service=users-service component=Http traceId=k-002 event=request_started message="Получен запрос профиля" path="/users/102"
+2026-11-18T17:00:02.100Z ERROR service=users-service component=DbClient traceId=k-002 event=query_failed message="Ошибка выполнения SQL: column 'phone' does not exist" sqlState="42703" exception="PSQLException"
+2026-11-18T17:00:02.300Z ERROR service=users-service component=UserService traceId=k-002 event=profile_load_failed message="Не удалось загрузить данные пользователя из БД"
+2026-11-18T17:00:02.500Z ERROR service=users-service component=Http traceId=k-002 event=request_completed message="Внутренняя ошибка сервера" status=500
+2026-11-18T17:00:02.800Z INFO  service=users-service component=Http traceId=k-003 event=request_started message="Получен запрос профиля" path="/users/103"
+2026-11-18T17:00:03.000Z ERROR service=users-service component=DbClient traceId=k-003 event=query_failed message="Ошибка выполнения SQL: column 'phone' does not exist" sqlState="42703" exception="PSQLException"
+2026-11-18T17:00:03.200Z ERROR service=users-service component=UserService traceId=k-003 event=profile_load_failed message="Не удалось загрузить данные пользователя из БД"
+2026-11-18T17:00:03.400Z ERROR service=users-service component=Http traceId=k-003 event=request_completed message="Внутренняя ошибка сервера" status=500
+2026-11-18T17:00:03.700Z INFO  service=users-service component=Http traceId=k-004 event=request_completed message="Статус приложения" path="/health" status=200

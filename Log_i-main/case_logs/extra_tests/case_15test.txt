@@ -1,0 +1,16 @@
+2026-11-18T23:00:00.100Z INFO  service=tracking-aggregator component=Startup traceId=- event=application_started message="Агрегатор статусов доставки запущен" version="3.4"
+2026-11-18T23:00:00.300Z INFO  service=tracking-aggregator component=PartnerPoller traceId=- event=poller_started message="Запущен опрос API курьерской службы" partner="FastCourier" strictSchema=true
+2026-11-18T23:00:00.500Z INFO  service=tracking-aggregator component=Http traceId=t-001 event=request_started message="Запрос трекинга посылки" path="/track/TRK-500"
+2026-11-18T23:00:00.700Z INFO  service=tracking-aggregator component=PartnerClient traceId=t-001 event=api_response message="Получен ответ от FastCourier" payloadSnippet="{\"track\":\"TRK-500\",\"weightGrams\":1250,\"status\":\"IN_TRANSIT\"}"
+2026-11-18T23:00:00.900Z INFO  service=tracking-aggregator component=Http traceId=t-001 event=request_completed message="Статус посылки отдан" status=200
+2026-11-18T23:00:01.200Z WARN  service=tracking-aggregator component=GeoCoder traceId=- event=address_normalized message="Адрес пункта выдачи уточнён по справочнику ФИАС" pvzId="PVZ-19"
+2026-11-18T23:00:01.500Z INFO  service=tracking-aggregator component=PartnerPoller traceId=- event=partner_notice message="Получено информационное уведомление от FastCourier: обновлена версия API v2.1"
+2026-11-18T23:00:01.800Z INFO  service=tracking-aggregator component=Http traceId=t-002 event=request_started message="Запрос трекинга посылки" path="/track/TRK-501"
+2026-11-18T23:00:02.000Z INFO  service=tracking-aggregator component=PartnerClient traceId=t-002 event=api_response message="Получен ответ от FastCourier" payloadSnippet="{\"track\":\"TRK-501\",\"weightGrams\":\"1250.5\",\"status\":\"DELIVERED\"}"
+2026-11-18T23:00:02.100Z ERROR service=tracking-aggregator component=JsonDeserializer traceId=t-002 event=deserialization_failed message="Ошибка разбора JSON: невозможно преобразовать строку '1250.5' в тип Integer для поля weightGrams" exception="MismatchedInputException"
+2026-11-18T23:00:02.300Z ERROR service=tracking-aggregator component=TrackingService traceId=t-002 event=track_failed message="Сбой обработки данных от партнёра"
+2026-11-18T23:00:02.500Z ERROR service=tracking-aggregator component=Http traceId=t-002 event=request_completed message="Внутренняя ошибка сервера" status=500
+2026-11-18T23:00:02.800Z INFO  service=tracking-aggregator component=Http traceId=t-003 event=request_started message="Запрос трекинга посылки" path="/track/TRK-502"
+2026-11-18T23:00:03.000Z ERROR service=tracking-aggregator component=JsonDeserializer traceId=t-003 event=deserialization_failed message="Ошибка разбора JSON: невозможно преобразовать строку '840.0' в тип Integer для поля weightGrams" exception="MismatchedInputException"
+2026-11-18T23:00:03.200Z ERROR service=tracking-aggregator component=Http traceId=t-003 event=request_completed message="Внутренняя ошибка сервера" status=500
+2026-11-18T23:00:03.500Z INFO  service=tracking-aggregator component=Http traceId=t-004 event=request_completed message="Статус агрегатора" path="/health" status=200

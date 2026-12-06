@@ -1,0 +1,15 @@
+2026-11-18T18:00:00.100Z INFO  service=notifier-app component=Startup traceId=- event=application_started message="Сервис уведомлений запущен" version="1.4"
+2026-11-18T18:00:00.300Z INFO  service=notifier-app component=OsMonitor traceId=- event=ulimit_checked message="Лимит открытых дескрипторов (файлы и сокеты) для процесса" maxOpenFiles=1024 openFiles=42
+2026-11-18T18:00:00.500Z INFO  service=notifier-app component=Http traceId=m-001 event=request_started message="Запрос на отправку SMS" path="/notify/sms"
+2026-11-18T18:00:00.700Z INFO  service=notifier-app component=SmsClient traceId=m-001 event=socket_opened message="Создан новый HTTP-клиент и открыт TCP-сокет к провайдеру" keepAlive=false openFiles=43
+2026-11-18T18:00:00.900Z INFO  service=notifier-app component=SmsClient traceId=m-001 event=sms_sent message="SMS успешно отправлено" status=200
+2026-11-18T18:00:01.100Z INFO  service=notifier-app component=Http traceId=m-001 event=request_completed message="Уведомление обработано" status=200
+2026-11-18T18:00:01.300Z WARN  service=notifier-app component=TemplateEngine traceId=- event=deprecated_syntax message="В шаблоне SMS используется устаревший тег форматирования" template="promo_autumn"
+2026-11-18T18:00:01.500Z INFO  service=notifier-app component=CampaignWorker traceId=- event=batch_started message="Запущена массовая рассылка кодов подтверждения" batchSize=1000
+2026-11-18T18:00:02.800Z WARN  service=notifier-app component=OsMonitor traceId=- event=fd_usage_high message="Высокое количество открытых дескрипторов" maxOpenFiles=1024 openFiles=1023
+2026-11-18T18:00:03.000Z INFO  service=notifier-app component=Http traceId=m-002 event=request_started message="Запрос на отправку SMS" path="/notify/sms"
+2026-11-18T18:00:03.200Z ERROR service=notifier-app component=SmsClient traceId=m-002 event=socket_open_failed message="Не удалось открыть сетевое соединение: Too many open files" errno="EMFILE" openFiles=1024
+2026-11-18T18:00:03.400Z ERROR service=notifier-app component=NotifyService traceId=m-002 event=notify_failed message="Ошибка отправки SMS через шлюз"
+2026-11-18T18:00:03.600Z ERROR service=notifier-app component=Http traceId=m-002 event=request_completed message="Внутренняя ошибка сервера" status=500
+2026-11-18T18:00:03.800Z ERROR service=notifier-app component=HttpServer traceId=- event=accept_failed message="Не удалось принять входящее TCP-соединение: Too many open files" errno="EMFILE"
+2026-11-18T18:00:04.000Z INFO  service=notifier-app component=Heartbeat traceId=- event=process_alive message="Процесс продолжает работу в памяти"

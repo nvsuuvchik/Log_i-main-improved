@@ -1,0 +1,17 @@
+2026-11-18T20:00:00.100Z INFO  service=billing-core component=Startup traceId=- event=application_started message="Сервис биллинга запущен" version="6.0"
+2026-11-18T20:00:00.300Z INFO  service=billing-core component=DbSchema traceId=- event=sequence_checked message="Проверена последовательность транзакций" table="transactions" columnType="INT4 (signed 32-bit)" currentSeq=2147483645
+2026-11-18T20:00:00.500Z INFO  service=billing-core component=Http traceId=p-001 event=request_started message="Запрос на списание средств" path="/charge" userId=501 amount=100
+2026-11-18T20:00:00.700Z INFO  service=billing-core component=DbClient traceId=p-001 event=tx_inserted message="Транзакция записана в реестр" txId=2147483646
+2026-11-18T20:00:00.900Z INFO  service=billing-core component=Http traceId=p-001 event=request_completed message="Списание выполнено" status=200
+2026-11-18T20:00:01.100Z WARN  service=billing-core component=CurrencySync traceId=- event=rate_deviation message="Незначительное колебание курса валюты в пределах нормы" pair="USD/RUB" delta="0.02%"
+2026-11-18T20:00:01.300Z INFO  service=billing-core component=Http traceId=p-002 event=request_started message="Запрос на списание средств" path="/charge" userId=502 amount=250
+2026-11-18T20:00:01.500Z INFO  service=billing-core component=DbClient traceId=p-002 event=tx_inserted message="Транзакция записана в реестр" txId=2147483647
+2026-11-18T20:00:01.700Z INFO  service=billing-core component=Http traceId=p-002 event=request_completed message="Списание выполнено" status=200
+2026-11-18T20:00:01.900Z INFO  service=billing-core component=Http traceId=p-003 event=request_started message="Запрос на списание средств" path="/charge" userId=503 amount=500
+2026-11-18T20:00:02.100Z ERROR service=billing-core component=DbClient traceId=p-003 event=tx_insert_failed message="Ошибка вставки в таблицу transactions: integer out of range" sqlState="22003" exception="PSQLException"
+2026-11-18T20:00:02.300Z ERROR service=billing-core component=BillingService traceId=p-003 event=charge_failed message="Не удалось зафиксировать финансовую операцию"
+2026-11-18T20:00:02.500Z ERROR service=billing-core component=Http traceId=p-003 event=request_completed message="Внутренняя ошибка сервера" status=500
+2026-11-18T20:00:02.700Z INFO  service=billing-core component=Http traceId=p-004 event=request_started message="Запрос на списание средств" path="/charge" userId=504 amount=150
+2026-11-18T20:00:02.900Z ERROR service=billing-core component=DbClient traceId=p-004 event=tx_insert_failed message="Ошибка вставки в таблицу transactions: integer out of range" sqlState="22003" exception="PSQLException"
+2026-11-18T20:00:03.100Z ERROR service=billing-core component=Http traceId=p-004 event=request_completed message="Внутренняя ошибка сервера" status=500
+2026-11-18T20:00:03.300Z INFO  service=billing-core component=Http traceId=p-005 event=request_completed message="Проверка доступности" path="/health" status=200

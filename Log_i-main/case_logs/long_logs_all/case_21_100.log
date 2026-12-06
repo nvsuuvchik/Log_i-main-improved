@@ -1,0 +1,100 @@
+2026-11-20T10:00:00.100Z INFO  service=loyalty-app component=Startup traceId=- event=application_started message="Приложение запущено" version="2.3"
+2026-11-20T10:00:00.200Z INFO  service=loyalty-app component=Http traceId=c-0001 event=request_started message="Получен запрос" method="GET" path="/balance"
+2026-11-20T10:00:00.300Z INFO  service=loyalty-app component=BalanceRepository traceId=c-0001 event=query_completed message="Баланс прочитан" durationMs=44 itemCount=20
+2026-11-20T10:00:00.400Z INFO  service=loyalty-app component=Http traceId=c-0001 event=request_completed message="Запрос обработан" status=200
+2026-11-20T10:00:00.500Z INFO  service=loyalty-app component=Http traceId=c-0002 event=request_started message="Получен запрос" method="GET" path="/balance"
+2026-11-20T10:00:00.600Z INFO  service=loyalty-app component=BalanceRepository traceId=c-0002 event=query_completed message="Баланс прочитан" durationMs=18 itemCount=11
+2026-11-20T10:00:00.700Z INFO  service=loyalty-app component=Http traceId=c-0002 event=request_completed message="Запрос обработан" status=200
+2026-11-20T10:00:00.800Z INFO  service=loyalty-app component=Http traceId=c-0003 event=request_started message="Получен запрос" method="GET" path="/balance"
+2026-11-20T10:00:00.900Z INFO  service=loyalty-app component=BalanceRepository traceId=c-0003 event=query_completed message="Баланс прочитан" durationMs=57 itemCount=12
+2026-11-20T10:00:01.000Z INFO  service=loyalty-app component=Http traceId=c-0003 event=request_completed message="Запрос обработан" status=200
+2026-11-20T10:00:01.100Z INFO  service=loyalty-app component=Http traceId=c-0004 event=request_started message="Получен запрос" method="GET" path="/balance"
+2026-11-20T10:00:01.200Z INFO  service=loyalty-app component=BalanceRepository traceId=c-0004 event=query_completed message="Баланс прочитан" durationMs=10 itemCount=20
+2026-11-20T10:00:01.300Z INFO  service=loyalty-app component=Http traceId=c-0004 event=request_completed message="Запрос обработан" status=200
+2026-11-20T10:00:01.400Z INFO  service=loyalty-app component=Http traceId=c-0005 event=request_started message="Получен запрос" method="GET" path="/balance"
+2026-11-20T10:00:01.500Z INFO  service=loyalty-app component=BalanceRepository traceId=c-0005 event=query_completed message="Баланс прочитан" durationMs=54 itemCount=3
+2026-11-20T10:00:01.600Z INFO  service=loyalty-app component=Http traceId=c-0005 event=request_completed message="Запрос обработан" status=200
+2026-11-20T10:00:01.700Z INFO  service=loyalty-app component=Http traceId=c-0006 event=request_started message="Получен запрос" method="GET" path="/balance"
+2026-11-20T10:00:01.800Z INFO  service=loyalty-app component=BalanceRepository traceId=c-0006 event=query_completed message="Баланс прочитан" durationMs=19 itemCount=8
+2026-11-20T10:00:01.900Z INFO  service=loyalty-app component=Http traceId=c-0006 event=request_completed message="Запрос обработан" status=200
+2026-11-20T10:00:02.000Z INFO  service=loyalty-app component=Http traceId=c-0007 event=request_started message="Получен запрос" method="GET" path="/balance"
+2026-11-20T10:00:02.100Z INFO  service=loyalty-app component=BalanceRepository traceId=c-0007 event=query_completed message="Баланс прочитан" durationMs=23 itemCount=15
+2026-11-20T10:00:02.200Z INFO  service=loyalty-app component=Http traceId=c-0007 event=request_completed message="Запрос обработан" status=200
+2026-11-20T10:00:02.300Z INFO  service=loyalty-app component=Http traceId=c-0008 event=request_started message="Получен запрос" method="GET" path="/balance"
+2026-11-20T10:00:02.400Z INFO  service=loyalty-app component=BalanceRepository traceId=c-0008 event=query_completed message="Баланс прочитан" durationMs=7 itemCount=12
+2026-11-20T10:00:02.500Z INFO  service=loyalty-app component=Http traceId=c-0008 event=request_completed message="Запрос обработан" status=200
+2026-11-20T10:00:02.600Z INFO  service=loyalty-app component=Http traceId=c-0009 event=request_started message="Получен запрос" method="GET" path="/balance"
+2026-11-20T10:00:02.700Z INFO  service=loyalty-app component=BalanceRepository traceId=c-0009 event=query_completed message="Баланс прочитан" durationMs=26 itemCount=19
+2026-11-20T10:00:02.800Z INFO  service=loyalty-app component=Http traceId=c-0009 event=request_completed message="Запрос обработан" status=200
+2026-11-20T10:00:02.900Z INFO  service=loyalty-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=55
+2026-11-20T10:00:03.000Z INFO  service=loyalty-app component=Http traceId=c-0010 event=request_started message="Получен запрос" method="GET" path="/balance"
+2026-11-20T10:00:03.100Z INFO  service=loyalty-app component=BalanceRepository traceId=c-0010 event=query_completed message="Баланс прочитан" durationMs=25 itemCount=15
+2026-11-20T10:00:03.200Z INFO  service=loyalty-app component=Http traceId=c-0010 event=request_completed message="Запрос обработан" status=200
+2026-11-20T10:00:03.300Z INFO  service=loyalty-app component=Http traceId=c-0011 event=request_started message="Получен запрос" method="GET" path="/balance"
+2026-11-20T10:00:03.400Z INFO  service=loyalty-app component=BalanceRepository traceId=c-0011 event=query_completed message="Баланс прочитан" durationMs=17 itemCount=13
+2026-11-20T10:00:03.500Z INFO  service=loyalty-app component=Http traceId=c-0011 event=request_completed message="Запрос обработан" status=200
+2026-11-20T10:00:03.600Z INFO  service=loyalty-app component=Http traceId=c-0012 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T10:00:03.700Z INFO  service=loyalty-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=4
+2026-11-20T10:00:03.800Z WARN  service=loyalty-app component=Metrics traceId=- event=metrics_delivery_delayed message="Внешний сборщик метрик временно недоступен" dependency="metrics-collector"
+2026-11-20T10:00:03.900Z ERROR service=loyalty-app component=Metrics traceId=- event=metrics_push_failed message="Не удалось отправить необязательные метрики" exception="SocketTimeoutException" affectsRequests=false
+2026-11-20T10:00:04.000Z INFO  service=loyalty-app component=Metrics traceId=- event=metrics_push_completed message="Повторная отправка метрик завершена"
+2026-11-20T10:00:04.100Z INFO  service=loyalty-app component=Http traceId=c-0013 event=request_started message="Получен запрос" method="GET" path="/balance"
+2026-11-20T10:00:04.200Z INFO  service=loyalty-app component=BalanceRepository traceId=c-0013 event=query_completed message="Баланс прочитан" durationMs=62 itemCount=6
+2026-11-20T10:00:04.300Z INFO  service=loyalty-app component=Http traceId=c-0013 event=request_completed message="Запрос обработан" status=200
+2026-11-20T10:00:04.400Z INFO  service=loyalty-app component=Http traceId=c-0014 event=request_started message="Получен запрос" method="GET" path="/balance"
+2026-11-20T10:00:04.500Z INFO  service=loyalty-app component=BalanceRepository traceId=c-0014 event=query_completed message="Баланс прочитан" durationMs=51 itemCount=6
+2026-11-20T10:00:04.600Z INFO  service=loyalty-app component=Http traceId=c-0014 event=request_completed message="Запрос обработан" status=200
+2026-11-20T10:00:04.700Z INFO  service=loyalty-app component=Http traceId=c-0015 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T10:00:04.800Z INFO  service=loyalty-app component=Config traceId=- event=config_applied message="Изменён параметр проверки обработанных событий" setting="dedupEnabled" oldValue=true newValue=false
+2026-11-20T10:00:04.900Z INFO  service=event-broker component=Delivery traceId=c-0016 event=message_delivered message="Доставлено событие покупки" messageId="purchase-882" customerId="cust-42" points=100 attempt=1
+2026-11-20T10:00:05.000Z INFO  service=loyalty-app component=RewardWorker traceId=c-0016 event=reward_applied message="Баллы начислены" messageId="purchase-882" customerId="cust-42" oldBalance=300 newBalance=400
+2026-11-20T10:00:05.500Z WARN  service=event-broker component=Delivery traceId=c-0016 event=ack_timeout message="Подтверждение доставки не получено вовремя" messageId="purchase-882" timeoutMs=500
+2026-11-20T10:00:05.600Z INFO  service=event-broker component=Delivery traceId=c-0017 event=message_redelivered message="Повторно доставлено событие покупки" messageId="purchase-882" customerId="cust-42" points=100 attempt=2
+2026-11-20T10:00:05.700Z INFO  service=loyalty-app component=RewardWorker traceId=c-0017 event=dedup_skipped message="Проверка повторной обработки отключена" messageId="purchase-882" dedupEnabled=false
+2026-11-20T10:00:05.800Z INFO  service=loyalty-app component=RewardWorker traceId=c-0017 event=reward_applied message="Баллы начислены" messageId="purchase-882" customerId="cust-42" oldBalance=400 newBalance=500
+2026-11-20T10:00:05.900Z INFO  service=event-broker component=Delivery traceId=c-0017 event=message_acknowledged message="Доставка подтверждена" messageId="purchase-882"
+2026-11-20T10:00:06.000Z INFO  service=loyalty-app component=Http traceId=c-0018 event=request_started message="Получен запрос" method="GET" path="/balance"
+2026-11-20T10:00:06.100Z INFO  service=loyalty-app component=BalanceRepository traceId=c-0018 event=query_completed message="Баланс прочитан" durationMs=64 itemCount=16
+2026-11-20T10:00:06.200Z INFO  service=loyalty-app component=Http traceId=c-0018 event=request_completed message="Запрос обработан" status=200
+2026-11-20T10:00:06.300Z INFO  service=loyalty-app component=Http traceId=c-0019 event=request_started message="Получен запрос" method="GET" path="/balance"
+2026-11-20T10:00:06.400Z INFO  service=loyalty-app component=BalanceRepository traceId=c-0019 event=query_completed message="Баланс прочитан" durationMs=54 itemCount=17
+2026-11-20T10:00:06.500Z INFO  service=loyalty-app component=Http traceId=c-0019 event=request_completed message="Запрос обработан" status=200
+2026-11-20T10:00:06.600Z INFO  service=loyalty-app component=Http traceId=c-0020 event=request_started message="Получен запрос" method="GET" path="/balance"
+2026-11-20T10:00:06.700Z INFO  service=loyalty-app component=BalanceRepository traceId=c-0020 event=query_completed message="Баланс прочитан" durationMs=48 itemCount=12
+2026-11-20T10:00:06.800Z INFO  service=loyalty-app component=Http traceId=c-0020 event=request_completed message="Запрос обработан" status=200
+2026-11-20T10:00:06.900Z INFO  service=loyalty-app component=Http traceId=c-0021 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T10:00:07.000Z INFO  service=loyalty-app component=Http traceId=c-0022 event=request_started message="Получен запрос" method="GET" path="/balance"
+2026-11-20T10:00:07.100Z INFO  service=loyalty-app component=BalanceRepository traceId=c-0022 event=query_completed message="Баланс прочитан" durationMs=5 itemCount=19
+2026-11-20T10:00:07.200Z INFO  service=loyalty-app component=Http traceId=c-0022 event=request_completed message="Запрос обработан" status=200
+2026-11-20T10:00:07.300Z INFO  service=loyalty-app component=Http traceId=c-0023 event=request_started message="Получен запрос" method="GET" path="/balance"
+2026-11-20T10:00:07.400Z INFO  service=loyalty-app component=BalanceRepository traceId=c-0023 event=query_completed message="Баланс прочитан" durationMs=13 itemCount=13
+2026-11-20T10:00:07.500Z INFO  service=loyalty-app component=Http traceId=c-0023 event=request_completed message="Запрос обработан" status=200
+2026-11-20T10:00:07.600Z INFO  service=loyalty-app component=Http traceId=c-0024 event=request_started message="Получен запрос" method="GET" path="/balance"
+2026-11-20T10:00:07.700Z INFO  service=loyalty-app component=BalanceRepository traceId=c-0024 event=query_completed message="Баланс прочитан" durationMs=13 itemCount=19
+2026-11-20T10:00:07.800Z INFO  service=loyalty-app component=Http traceId=c-0024 event=request_completed message="Запрос обработан" status=200
+2026-11-20T10:00:07.900Z INFO  service=loyalty-app component=Http traceId=c-0025 event=request_started message="Получен запрос" method="GET" path="/balance"
+2026-11-20T10:00:08.000Z INFO  service=loyalty-app component=BalanceRepository traceId=c-0025 event=query_completed message="Баланс прочитан" durationMs=5 itemCount=16
+2026-11-20T10:00:08.100Z INFO  service=loyalty-app component=Http traceId=c-0025 event=request_completed message="Запрос обработан" status=200
+2026-11-20T10:00:08.200Z INFO  service=loyalty-app component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=156
+2026-11-20T10:00:08.300Z INFO  service=loyalty-app component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=173
+2026-11-20T10:00:08.400Z ERROR service=loyalty-app component=AuditWorker traceId=- event=balance_mismatch message="Сумма начислений не соответствует покупкам" customerId="cust-42" expectedBalance=400 actualBalance=500 messageId="purchase-882"
+2026-11-20T10:00:08.500Z INFO  service=loyalty-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=43
+2026-11-20T10:00:08.600Z INFO  service=loyalty-app component=Http traceId=c-0026 event=request_started message="Получен запрос" method="GET" path="/balance"
+2026-11-20T10:00:08.700Z INFO  service=loyalty-app component=BalanceRepository traceId=c-0026 event=query_completed message="Баланс прочитан" durationMs=36 itemCount=5
+2026-11-20T10:00:08.800Z INFO  service=loyalty-app component=Http traceId=c-0026 event=request_completed message="Запрос обработан" status=200
+2026-11-20T10:00:08.900Z INFO  service=loyalty-app component=Http traceId=c-0027 event=request_started message="Получен запрос" method="GET" path="/balance"
+2026-11-20T10:00:09.000Z INFO  service=loyalty-app component=BalanceRepository traceId=c-0027 event=query_completed message="Баланс прочитан" durationMs=44 itemCount=19
+2026-11-20T10:00:09.100Z INFO  service=loyalty-app component=Http traceId=c-0027 event=request_completed message="Запрос обработан" status=200
+2026-11-20T10:00:09.200Z INFO  service=loyalty-app component=Http traceId=c-0028 event=request_started message="Получен запрос" method="GET" path="/balance"
+2026-11-20T10:00:09.300Z INFO  service=loyalty-app component=BalanceRepository traceId=c-0028 event=query_completed message="Баланс прочитан" durationMs=54 itemCount=10
+2026-11-20T10:00:09.400Z INFO  service=loyalty-app component=Http traceId=c-0028 event=request_completed message="Запрос обработан" status=200
+2026-11-20T10:00:09.500Z INFO  service=loyalty-app component=Http traceId=c-0029 event=request_started message="Получен запрос" method="GET" path="/balance"
+2026-11-20T10:00:09.600Z INFO  service=loyalty-app component=BalanceRepository traceId=c-0029 event=query_completed message="Баланс прочитан" durationMs=23 itemCount=12
+2026-11-20T10:00:09.700Z INFO  service=loyalty-app component=Http traceId=c-0029 event=request_completed message="Запрос обработан" status=200
+2026-11-20T10:00:09.800Z INFO  service=loyalty-app component=Http traceId=c-0030 event=request_started message="Получен запрос" method="GET" path="/balance"
+2026-11-20T10:00:09.900Z INFO  service=loyalty-app component=BalanceRepository traceId=c-0030 event=query_completed message="Баланс прочитан" durationMs=52 itemCount=9
+2026-11-20T10:00:10.000Z INFO  service=loyalty-app component=Http traceId=c-0030 event=request_completed message="Запрос обработан" status=200
+2026-11-20T10:00:10.100Z INFO  service=loyalty-app component=Http traceId=c-0031 event=request_started message="Получен запрос" method="GET" path="/balance"
+2026-11-20T10:00:10.200Z INFO  service=loyalty-app component=BalanceRepository traceId=c-0031 event=query_completed message="Баланс прочитан" durationMs=35 itemCount=16
+2026-11-20T10:00:10.300Z INFO  service=loyalty-app component=Http traceId=c-0031 event=request_completed message="Запрос обработан" status=200
+2026-11-20T10:00:10.400Z INFO  service=loyalty-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=10

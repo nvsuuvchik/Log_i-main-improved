@@ -1,0 +1,205 @@
+frontend | 2024-11-18T07:00:23Z request complete
+frontend | 2024-11-18T07:00:23Z request started
+frontend | 2024-11-18T07:00:23Z view user cart
+currencyservice | 2024-11-18T07:00:23Z Getting supported currencies...
+cartservice | 2024-11-18T07:00:23Z GetCartAsync called with userId=82f11995-8adf-4db5-b1c6-416954168927
+recommendationservice | 2024-11-18T07:00:23Z [Recv ListRecommendations] product_ids=['6E92ZMYYFZ', '9SIQT8TOJO', '66VCHSJNUP', 'LS4PSXUNUM', '2ZYFJ3GM2N']
+shippingservice | 2024-11-18T07:00:23Z [GetQuote] received request
+shippingservice | 2024-11-18T07:00:23Z [GetQuote] completed request
+currencyservice | 2024-11-18T07:00:23Z conversion request successful
+currencyservice | 2024-11-18T07:00:23Z conversion request successful
+frontend | 2024-11-18T07:00:23Z request complete
+frontend | 2024-11-18T07:00:23Z request started
+frontend | 2024-11-18T07:00:23Z view user cart
+currencyservice | 2024-11-18T07:00:23Z Getting supported currencies...
+cartservice | 2024-11-18T07:00:23Z GetCartAsync called with userId=5e004f2d-a61a-45b2-840d-6bfd47a2be43
+frontend | 2024-11-18T07:00:24Z request started
+currencyservice | 2024-11-18T07:00:24Z conversion request successful
+frontend | 2024-11-18T07:00:24Z request complete
+frontend | 2024-11-18T07:00:24Z request started
+adservice | 2024-11-18T07:00:25Z received ad request (context_words=[clothing, tops])
+frontend | 2024-11-18T07:00:25Z request started
+adservice | 2024-11-18T07:00:25Z received ad request (context_words=[])
+frontend | 2024-11-18T07:00:25Z request started
+currencyservice | 2024-11-18T07:00:25Z conversion request successful
+emailservice | 2024-11-18T07:00:25Z A request to send order confirmation email to wgarcia@example.net has been received.
+frontend | 2024-11-18T07:00:25Z request complete
+currencyservice | 2024-11-18T07:00:25Z conversion request successful
+cartservice | 2024-11-18T07:00:26Z GetCartAsync called with userId=e68474c6-7c27-4a5d-9e2c-d5e430b87e55
+frontend | 2024-11-18T07:00:26Z view user cart
+adservice | 2024-11-18T07:00:26Z received ad request (context_words=[hair, beauty])
+currencyservice | 2024-11-18T07:00:27Z conversion request successful
+currencyservice | 2024-11-18T07:00:27Z Getting supported currencies...
+frontend | 2024-11-18T07:00:27Z ENV_PLATFORM is: aws
+frontend | 2024-11-18T07:00:27Z request started
+shippingservice | 2024-11-18T07:00:27Z [GetQuote] completed request
+currencyservice | 2024-11-18T07:00:29Z conversion request successful
+adservice | 2024-11-18T07:00:29Z received ad request (context_words=[accessories])
+adservice | 2024-11-18T07:00:29Z received ad request (context_words=[accessories])
+currencyservice | 2024-11-18T07:00:30Z conversion request successful
+currencyservice | 2024-11-18T07:00:30Z conversion request successful
+recommendationservice | 2024-11-18T07:00:30Z [Recv ListRecommendations] product_ids=['LS4PSXUNUM', '66VCHSJNUP', 'OLJCESPC7Z', '0PUK6V6EV0', '2ZYFJ3GM2N']
+frontend | 2024-11-18T07:00:30Z request complete
+checkoutservice | 2024-11-18T07:00:30Z [PlaceOrder] user_id="cc66be0e-8e02-45b2-add1-49cd8f1b4b03" user_currency="EUR"
+checkoutservice | 2024-11-18T07:00:31Z failed to send order confirmation to "hineskathy@example.net": rpc error: code = Unavailable desc = upstream connect error or disconnect/reset before headers. retried and the latest reset reason: remote connection failure, transport failure reason: delayed connect error: Connection refused
+recommendationservice | 2024-11-18T07:00:31Z [Recv ListRecommendations] product_ids=['LS4PSXUNUM', '6E92ZMYYFZ', '9SIQT8TOJO', 'OLJCESPC7Z', '1YMWWN1N4O']
+cartservice | 2024-11-18T07:00:31Z GetCartAsync called with userId=58e83383-a5c9-4a61-9291-cb65bc2a888b
+shippingservice | 2024-11-18T07:00:32Z [GetQuote] received request
+cartservice | 2024-11-18T07:00:32Z GetCartAsync called with userId=d4e28c38-1561-4a66-b120-02013f892c20
+emailservice | 2024-11-18T07:00:33Z starting the email service in dummy mode.
+emailservice | 2024-11-18T07:00:33Z Profiler disabled.
+emailservice | 2024-11-18T07:00:33Z Traceback (most recent call last):
+    File "/email_server/email_server.py", line 199, in <module>
+      start(dummy_mode = True)
+    File "/email_server/email_server.py", line 127, in start
+      health_pb2_grpc.add_HealthServicer_to_server(service)
+emailservice | 2024-11-18T07:00:33Z TypeError: add_HealthServicer_to_server() missing 1 required positional argument: 'server'
+frontend | 2024-11-18T07:00:33Z serving product page
+currencyservice | 2024-11-18T07:00:33Z conversion request successful
+currencyservice | 2024-11-18T07:00:34Z Getting supported currencies...
+frontend | 2024-11-18T07:00:34Z request complete
+currencyservice | 2024-11-18T07:00:34Z Getting supported currencies...
+recommendationservice | 2024-11-18T07:00:34Z [Recv ListRecommendations] product_ids=['LS4PSXUNUM', '66VCHSJNUP', 'OLJCESPC7Z', '2ZYFJ3GM2N', '9SIQT8TOJO']
+frontend | 2024-11-18T07:00:35Z request started
+shippingservice | 2024-11-18T07:00:35Z [GetQuote] received request
+currencyservice | 2024-11-18T07:00:35Z conversion request successful
+checkoutservice | 2024-11-18T07:00:35Z failed to send order confirmation to "pateldennis@example.net": rpc error: code = Unavailable desc = no healthy upstream
+frontend | 2024-11-18T07:00:35Z request complete
+currencyservice | 2024-11-18T07:00:35Z conversion request successful
+frontend | 2024-11-18T07:00:36Z request started
+frontend | 2024-11-18T07:00:36Z request started
+currencyservice | 2024-11-18T07:00:36Z Getting supported currencies...
+currencyservice | 2024-11-18T07:00:37Z conversion request successful
+cartservice | 2024-11-18T07:00:37Z GetCartAsync called with userId=f3509d43-91d9-45a0-a174-70f597a55fb4
+frontend | 2024-11-18T07:00:37Z request complete
+shippingservice | 2024-11-18T07:00:38Z [GetQuote] received request
+emailservice | 2024-11-18T07:00:39Z starting the email service in dummy mode.
+emailservice | 2024-11-18T07:00:39Z Profiler disabled.
+emailservice | 2024-11-18T07:00:39Z Traceback (most recent call last):
+    File "/email_server/email_server.py", line 199, in <module>
+      start(dummy_mode = True)
+    File "/email_server/email_server.py", line 127, in start
+      health_pb2_grpc.add_HealthServicer_to_server(service)
+emailservice | 2024-11-18T07:00:39Z TypeError: add_HealthServicer_to_server() missing 1 required positional argument: 'server'
+frontend | 2024-11-18T07:00:39Z request started
+adservice | 2024-11-18T07:00:39Z received ad request (context_words=[hair, beauty])
+currencyservice | 2024-11-18T07:00:40Z conversion request successful
+frontend | 2024-11-18T07:00:40Z request complete
+recommendationservice | 2024-11-18T07:00:41Z [Recv ListRecommendations] product_ids=['2ZYFJ3GM2N', '9SIQT8TOJO', '1YMWWN1N4O', 'L9ECAV7KIM', '0PUK6V6EV0']
+currencyservice | 2024-11-18T07:00:41Z conversion request successful
+frontend | 2024-11-18T07:00:41Z request complete
+frontend | 2024-11-18T07:00:41Z request started
+recommendationservice | 2024-11-18T07:00:41Z [Recv ListRecommendations] product_ids=['LS4PSXUNUM', '6E92ZMYYFZ', '0PUK6V6EV0', '2ZYFJ3GM2N', '1YMWWN1N4O']
+currencyservice | 2024-11-18T07:00:42Z conversion request successful
+frontend | 2024-11-18T07:00:42Z request complete
+recommendationservice | 2024-11-18T07:00:42Z [Recv ListRecommendations] product_ids=['9SIQT8TOJO', '66VCHSJNUP', 'LS4PSXUNUM', 'L9ECAV7KIM', '0PUK6V6EV0']
+currencyservice | 2024-11-18T07:00:42Z conversion request successful
+frontend | 2024-11-18T07:00:42Z request complete
+recommendationservice | 2024-11-18T07:00:43Z [Recv ListRecommendations] product_ids=['66VCHSJNUP', '1YMWWN1N4O', 'L9ECAV7KIM', '9SIQT8TOJO', '0PUK6V6EV0']
+currencyservice | 2024-11-18T07:00:43Z conversion request successful
+frontend | 2024-11-18T07:00:44Z request started
+adservice | 2024-11-18T07:00:45Z received ad request (context_words=[clothing, tops])
+currencyservice | 2024-11-18T07:00:45Z conversion request successful
+frontend | 2024-11-18T07:00:45Z request complete
+frontend | 2024-11-18T07:00:45Z ENV_PLATFORM is: aws
+currencyservice | 2024-11-18T07:00:45Z conversion request successful
+frontend | 2024-11-18T07:00:45Z request complete
+currencyservice | 2024-11-18T07:00:45Z conversion request successful
+shippingservice | 2024-11-18T07:00:45Z [ShipOrder] completed request
+checkoutservice | 2024-11-18T07:00:46Z failed to send order confirmation to "wrodgers@example.net": rpc error: code = Unavailable desc = no healthy upstream
+frontend | 2024-11-18T07:00:46Z request started
+adservice | 2024-11-18T07:00:46Z received ad request (context_words=[kitchen])
+currencyservice | 2024-11-18T07:00:46Z conversion request successful
+currencyservice | 2024-11-18T07:00:47Z Getting supported currencies...
+currencyservice | 2024-11-18T07:00:47Z conversion request successful
+frontend | 2024-11-18T07:00:48Z request complete
+recommendationservice | 2024-11-18T07:00:48Z [Recv ListRecommendations] product_ids=['6E92ZMYYFZ', 'L9ECAV7KIM', 'LS4PSXUNUM', '0PUK6V6EV0', '9SIQT8TOJO']
+currencyservice | 2024-11-18T07:00:48Z conversion request successful
+frontend | 2024-11-18T07:00:48Z request complete
+cartservice | 2024-11-18T07:00:49Z GetCartAsync called with userId=58e83383-a5c9-4a61-9291-cb65bc2a888b
+paymentservice | 2024-11-18T07:00:49Z PaymentService#Charge invoked with request {"amount":{"currency_code":"JPY","units":"23358","nanos":4422928},"credit_card":{"credit_card_number":"4915025870507350","credit_card_cvv":155,"credit_card_expiration_year":2050,"credit_card_expiration_month":12}}
+checkoutservice | 2024-11-18T07:00:49Z failed to send order confirmation to "vscott@example.net": rpc error: code = Unavailable desc = no healthy upstream
+frontend | 2024-11-18T07:00:49Z request started
+recommendationservice | 2024-11-18T07:00:49Z [Recv ListRecommendations] product_ids=['2ZYFJ3GM2N', '9SIQT8TOJO', '6E92ZMYYFZ', '0PUK6V6EV0', '1YMWWN1N4O']
+currencyservice | 2024-11-18T07:00:49Z conversion request successful
+adservice | 2024-11-18T07:00:50Z received ad request (context_words=[accessories])
+cartservice | 2024-11-18T07:00:50Z GetCartAsync called with userId=33421b66-55b6-413b-9ba9-3230c85c58dc
+shippingservice | 2024-11-18T07:00:50Z [GetQuote] received request
+currencyservice | 2024-11-18T07:00:50Z conversion request successful
+cartservice | 2024-11-18T07:00:51Z GetCartAsync called with userId=f3509d43-91d9-45a0-a174-70f597a55fb4
+frontend | 2024-11-18T07:00:51Z request started
+adservice | 2024-11-18T07:00:51Z received ad request (context_words=[kitchen])
+currencyservice | 2024-11-18T07:00:51Z conversion request successful
+cartservice | 2024-11-18T07:00:52Z GetCartAsync called with userId=736a09b5-665e-4823-8520-b8602b0bdbff
+frontend | 2024-11-18T07:00:52Z setting currency
+currencyservice | 2024-11-18T07:00:52Z conversion request successful
+currencyservice | 2024-11-18T07:00:53Z Getting supported currencies...
+recommendationservice | 2024-11-18T07:00:53Z [Recv ListRecommendations] product_ids=['6E92ZMYYFZ', 'LS4PSXUNUM', 'OLJCESPC7Z', '0PUK6V6EV0', 'L9ECAV7KIM']
+recommendationservice | 2024-11-18T07:00:53Z [Recv ListRecommendations] product_ids=['LS4PSXUNUM', 'OLJCESPC7Z', '0PUK6V6EV0', '6E92ZMYYFZ', '2ZYFJ3GM2N']
+cartservice | 2024-11-18T07:00:53Z GetCartAsync called with userId=c216dec4-2181-4773-8cc5-aa587ee59fcc
+cartservice | 2024-11-18T07:00:53Z GetCartAsync called with userId=b63bea0e-d05f-4589-be71-8fef43557432
+frontend | 2024-11-18T07:00:54Z request complete
+frontend | 2024-11-18T07:00:54Z request complete
+shippingservice | 2024-11-18T07:00:55Z [GetQuote] received request
+frontend | 2024-11-18T07:00:55Z request started
+adservice | 2024-11-18T07:00:56Z received ad request (context_words=[footwear])
+frontend | 2024-11-18T07:00:57Z home
+frontend | 2024-11-18T07:00:57Z request complete
+currencyservice | 2024-11-18T07:00:57Z conversion request successful
+cartservice | 2024-11-18T07:00:57Z GetCartAsync called with userId=79b6fc41-70d8-42ea-9810-1ae877ff7add
+frontend | 2024-11-18T07:00:58Z request complete
+emailservice | 2024-11-18T07:00:58Z starting the email service in dummy mode.
+emailservice | 2024-11-18T07:00:58Z Profiler disabled.
+emailservice | 2024-11-18T07:00:58Z Traceback (most recent call last):
+    File "/email_server/email_server.py", line 199, in <module>
+      start(dummy_mode = True)
+    File "/email_server/email_server.py", line 127, in start
+      health_pb2_grpc.add_HealthServicer_to_server(service)
+emailservice | 2024-11-18T07:00:58Z TypeError: add_HealthServicer_to_server() missing 1 required positional argument: 'server'
+currencyservice | 2024-11-18T07:00:59Z Getting supported currencies...
+frontend | 2024-11-18T07:00:59Z request started
+frontend | 2024-11-18T07:00:59Z request started
+currencyservice | 2024-11-18T07:00:59Z conversion request successful
+frontend | 2024-11-18T07:00:59Z serving product page
+currencyservice | 2024-11-18T07:01:00Z conversion request successful
+frontend | 2024-11-18T07:01:00Z request complete
+currencyservice | 2024-11-18T07:01:01Z Getting supported currencies...
+frontend | 2024-11-18T07:01:02Z request started
+cartservice | 2024-11-18T07:01:02Z GetCartAsync called with userId=d4e28c38-1561-4a66-b120-02013f892c20
+frontend | 2024-11-18T07:01:02Z serving product page
+currencyservice | 2024-11-18T07:01:02Z conversion request successful
+currencyservice | 2024-11-18T07:01:02Z conversion request successful
+cartservice | 2024-11-18T07:01:03Z GetCartAsync called with userId=79b6fc41-70d8-42ea-9810-1ae877ff7add
+frontend | 2024-11-18T07:01:04Z request started
+currencyservice | 2024-11-18T07:01:04Z conversion request successful
+checkoutservice | 2024-11-18T07:01:04Z payment went through (transaction_id: cd3412f9-a893-4594-afe8-8c44626a3b78)
+checkoutservice | 2024-11-18T07:01:04Z failed to send order confirmation to "ksparks@example.net": rpc error: code = Unavailable desc = no healthy upstream
+currencyservice | 2024-11-18T07:01:04Z conversion request successful
+frontend | 2024-11-18T07:01:04Z serving product page
+currencyservice | 2024-11-18T07:01:04Z Getting supported currencies...
+currencyservice | 2024-11-18T07:01:04Z conversion request successful
+frontend | 2024-11-18T07:01:04Z serving product page
+currencyservice | 2024-11-18T07:01:04Z Getting supported currencies...
+currencyservice | 2024-11-18T07:01:05Z Getting supported currencies...
+frontend | 2024-11-18T07:01:05Z request started
+currencyservice | 2024-11-18T07:01:05Z Getting supported currencies...
+recommendationservice | 2024-11-18T07:01:06Z [Recv ListRecommendations] product_ids=['LS4PSXUNUM', '6E92ZMYYFZ', '0PUK6V6EV0', '1YMWWN1N4O', '2ZYFJ3GM2N']
+cartservice | 2024-11-18T07:01:06Z GetCartAsync called with userId=0727db9d-83b9-44b7-acab-68a4f8f289c0
+frontend | 2024-11-18T07:01:06Z adding to cart
+currencyservice | 2024-11-18T07:01:06Z conversion request successful
+adservice | 2024-11-18T07:01:06Z received ad request (context_words=[])
+currencyservice | 2024-11-18T07:01:07Z conversion request successful
+frontend | 2024-11-18T07:01:07Z request complete
+cartservice | 2024-11-18T07:01:08Z GetCartAsync called with userId=acc735c5-72d0-48e6-b237-46a63eac4c4d
+frontend | 2024-11-18T07:01:08Z view user cart
+frontend | 2024-11-18T07:01:08Z home
+frontend | 2024-11-18T07:01:08Z request complete
+adservice | 2024-11-18T07:01:08Z received ad request (context_words=[decor, home])
+currencyservice | 2024-11-18T07:01:08Z conversion request successful
+currencyservice | 2024-11-18T07:01:08Z conversion request successful
+frontend | 2024-11-18T07:01:09Z request complete
+frontend | 2024-11-18T07:01:09Z home
+shippingservice | 2024-11-18T07:01:09Z [GetQuote] received request
+checkoutservice | 2024-11-18T07:01:09Z failed to send order confirmation to "ggibson@example.com": rpc error: code = Unavailable desc = no healthy upstream
+frontend | 2024-11-18T07:01:09Z ENV_PLATFORM is: aws
+currencyservice | 2024-11-18T07:01:09Z conversion request successful

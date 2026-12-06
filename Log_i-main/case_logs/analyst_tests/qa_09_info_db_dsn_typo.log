@@ -1,0 +1,9 @@
+2026-11-20T09:10:00.100Z INFO  service=orders-app component=Startup traceId=- event=application_started message="Сервис запущен"
+2026-11-20T09:10:00.300Z INFO  service=orders-app component=DbClient traceId=- event=db_connected message="Подключено к БД" dsn="postgres://orders-db.local:5432/app"
+2026-11-20T09:10:00.500Z INFO  service=orders-app component=Http traceId=d-001 event=request_started path="/orders"
+2026-11-20T09:10:00.700Z INFO  service=orders-app component=Http traceId=d-001 event=request_completed status=200
+2026-11-20T09:10:01.000Z INFO  service=orders-app component=Config traceId=- event=config_reload_started message="Перезагрузка конфигурации БД"
+2026-11-20T09:10:01.200Z INFO  service=orders-app component=Config traceId=- event=config_applied message="Применена строка подключения" dsn="postgres://orders-dp.local:5432/app"
+2026-11-20T09:10:01.600Z ERROR service=orders-app component=DbClient traceId=d-002 event=db_connect_failed message="could not translate host name 'orders-dp.local' to address: Name or service not known" exception="OperationalError"
+2026-11-20T09:10:01.800Z ERROR service=orders-app component=OrderService traceId=d-002 event=order_failed message="Не удалось сохранить заказ"
+2026-11-20T09:10:02.000Z ERROR service=orders-app component=Http traceId=d-002 event=request_completed message="Внутренняя ошибка сервера" status=500

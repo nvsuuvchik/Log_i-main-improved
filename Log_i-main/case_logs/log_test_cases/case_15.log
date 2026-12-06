@@ -1,0 +1,13 @@
+2026-11-19T16:00:00.100Z INFO  service=delivery-app component=Startup traceId=- event=application_started message="Сервис доставки запущен"
+2026-11-19T16:00:00.200Z INFO  service=delivery-app component=Http traceId=o-001 event=request_started message="Получен запрос" path="/delivery/quote"
+2026-11-19T16:00:00.240Z INFO  service=delivery-app component=CarrierClient traceId=o-001 event=quote_received message="Тариф перевозчика получен" durationMs=31
+2026-11-19T16:00:00.260Z INFO  service=delivery-app component=Http traceId=o-001 event=request_completed message="Тариф рассчитан" status=200
+2026-11-19T16:00:00.500Z WARN  service=delivery-app component=TemplateCache traceId=- event=cache_miss message="Шаблон адреса отсутствует в кеше"
+2026-11-19T16:00:00.530Z INFO  service=delivery-app component=TemplateCache traceId=- event=template_loaded message="Шаблон загружен"
+2026-11-19T16:00:00.800Z INFO  service=delivery-app component=Http traceId=o-002 event=request_started message="Получен запрос" path="/delivery/quote"
+2026-11-19T16:00:00.850Z ERROR service=delivery-app component=DeliveryService traceId=o-002 event=quote_failed message="Не удалось рассчитать стоимость доставки"
+2026-11-19T16:00:00.870Z ERROR service=delivery-app component=Http traceId=o-002 event=request_completed message="Внутренняя ошибка сервера" status=500
+2026-11-19T16:00:01.100Z INFO  service=delivery-app component=Http traceId=o-003 event=request_started message="Получен запрос" path="/delivery/quote"
+2026-11-19T16:00:01.150Z ERROR service=delivery-app component=DeliveryService traceId=o-003 event=quote_failed message="Не удалось рассчитать стоимость доставки"
+2026-11-19T16:00:01.170Z ERROR service=delivery-app component=Http traceId=o-003 event=request_completed message="Внутренняя ошибка сервера" status=500
+2026-11-19T16:00:01.300Z INFO  service=delivery-app component=Http traceId=o-004 event=request_completed message="Проверка жизни сервиса" path="/health" status=200

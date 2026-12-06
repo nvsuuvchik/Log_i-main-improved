@@ -1,0 +1,1000 @@
+2026-11-20T12:00:00.100Z INFO  service=api-gateway component=Startup traceId=- event=application_started message="Приложение запущено" version="2.3"
+2026-11-20T12:00:00.200Z INFO  service=api-gateway component=JwksCache traceId=- event=keys_loaded message="Загружены публичные ключи подписи" kid="key-A" refreshIntervalMs=1000 refreshOnUnknownKid=true
+2026-11-20T12:00:00.300Z INFO  service=api-gateway component=Http traceId=e-0001 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:00.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0001 event=catalog_received message="Публичный каталог получен" durationMs=70 itemCount=8
+2026-11-20T12:00:00.500Z INFO  service=api-gateway component=Http traceId=e-0001 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:00.600Z INFO  service=api-gateway component=Http traceId=e-0002 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:00.700Z INFO  service=api-gateway component=CatalogClient traceId=e-0002 event=catalog_received message="Публичный каталог получен" durationMs=9 itemCount=8
+2026-11-20T12:00:00.800Z INFO  service=api-gateway component=Http traceId=e-0002 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:00.900Z INFO  service=api-gateway component=Http traceId=e-0003 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T12:00:01.000Z INFO  service=api-gateway component=Http traceId=e-0004 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:01.100Z INFO  service=api-gateway component=CatalogClient traceId=e-0004 event=catalog_received message="Публичный каталог получен" durationMs=6 itemCount=15
+2026-11-20T12:00:01.200Z INFO  service=api-gateway component=Http traceId=e-0004 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:01.300Z INFO  service=api-gateway component=Http traceId=e-0005 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:01.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0005 event=catalog_received message="Публичный каталог получен" durationMs=22 itemCount=8
+2026-11-20T12:00:01.500Z INFO  service=api-gateway component=Http traceId=e-0005 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:01.600Z INFO  service=api-gateway component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=12
+2026-11-20T12:00:01.700Z INFO  service=api-gateway component=Config traceId=- event=config_applied message="Изменены параметры обновления публичных ключей" oldRefreshIntervalMs=1000 newRefreshIntervalMs=86400000 oldRefreshOnUnknownKid=true newRefreshOnUnknownKid=false
+2026-11-20T12:00:01.800Z INFO  service=api-gateway component=JwksCache traceId=- event=refresh_scheduled message="Следующее обновление ключей запланировано" intervalMs=86400000 cachedKid="key-A"
+2026-11-20T12:00:01.900Z INFO  service=api-gateway component=Http traceId=e-0006 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:02.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0006 event=catalog_received message="Публичный каталог получен" durationMs=38 itemCount=11
+2026-11-20T12:00:02.100Z INFO  service=api-gateway component=Http traceId=e-0006 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:02.200Z INFO  service=api-gateway component=Http traceId=e-0007 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:02.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0007 event=catalog_received message="Публичный каталог получен" durationMs=10 itemCount=2
+2026-11-20T12:00:02.400Z INFO  service=api-gateway component=Http traceId=e-0007 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:02.500Z INFO  service=api-gateway component=Http traceId=e-0008 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:02.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0008 event=catalog_received message="Публичный каталог получен" durationMs=15 itemCount=15
+2026-11-20T12:00:02.700Z INFO  service=api-gateway component=Http traceId=e-0008 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:02.800Z INFO  service=api-gateway component=Http traceId=e-0009 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:02.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0009 event=catalog_received message="Публичный каталог получен" durationMs=20 itemCount=5
+2026-11-20T12:00:03.000Z INFO  service=api-gateway component=Http traceId=e-0009 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:03.100Z INFO  service=api-gateway component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=3000
+2026-11-20T12:00:03.200Z INFO  service=api-gateway component=Http traceId=e-0010 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:03.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0010 event=catalog_received message="Публичный каталог получен" durationMs=28 itemCount=8
+2026-11-20T12:00:03.400Z INFO  service=api-gateway component=Http traceId=e-0010 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:03.500Z INFO  service=api-gateway component=Http traceId=e-0011 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:03.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0011 event=catalog_received message="Публичный каталог получен" durationMs=25 itemCount=16
+2026-11-20T12:00:03.700Z INFO  service=api-gateway component=Http traceId=e-0011 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:03.800Z INFO  service=api-gateway component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=7
+2026-11-20T12:00:03.900Z INFO  service=api-gateway component=Http traceId=e-0012 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:04.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0012 event=catalog_received message="Публичный каталог получен" durationMs=60 itemCount=16
+2026-11-20T12:00:04.100Z INFO  service=api-gateway component=Http traceId=e-0012 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:04.200Z INFO  service=api-gateway component=Http traceId=e-0013 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:04.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0013 event=catalog_received message="Публичный каталог получен" durationMs=27 itemCount=19
+2026-11-20T12:00:04.400Z INFO  service=api-gateway component=Http traceId=e-0013 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:04.500Z INFO  service=api-gateway component=Http traceId=e-0014 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:04.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0014 event=catalog_received message="Публичный каталог получен" durationMs=35 itemCount=2
+2026-11-20T12:00:04.700Z INFO  service=api-gateway component=Http traceId=e-0014 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:04.800Z INFO  service=api-gateway component=Http traceId=e-0015 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:04.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0015 event=catalog_received message="Публичный каталог получен" durationMs=36 itemCount=20
+2026-11-20T12:00:05.000Z INFO  service=api-gateway component=Http traceId=e-0015 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:05.100Z INFO  service=api-gateway component=Http traceId=e-0016 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:05.200Z INFO  service=api-gateway component=CatalogClient traceId=e-0016 event=catalog_received message="Публичный каталог получен" durationMs=14 itemCount=20
+2026-11-20T12:00:05.300Z INFO  service=api-gateway component=Http traceId=e-0016 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:05.400Z INFO  service=api-gateway component=Http traceId=e-0017 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:05.500Z INFO  service=api-gateway component=CatalogClient traceId=e-0017 event=catalog_received message="Публичный каталог получен" durationMs=5 itemCount=3
+2026-11-20T12:00:05.600Z INFO  service=api-gateway component=Http traceId=e-0017 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:05.700Z INFO  service=api-gateway component=Http traceId=e-0018 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:05.800Z INFO  service=api-gateway component=CatalogClient traceId=e-0018 event=catalog_received message="Публичный каталог получен" durationMs=33 itemCount=12
+2026-11-20T12:00:05.900Z INFO  service=api-gateway component=Http traceId=e-0018 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:06.000Z INFO  service=api-gateway component=Http traceId=e-0019 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:06.100Z INFO  service=api-gateway component=CatalogClient traceId=e-0019 event=catalog_received message="Публичный каталог получен" durationMs=11 itemCount=20
+2026-11-20T12:00:06.200Z INFO  service=api-gateway component=Http traceId=e-0019 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:06.300Z INFO  service=api-gateway component=Http traceId=e-0020 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:06.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0020 event=catalog_received message="Публичный каталог получен" durationMs=66 itemCount=1
+2026-11-20T12:00:06.500Z INFO  service=api-gateway component=Http traceId=e-0020 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:06.600Z INFO  service=api-gateway component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=157
+2026-11-20T12:00:06.700Z INFO  service=api-gateway component=Http traceId=e-0021 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T12:00:06.800Z INFO  service=api-gateway component=Http traceId=e-0022 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:06.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0022 event=catalog_received message="Публичный каталог получен" durationMs=25 itemCount=19
+2026-11-20T12:00:07.000Z INFO  service=api-gateway component=Http traceId=e-0022 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:07.100Z INFO  service=api-gateway component=Http traceId=e-0023 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:07.200Z INFO  service=api-gateway component=CatalogClient traceId=e-0023 event=catalog_received message="Публичный каталог получен" durationMs=6 itemCount=4
+2026-11-20T12:00:07.300Z INFO  service=api-gateway component=Http traceId=e-0023 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:07.400Z INFO  service=api-gateway component=Http traceId=e-0024 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:07.500Z INFO  service=api-gateway component=CatalogClient traceId=e-0024 event=catalog_received message="Публичный каталог получен" durationMs=54 itemCount=2
+2026-11-20T12:00:07.600Z INFO  service=api-gateway component=Http traceId=e-0024 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:07.700Z INFO  service=api-gateway component=Http traceId=e-0025 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:07.800Z INFO  service=api-gateway component=CatalogClient traceId=e-0025 event=catalog_received message="Публичный каталог получен" durationMs=65 itemCount=19
+2026-11-20T12:00:07.900Z INFO  service=api-gateway component=Http traceId=e-0025 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:08.000Z INFO  service=api-gateway component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=13
+2026-11-20T12:00:08.100Z INFO  service=api-gateway component=Http traceId=e-0026 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:08.200Z INFO  service=api-gateway component=CatalogClient traceId=e-0026 event=catalog_received message="Публичный каталог получен" durationMs=31 itemCount=9
+2026-11-20T12:00:08.300Z INFO  service=api-gateway component=Http traceId=e-0026 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:08.400Z INFO  service=api-gateway component=Http traceId=e-0027 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:08.500Z INFO  service=api-gateway component=CatalogClient traceId=e-0027 event=catalog_received message="Публичный каталог получен" durationMs=12 itemCount=8
+2026-11-20T12:00:08.600Z INFO  service=api-gateway component=Http traceId=e-0027 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:08.700Z INFO  service=api-gateway component=Http traceId=e-0028 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:08.800Z INFO  service=api-gateway component=CatalogClient traceId=e-0028 event=catalog_received message="Публичный каталог получен" durationMs=25 itemCount=10
+2026-11-20T12:00:08.900Z INFO  service=api-gateway component=Http traceId=e-0028 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:09.000Z INFO  service=api-gateway component=Http traceId=e-0029 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:09.100Z INFO  service=api-gateway component=CatalogClient traceId=e-0029 event=catalog_received message="Публичный каталог получен" durationMs=69 itemCount=12
+2026-11-20T12:00:09.200Z INFO  service=api-gateway component=Http traceId=e-0029 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:09.300Z INFO  service=api-gateway component=Http traceId=e-0030 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:09.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0030 event=catalog_received message="Публичный каталог получен" durationMs=51 itemCount=9
+2026-11-20T12:00:09.500Z INFO  service=api-gateway component=Http traceId=e-0030 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:09.600Z INFO  service=api-gateway component=Http traceId=e-0031 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T12:00:09.700Z INFO  service=api-gateway component=Http traceId=e-0032 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:09.800Z INFO  service=api-gateway component=CatalogClient traceId=e-0032 event=catalog_received message="Публичный каталог получен" durationMs=29 itemCount=18
+2026-11-20T12:00:09.900Z INFO  service=api-gateway component=Http traceId=e-0032 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:10.000Z INFO  service=api-gateway component=Http traceId=e-0033 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:10.100Z INFO  service=api-gateway component=CatalogClient traceId=e-0033 event=catalog_received message="Публичный каталог получен" durationMs=19 itemCount=8
+2026-11-20T12:00:10.200Z INFO  service=api-gateway component=Http traceId=e-0033 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:10.300Z INFO  service=api-gateway component=Http traceId=e-0034 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:10.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0034 event=catalog_received message="Публичный каталог получен" durationMs=33 itemCount=20
+2026-11-20T12:00:10.500Z INFO  service=api-gateway component=Http traceId=e-0034 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:10.600Z INFO  service=api-gateway component=Http traceId=e-0035 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:10.700Z INFO  service=api-gateway component=CatalogClient traceId=e-0035 event=catalog_received message="Публичный каталог получен" durationMs=69 itemCount=14
+2026-11-20T12:00:10.800Z INFO  service=api-gateway component=Http traceId=e-0035 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:10.900Z INFO  service=api-gateway component=Http traceId=e-0036 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:11.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0036 event=catalog_received message="Публичный каталог получен" durationMs=8 itemCount=15
+2026-11-20T12:00:11.100Z INFO  service=api-gateway component=Http traceId=e-0036 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:11.200Z INFO  service=api-gateway component=Http traceId=e-0037 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:11.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0037 event=catalog_received message="Публичный каталог получен" durationMs=11 itemCount=1
+2026-11-20T12:00:11.400Z INFO  service=api-gateway component=Http traceId=e-0037 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:11.500Z INFO  service=api-gateway component=Http traceId=e-0038 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:11.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0038 event=catalog_received message="Публичный каталог получен" durationMs=27 itemCount=7
+2026-11-20T12:00:11.700Z INFO  service=api-gateway component=Http traceId=e-0038 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:11.800Z INFO  service=api-gateway component=Http traceId=e-0039 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:11.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0039 event=catalog_received message="Публичный каталог получен" durationMs=19 itemCount=6
+2026-11-20T12:00:12.000Z INFO  service=api-gateway component=Http traceId=e-0039 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:12.100Z INFO  service=api-gateway component=Http traceId=e-0040 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:12.200Z INFO  service=api-gateway component=CatalogClient traceId=e-0040 event=catalog_received message="Публичный каталог получен" durationMs=5 itemCount=13
+2026-11-20T12:00:12.300Z INFO  service=api-gateway component=Http traceId=e-0040 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:12.400Z INFO  service=api-gateway component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=39
+2026-11-20T12:00:12.500Z INFO  service=api-gateway component=Http traceId=e-0041 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:12.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0041 event=catalog_received message="Публичный каталог получен" durationMs=7 itemCount=4
+2026-11-20T12:00:12.700Z INFO  service=api-gateway component=Http traceId=e-0041 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:12.800Z INFO  service=api-gateway component=Http traceId=e-0042 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:12.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0042 event=catalog_received message="Публичный каталог получен" durationMs=57 itemCount=3
+2026-11-20T12:00:13.000Z INFO  service=api-gateway component=Http traceId=e-0042 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:13.100Z INFO  service=api-gateway component=Http traceId=e-0043 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:13.200Z INFO  service=api-gateway component=CatalogClient traceId=e-0043 event=catalog_received message="Публичный каталог получен" durationMs=70 itemCount=19
+2026-11-20T12:00:13.300Z INFO  service=api-gateway component=Http traceId=e-0043 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:13.400Z INFO  service=api-gateway component=Http traceId=e-0044 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:13.500Z INFO  service=api-gateway component=CatalogClient traceId=e-0044 event=catalog_received message="Публичный каталог получен" durationMs=21 itemCount=1
+2026-11-20T12:00:13.600Z INFO  service=api-gateway component=Http traceId=e-0044 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:13.700Z INFO  service=api-gateway component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=7
+2026-11-20T12:00:13.800Z INFO  service=api-gateway component=Http traceId=e-0045 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:13.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0045 event=catalog_received message="Публичный каталог получен" durationMs=37 itemCount=19
+2026-11-20T12:00:14.000Z INFO  service=api-gateway component=Http traceId=e-0045 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:14.100Z INFO  service=api-gateway component=Http traceId=e-0046 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:14.200Z INFO  service=api-gateway component=CatalogClient traceId=e-0046 event=catalog_received message="Публичный каталог получен" durationMs=53 itemCount=7
+2026-11-20T12:00:14.300Z INFO  service=api-gateway component=Http traceId=e-0046 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:14.400Z INFO  service=api-gateway component=Http traceId=e-0047 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:14.500Z INFO  service=api-gateway component=CatalogClient traceId=e-0047 event=catalog_received message="Публичный каталог получен" durationMs=30 itemCount=3
+2026-11-20T12:00:14.600Z INFO  service=api-gateway component=Http traceId=e-0047 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:14.700Z INFO  service=api-gateway component=Http traceId=e-0048 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:14.800Z INFO  service=api-gateway component=CatalogClient traceId=e-0048 event=catalog_received message="Публичный каталог получен" durationMs=24 itemCount=5
+2026-11-20T12:00:14.900Z INFO  service=api-gateway component=Http traceId=e-0048 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:15.000Z INFO  service=api-gateway component=Http traceId=e-0049 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:15.100Z INFO  service=api-gateway component=CatalogClient traceId=e-0049 event=catalog_received message="Публичный каталог получен" durationMs=47 itemCount=11
+2026-11-20T12:00:15.200Z INFO  service=api-gateway component=Http traceId=e-0049 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:15.300Z INFO  service=api-gateway component=Http traceId=e-0050 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:15.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0050 event=catalog_received message="Публичный каталог получен" durationMs=21 itemCount=3
+2026-11-20T12:00:15.500Z INFO  service=api-gateway component=Http traceId=e-0050 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:15.600Z INFO  service=api-gateway component=Http traceId=e-0051 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:15.700Z INFO  service=api-gateway component=CatalogClient traceId=e-0051 event=catalog_received message="Публичный каталог получен" durationMs=50 itemCount=13
+2026-11-20T12:00:15.800Z INFO  service=api-gateway component=Http traceId=e-0051 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:15.900Z INFO  service=api-gateway component=Http traceId=e-0052 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:16.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0052 event=catalog_received message="Публичный каталог получен" durationMs=9 itemCount=14
+2026-11-20T12:00:16.100Z INFO  service=api-gateway component=Http traceId=e-0052 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:16.200Z INFO  service=api-gateway component=Http traceId=e-0053 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:16.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0053 event=catalog_received message="Публичный каталог получен" durationMs=14 itemCount=4
+2026-11-20T12:00:16.400Z INFO  service=api-gateway component=Http traceId=e-0053 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:16.500Z INFO  service=api-gateway component=Http traceId=e-0054 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:16.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0054 event=catalog_received message="Публичный каталог получен" durationMs=43 itemCount=16
+2026-11-20T12:00:16.700Z INFO  service=api-gateway component=Http traceId=e-0054 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:16.800Z INFO  service=api-gateway component=Http traceId=e-0055 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:16.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0055 event=catalog_received message="Публичный каталог получен" durationMs=68 itemCount=4
+2026-11-20T12:00:17.000Z INFO  service=api-gateway component=Http traceId=e-0055 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:17.100Z INFO  service=api-gateway component=Http traceId=e-0056 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:17.200Z INFO  service=api-gateway component=CatalogClient traceId=e-0056 event=catalog_received message="Публичный каталог получен" durationMs=34 itemCount=8
+2026-11-20T12:00:17.300Z INFO  service=api-gateway component=Http traceId=e-0056 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:17.400Z INFO  service=api-gateway component=Http traceId=e-0057 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:17.500Z INFO  service=api-gateway component=CatalogClient traceId=e-0057 event=catalog_received message="Публичный каталог получен" durationMs=24 itemCount=1
+2026-11-20T12:00:17.600Z INFO  service=api-gateway component=Http traceId=e-0057 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:17.700Z INFO  service=api-gateway component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=187
+2026-11-20T12:00:17.800Z INFO  service=api-gateway component=Http traceId=e-0058 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:17.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0058 event=catalog_received message="Публичный каталог получен" durationMs=41 itemCount=3
+2026-11-20T12:00:18.000Z INFO  service=api-gateway component=Http traceId=e-0058 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:18.100Z INFO  service=api-gateway component=Http traceId=e-0059 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T12:00:18.200Z INFO  service=api-gateway component=Http traceId=e-0060 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:18.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0060 event=catalog_received message="Публичный каталог получен" durationMs=32 itemCount=19
+2026-11-20T12:00:18.400Z INFO  service=api-gateway component=Http traceId=e-0060 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:18.500Z INFO  service=api-gateway component=Http traceId=e-0061 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:18.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0061 event=catalog_received message="Публичный каталог получен" durationMs=19 itemCount=12
+2026-11-20T12:00:18.700Z INFO  service=api-gateway component=Http traceId=e-0061 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:18.800Z INFO  service=api-gateway component=Http traceId=e-0062 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:18.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0062 event=catalog_received message="Публичный каталог получен" durationMs=57 itemCount=3
+2026-11-20T12:00:19.000Z INFO  service=api-gateway component=Http traceId=e-0062 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:19.100Z INFO  service=api-gateway component=Http traceId=e-0063 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:19.200Z INFO  service=api-gateway component=CatalogClient traceId=e-0063 event=catalog_received message="Публичный каталог получен" durationMs=16 itemCount=18
+2026-11-20T12:00:19.300Z INFO  service=api-gateway component=Http traceId=e-0063 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:19.400Z INFO  service=api-gateway component=Http traceId=e-0064 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:19.500Z INFO  service=api-gateway component=CatalogClient traceId=e-0064 event=catalog_received message="Публичный каталог получен" durationMs=4 itemCount=18
+2026-11-20T12:00:19.600Z INFO  service=api-gateway component=Http traceId=e-0064 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:19.700Z INFO  service=api-gateway component=Http traceId=e-0065 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T12:00:19.800Z INFO  service=api-gateway component=Http traceId=e-0066 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:19.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0066 event=catalog_received message="Публичный каталог получен" durationMs=52 itemCount=1
+2026-11-20T12:00:20.000Z INFO  service=api-gateway component=Http traceId=e-0066 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:20.100Z INFO  service=api-gateway component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=54
+2026-11-20T12:00:20.200Z INFO  service=api-gateway component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=19
+2026-11-20T12:00:20.300Z INFO  service=api-gateway component=Http traceId=e-0067 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:20.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0067 event=catalog_received message="Публичный каталог получен" durationMs=40 itemCount=15
+2026-11-20T12:00:20.500Z INFO  service=api-gateway component=Http traceId=e-0067 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:20.600Z WARN  service=api-gateway component=Metrics traceId=- event=metrics_delivery_delayed message="Внешний сборщик метрик временно недоступен" dependency="metrics-collector"
+2026-11-20T12:00:20.700Z ERROR service=api-gateway component=Metrics traceId=- event=metrics_push_failed message="Не удалось отправить необязательные метрики" exception="SocketTimeoutException" affectsRequests=false
+2026-11-20T12:00:20.800Z INFO  service=api-gateway component=Metrics traceId=- event=metrics_push_completed message="Повторная отправка метрик завершена"
+2026-11-20T12:00:20.900Z INFO  service=api-gateway component=Http traceId=e-0068 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:21.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0068 event=catalog_received message="Публичный каталог получен" durationMs=29 itemCount=15
+2026-11-20T12:00:21.100Z INFO  service=api-gateway component=Http traceId=e-0068 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:21.200Z INFO  service=api-gateway component=Http traceId=e-0069 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:21.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0069 event=catalog_received message="Публичный каталог получен" durationMs=8 itemCount=19
+2026-11-20T12:00:21.400Z INFO  service=api-gateway component=Http traceId=e-0069 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:21.500Z INFO  service=api-gateway component=Http traceId=e-0070 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:21.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0070 event=catalog_received message="Публичный каталог получен" durationMs=51 itemCount=11
+2026-11-20T12:00:21.700Z INFO  service=api-gateway component=Http traceId=e-0070 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:21.800Z INFO  service=api-gateway component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=21700
+2026-11-20T12:00:21.900Z INFO  service=api-gateway component=Http traceId=e-0071 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:22.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0071 event=catalog_received message="Публичный каталог получен" durationMs=23 itemCount=17
+2026-11-20T12:00:22.100Z INFO  service=api-gateway component=Http traceId=e-0071 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:22.200Z INFO  service=api-gateway component=Http traceId=e-0072 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:22.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0072 event=catalog_received message="Публичный каталог получен" durationMs=39 itemCount=18
+2026-11-20T12:00:22.400Z INFO  service=api-gateway component=Http traceId=e-0072 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:22.500Z INFO  service=api-gateway component=Http traceId=e-0073 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:22.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0073 event=catalog_received message="Публичный каталог получен" durationMs=68 itemCount=14
+2026-11-20T12:00:22.700Z INFO  service=api-gateway component=Http traceId=e-0073 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:22.800Z INFO  service=api-gateway component=Http traceId=e-0074 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T12:00:22.900Z INFO  service=api-gateway component=Http traceId=e-0075 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:23.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0075 event=catalog_received message="Публичный каталог получен" durationMs=10 itemCount=4
+2026-11-20T12:00:23.100Z INFO  service=api-gateway component=Http traceId=e-0075 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:23.200Z INFO  service=api-gateway component=Http traceId=e-0076 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:23.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0076 event=catalog_received message="Публичный каталог получен" durationMs=68 itemCount=11
+2026-11-20T12:00:23.400Z INFO  service=api-gateway component=Http traceId=e-0076 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:23.500Z INFO  service=api-gateway component=Http traceId=e-0077 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T12:00:23.600Z INFO  service=api-gateway component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=3
+2026-11-20T12:00:23.700Z INFO  service=api-gateway component=Http traceId=e-0078 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:23.800Z INFO  service=api-gateway component=CatalogClient traceId=e-0078 event=catalog_received message="Публичный каталог получен" durationMs=26 itemCount=14
+2026-11-20T12:00:23.900Z INFO  service=api-gateway component=Http traceId=e-0078 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:24.000Z INFO  service=api-gateway component=Http traceId=e-0079 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:24.100Z INFO  service=api-gateway component=CatalogClient traceId=e-0079 event=catalog_received message="Публичный каталог получен" durationMs=55 itemCount=11
+2026-11-20T12:00:24.200Z INFO  service=api-gateway component=Http traceId=e-0079 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:24.300Z INFO  service=api-gateway component=Http traceId=e-0080 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:24.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0080 event=catalog_received message="Публичный каталог получен" durationMs=18 itemCount=16
+2026-11-20T12:00:24.500Z INFO  service=api-gateway component=Http traceId=e-0080 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:24.600Z INFO  service=api-gateway component=Http traceId=e-0081 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:24.700Z INFO  service=api-gateway component=CatalogClient traceId=e-0081 event=catalog_received message="Публичный каталог получен" durationMs=46 itemCount=1
+2026-11-20T12:00:24.800Z INFO  service=api-gateway component=Http traceId=e-0081 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:24.900Z INFO  service=api-gateway component=Http traceId=e-0082 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:25.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0082 event=catalog_received message="Публичный каталог получен" durationMs=32 itemCount=14
+2026-11-20T12:00:25.100Z INFO  service=api-gateway component=Http traceId=e-0082 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:25.200Z INFO  service=api-gateway component=Http traceId=e-0083 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:25.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0083 event=catalog_received message="Публичный каталог получен" durationMs=62 itemCount=17
+2026-11-20T12:00:25.400Z INFO  service=api-gateway component=Http traceId=e-0083 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:25.500Z INFO  service=api-gateway component=Http traceId=e-0084 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T12:00:25.600Z INFO  service=api-gateway component=Http traceId=e-0085 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T12:00:25.700Z INFO  service=api-gateway component=Http traceId=e-0086 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:25.800Z INFO  service=api-gateway component=CatalogClient traceId=e-0086 event=catalog_received message="Публичный каталог получен" durationMs=57 itemCount=19
+2026-11-20T12:00:25.900Z INFO  service=api-gateway component=Http traceId=e-0086 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:26.000Z INFO  service=api-gateway component=Http traceId=e-0087 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:26.100Z INFO  service=api-gateway component=CatalogClient traceId=e-0087 event=catalog_received message="Публичный каталог получен" durationMs=46 itemCount=20
+2026-11-20T12:00:26.200Z INFO  service=api-gateway component=Http traceId=e-0087 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:26.300Z INFO  service=api-gateway component=Http traceId=e-0088 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T12:00:26.400Z INFO  service=api-gateway component=Http traceId=e-0089 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:26.500Z INFO  service=api-gateway component=CatalogClient traceId=e-0089 event=catalog_received message="Публичный каталог получен" durationMs=21 itemCount=6
+2026-11-20T12:00:26.600Z INFO  service=api-gateway component=Http traceId=e-0089 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:26.700Z INFO  service=api-gateway component=Http traceId=e-0090 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:26.800Z INFO  service=api-gateway component=CatalogClient traceId=e-0090 event=catalog_received message="Публичный каталог получен" durationMs=64 itemCount=18
+2026-11-20T12:00:26.900Z INFO  service=api-gateway component=Http traceId=e-0090 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:27.000Z INFO  service=api-gateway component=Http traceId=e-0091 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:27.100Z INFO  service=api-gateway component=CatalogClient traceId=e-0091 event=catalog_received message="Публичный каталог получен" durationMs=65 itemCount=18
+2026-11-20T12:00:27.200Z INFO  service=api-gateway component=Http traceId=e-0091 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:27.300Z INFO  service=api-gateway component=Http traceId=e-0092 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:27.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0092 event=catalog_received message="Публичный каталог получен" durationMs=5 itemCount=7
+2026-11-20T12:00:27.500Z INFO  service=api-gateway component=Http traceId=e-0092 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:27.600Z INFO  service=api-gateway component=Http traceId=e-0093 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T12:00:27.700Z INFO  service=api-gateway component=Http traceId=e-0094 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:27.800Z INFO  service=api-gateway component=CatalogClient traceId=e-0094 event=catalog_received message="Публичный каталог получен" durationMs=7 itemCount=17
+2026-11-20T12:00:27.900Z INFO  service=api-gateway component=Http traceId=e-0094 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:28.000Z INFO  service=api-gateway component=Http traceId=e-0095 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:28.100Z INFO  service=api-gateway component=CatalogClient traceId=e-0095 event=catalog_received message="Публичный каталог получен" durationMs=33 itemCount=5
+2026-11-20T12:00:28.200Z INFO  service=api-gateway component=Http traceId=e-0095 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:28.300Z INFO  service=api-gateway component=Http traceId=e-0096 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T12:00:28.400Z INFO  service=api-gateway component=Http traceId=e-0097 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:28.500Z INFO  service=api-gateway component=CatalogClient traceId=e-0097 event=catalog_received message="Публичный каталог получен" durationMs=37 itemCount=10
+2026-11-20T12:00:28.600Z INFO  service=api-gateway component=Http traceId=e-0097 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:28.700Z INFO  service=api-gateway component=Http traceId=e-0098 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:28.800Z INFO  service=api-gateway component=CatalogClient traceId=e-0098 event=catalog_received message="Публичный каталог получен" durationMs=18 itemCount=10
+2026-11-20T12:00:28.900Z INFO  service=api-gateway component=Http traceId=e-0098 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:29.000Z INFO  service=api-gateway component=Http traceId=e-0099 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:29.100Z INFO  service=api-gateway component=CatalogClient traceId=e-0099 event=catalog_received message="Публичный каталог получен" durationMs=60 itemCount=2
+2026-11-20T12:00:29.200Z INFO  service=api-gateway component=Http traceId=e-0099 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:29.300Z INFO  service=api-gateway component=Http traceId=e-0100 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:29.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0100 event=catalog_received message="Публичный каталог получен" durationMs=5 itemCount=18
+2026-11-20T12:00:29.500Z INFO  service=api-gateway component=Http traceId=e-0100 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:29.600Z INFO  service=api-gateway component=Http traceId=e-0101 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:29.700Z INFO  service=api-gateway component=CatalogClient traceId=e-0101 event=catalog_received message="Публичный каталог получен" durationMs=56 itemCount=1
+2026-11-20T12:00:29.800Z INFO  service=api-gateway component=Http traceId=e-0101 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:29.900Z INFO  service=api-gateway component=Http traceId=e-0102 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:30.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0102 event=catalog_received message="Публичный каталог получен" durationMs=41 itemCount=18
+2026-11-20T12:00:30.100Z INFO  service=api-gateway component=Http traceId=e-0102 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:30.200Z INFO  service=api-gateway component=Http traceId=e-0103 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:30.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0103 event=catalog_received message="Публичный каталог получен" durationMs=42 itemCount=8
+2026-11-20T12:00:30.400Z INFO  service=api-gateway component=Http traceId=e-0103 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:30.500Z INFO  service=api-gateway component=Http traceId=e-0104 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:30.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0104 event=catalog_received message="Публичный каталог получен" durationMs=35 itemCount=2
+2026-11-20T12:00:30.700Z INFO  service=api-gateway component=Http traceId=e-0104 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:30.800Z INFO  service=api-gateway component=Http traceId=e-0105 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:30.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0105 event=catalog_received message="Публичный каталог получен" durationMs=11 itemCount=11
+2026-11-20T12:00:31.000Z INFO  service=api-gateway component=Http traceId=e-0105 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:31.100Z INFO  service=api-gateway component=Http traceId=e-0106 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:31.200Z INFO  service=api-gateway component=CatalogClient traceId=e-0106 event=catalog_received message="Публичный каталог получен" durationMs=23 itemCount=1
+2026-11-20T12:00:31.300Z INFO  service=api-gateway component=Http traceId=e-0106 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:31.400Z INFO  service=api-gateway component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=199
+2026-11-20T12:00:31.500Z INFO  service=api-gateway component=Http traceId=e-0107 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:31.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0107 event=catalog_received message="Публичный каталог получен" durationMs=9 itemCount=3
+2026-11-20T12:00:31.700Z INFO  service=api-gateway component=Http traceId=e-0107 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:31.800Z INFO  service=api-gateway component=Http traceId=e-0108 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:31.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0108 event=catalog_received message="Публичный каталог получен" durationMs=68 itemCount=4
+2026-11-20T12:00:32.000Z INFO  service=api-gateway component=Http traceId=e-0108 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:32.100Z INFO  service=api-gateway component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=108
+2026-11-20T12:00:32.200Z INFO  service=api-gateway component=Http traceId=e-0109 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:32.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0109 event=catalog_received message="Публичный каталог получен" durationMs=38 itemCount=3
+2026-11-20T12:00:32.400Z INFO  service=api-gateway component=Http traceId=e-0109 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:32.500Z INFO  service=api-gateway component=Http traceId=e-0110 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:32.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0110 event=catalog_received message="Публичный каталог получен" durationMs=18 itemCount=16
+2026-11-20T12:00:32.700Z INFO  service=api-gateway component=Http traceId=e-0110 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:32.800Z INFO  service=api-gateway component=Http traceId=e-0111 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:32.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0111 event=catalog_received message="Публичный каталог получен" durationMs=61 itemCount=9
+2026-11-20T12:00:33.000Z INFO  service=api-gateway component=Http traceId=e-0111 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:33.100Z INFO  service=api-gateway component=Http traceId=e-0112 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:33.200Z INFO  service=api-gateway component=CatalogClient traceId=e-0112 event=catalog_received message="Публичный каталог получен" durationMs=4 itemCount=14
+2026-11-20T12:00:33.300Z INFO  service=api-gateway component=Http traceId=e-0112 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:33.400Z INFO  service=api-gateway component=Http traceId=e-0113 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:33.500Z INFO  service=api-gateway component=CatalogClient traceId=e-0113 event=catalog_received message="Публичный каталог получен" durationMs=11 itemCount=17
+2026-11-20T12:00:33.600Z INFO  service=api-gateway component=Http traceId=e-0113 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:33.700Z INFO  service=api-gateway component=Http traceId=e-0114 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T12:00:33.800Z INFO  service=api-gateway component=Http traceId=e-0115 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:33.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0115 event=catalog_received message="Публичный каталог получен" durationMs=70 itemCount=2
+2026-11-20T12:00:34.000Z INFO  service=api-gateway component=Http traceId=e-0115 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:34.100Z INFO  service=api-gateway component=Http traceId=e-0116 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:34.200Z INFO  service=api-gateway component=CatalogClient traceId=e-0116 event=catalog_received message="Публичный каталог получен" durationMs=5 itemCount=17
+2026-11-20T12:00:34.300Z INFO  service=api-gateway component=Http traceId=e-0116 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:34.400Z INFO  service=api-gateway component=Http traceId=e-0117 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T12:00:34.500Z INFO  service=api-gateway component=Http traceId=e-0118 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T12:00:34.600Z INFO  service=api-gateway component=Http traceId=e-0119 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:34.700Z INFO  service=api-gateway component=CatalogClient traceId=e-0119 event=catalog_received message="Публичный каталог получен" durationMs=57 itemCount=1
+2026-11-20T12:00:34.800Z INFO  service=api-gateway component=Http traceId=e-0119 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:34.900Z INFO  service=api-gateway component=Http traceId=e-0120 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T12:00:35.000Z INFO  service=api-gateway component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=10
+2026-11-20T12:00:35.100Z INFO  service=api-gateway component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=15
+2026-11-20T12:00:35.200Z INFO  service=api-gateway component=Http traceId=e-0121 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:35.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0121 event=catalog_received message="Публичный каталог получен" durationMs=22 itemCount=19
+2026-11-20T12:00:35.400Z INFO  service=api-gateway component=Http traceId=e-0121 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:35.500Z INFO  service=api-gateway component=Http traceId=e-0122 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:35.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0122 event=catalog_received message="Публичный каталог получен" durationMs=49 itemCount=8
+2026-11-20T12:00:35.700Z INFO  service=api-gateway component=Http traceId=e-0122 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:35.800Z INFO  service=api-gateway component=Http traceId=e-0123 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:35.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0123 event=catalog_received message="Публичный каталог получен" durationMs=52 itemCount=14
+2026-11-20T12:00:36.000Z INFO  service=api-gateway component=Http traceId=e-0123 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:36.100Z INFO  service=api-gateway component=Http traceId=e-0124 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:36.200Z INFO  service=api-gateway component=CatalogClient traceId=e-0124 event=catalog_received message="Публичный каталог получен" durationMs=26 itemCount=15
+2026-11-20T12:00:36.300Z INFO  service=api-gateway component=Http traceId=e-0124 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:36.400Z INFO  service=api-gateway component=Http traceId=e-0125 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:36.500Z INFO  service=api-gateway component=CatalogClient traceId=e-0125 event=catalog_received message="Публичный каталог получен" durationMs=55 itemCount=4
+2026-11-20T12:00:36.600Z INFO  service=api-gateway component=Http traceId=e-0125 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:36.700Z INFO  service=api-gateway component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=78
+2026-11-20T12:00:36.800Z INFO  service=api-gateway component=Http traceId=e-0126 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:36.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0126 event=catalog_received message="Публичный каталог получен" durationMs=23 itemCount=7
+2026-11-20T12:00:37.000Z INFO  service=api-gateway component=Http traceId=e-0126 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:37.100Z INFO  service=api-gateway component=Http traceId=e-0127 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:37.200Z INFO  service=api-gateway component=CatalogClient traceId=e-0127 event=catalog_received message="Публичный каталог получен" durationMs=12 itemCount=18
+2026-11-20T12:00:37.300Z INFO  service=api-gateway component=Http traceId=e-0127 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:37.400Z INFO  service=api-gateway component=Http traceId=e-0128 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:37.500Z INFO  service=api-gateway component=CatalogClient traceId=e-0128 event=catalog_received message="Публичный каталог получен" durationMs=24 itemCount=6
+2026-11-20T12:00:37.600Z INFO  service=api-gateway component=Http traceId=e-0128 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:37.700Z INFO  service=api-gateway component=Http traceId=e-0129 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:37.800Z INFO  service=api-gateway component=CatalogClient traceId=e-0129 event=catalog_received message="Публичный каталог получен" durationMs=58 itemCount=19
+2026-11-20T12:00:37.900Z INFO  service=api-gateway component=Http traceId=e-0129 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:38.000Z INFO  service=api-gateway component=Http traceId=e-0130 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:38.100Z INFO  service=api-gateway component=CatalogClient traceId=e-0130 event=catalog_received message="Публичный каталог получен" durationMs=26 itemCount=11
+2026-11-20T12:00:38.200Z INFO  service=api-gateway component=Http traceId=e-0130 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:38.300Z INFO  service=api-gateway component=Http traceId=e-0131 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:38.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0131 event=catalog_received message="Публичный каталог получен" durationMs=63 itemCount=10
+2026-11-20T12:00:38.500Z INFO  service=api-gateway component=Http traceId=e-0131 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:38.600Z INFO  service=api-gateway component=Http traceId=e-0132 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:38.700Z INFO  service=api-gateway component=CatalogClient traceId=e-0132 event=catalog_received message="Публичный каталог получен" durationMs=49 itemCount=1
+2026-11-20T12:00:38.800Z INFO  service=api-gateway component=Http traceId=e-0132 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:38.900Z INFO  service=api-gateway component=Http traceId=e-0133 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:39.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0133 event=catalog_received message="Публичный каталог получен" durationMs=26 itemCount=3
+2026-11-20T12:00:39.100Z INFO  service=api-gateway component=Http traceId=e-0133 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:39.200Z INFO  service=api-gateway component=Http traceId=e-0134 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:39.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0134 event=catalog_received message="Публичный каталог получен" durationMs=40 itemCount=18
+2026-11-20T12:00:39.400Z INFO  service=api-gateway component=Http traceId=e-0134 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:39.500Z INFO  service=api-gateway component=Http traceId=e-0135 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:39.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0135 event=catalog_received message="Публичный каталог получен" durationMs=39 itemCount=12
+2026-11-20T12:00:39.700Z INFO  service=api-gateway component=Http traceId=e-0135 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:39.800Z INFO  service=api-gateway component=Http traceId=e-0136 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:39.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0136 event=catalog_received message="Публичный каталог получен" durationMs=68 itemCount=10
+2026-11-20T12:00:40.000Z INFO  service=api-gateway component=Http traceId=e-0136 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:40.100Z INFO  service=api-gateway component=Http traceId=e-0137 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:40.200Z INFO  service=api-gateway component=CatalogClient traceId=e-0137 event=catalog_received message="Публичный каталог получен" durationMs=12 itemCount=15
+2026-11-20T12:00:40.300Z INFO  service=api-gateway component=Http traceId=e-0137 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:40.400Z INFO  service=api-gateway component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=16
+2026-11-20T12:00:40.500Z INFO  service=api-gateway component=Http traceId=e-0138 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:40.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0138 event=catalog_received message="Публичный каталог получен" durationMs=66 itemCount=15
+2026-11-20T12:00:40.700Z INFO  service=api-gateway component=Http traceId=e-0138 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:40.800Z INFO  service=api-gateway component=Http traceId=e-0139 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:40.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0139 event=catalog_received message="Публичный каталог получен" durationMs=5 itemCount=16
+2026-11-20T12:00:41.000Z INFO  service=api-gateway component=Http traceId=e-0139 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:41.100Z INFO  service=api-gateway component=Http traceId=e-0140 event=request_started message="Запрошен личный кабинет" path="/profile" method="GET"
+2026-11-20T12:00:41.200Z INFO  service=api-gateway component=TokenValidator traceId=e-0140 event=token_validated message="Подпись токена проверена" kid="key-A"
+2026-11-20T12:00:41.300Z INFO  service=api-gateway component=Http traceId=e-0140 event=request_completed message="Профиль получен" status=200
+2026-11-20T12:00:41.400Z INFO  service=api-gateway component=Http traceId=e-0141 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:41.500Z INFO  service=api-gateway component=CatalogClient traceId=e-0141 event=catalog_received message="Публичный каталог получен" durationMs=9 itemCount=8
+2026-11-20T12:00:41.600Z INFO  service=api-gateway component=Http traceId=e-0141 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:41.700Z INFO  service=api-gateway component=Http traceId=e-0142 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T12:00:41.800Z INFO  service=api-gateway component=Http traceId=e-0143 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:41.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0143 event=catalog_received message="Публичный каталог получен" durationMs=19 itemCount=20
+2026-11-20T12:00:42.000Z INFO  service=api-gateway component=Http traceId=e-0143 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:42.100Z INFO  service=api-gateway component=Http traceId=e-0144 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:42.200Z INFO  service=api-gateway component=CatalogClient traceId=e-0144 event=catalog_received message="Публичный каталог получен" durationMs=8 itemCount=9
+2026-11-20T12:00:42.300Z INFO  service=api-gateway component=Http traceId=e-0144 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:42.400Z INFO  service=api-gateway component=Http traceId=e-0145 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:42.500Z INFO  service=api-gateway component=CatalogClient traceId=e-0145 event=catalog_received message="Публичный каталог получен" durationMs=21 itemCount=13
+2026-11-20T12:00:42.600Z INFO  service=api-gateway component=Http traceId=e-0145 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:42.700Z INFO  service=api-gateway component=Http traceId=e-0146 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:42.800Z INFO  service=api-gateway component=CatalogClient traceId=e-0146 event=catalog_received message="Публичный каталог получен" durationMs=41 itemCount=15
+2026-11-20T12:00:42.900Z INFO  service=api-gateway component=Http traceId=e-0146 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:43.000Z INFO  service=api-gateway component=Http traceId=e-0147 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:43.100Z INFO  service=api-gateway component=CatalogClient traceId=e-0147 event=catalog_received message="Публичный каталог получен" durationMs=47 itemCount=16
+2026-11-20T12:00:43.200Z INFO  service=api-gateway component=Http traceId=e-0147 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:43.300Z INFO  service=api-gateway component=Http traceId=e-0148 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:43.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0148 event=catalog_received message="Публичный каталог получен" durationMs=4 itemCount=5
+2026-11-20T12:00:43.500Z INFO  service=api-gateway component=Http traceId=e-0148 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:43.600Z INFO  service=api-gateway component=Http traceId=e-0149 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:43.700Z INFO  service=api-gateway component=CatalogClient traceId=e-0149 event=catalog_received message="Публичный каталог получен" durationMs=52 itemCount=17
+2026-11-20T12:00:43.800Z INFO  service=api-gateway component=Http traceId=e-0149 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:43.900Z INFO  service=api-gateway component=Http traceId=e-0150 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:44.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0150 event=catalog_received message="Публичный каталог получен" durationMs=48 itemCount=7
+2026-11-20T12:00:44.100Z INFO  service=api-gateway component=Http traceId=e-0150 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:44.200Z INFO  service=api-gateway component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=44100
+2026-11-20T12:00:44.300Z INFO  service=api-gateway component=Http traceId=e-0151 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:44.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0151 event=catalog_received message="Публичный каталог получен" durationMs=4 itemCount=7
+2026-11-20T12:00:44.500Z INFO  service=api-gateway component=Http traceId=e-0151 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:44.600Z INFO  service=api-gateway component=Http traceId=e-0152 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:44.700Z INFO  service=api-gateway component=CatalogClient traceId=e-0152 event=catalog_received message="Публичный каталог получен" durationMs=37 itemCount=9
+2026-11-20T12:00:44.800Z INFO  service=api-gateway component=Http traceId=e-0152 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:44.900Z INFO  service=api-gateway component=Http traceId=e-0153 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:45.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0153 event=catalog_received message="Публичный каталог получен" durationMs=49 itemCount=6
+2026-11-20T12:00:45.100Z INFO  service=api-gateway component=Http traceId=e-0153 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:45.200Z INFO  service=api-gateway component=Http traceId=e-0154 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:45.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0154 event=catalog_received message="Публичный каталог получен" durationMs=37 itemCount=6
+2026-11-20T12:00:45.400Z INFO  service=api-gateway component=Http traceId=e-0154 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:45.500Z INFO  service=api-gateway component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=2
+2026-11-20T12:00:45.600Z INFO  service=api-gateway component=Http traceId=e-0155 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:45.700Z INFO  service=api-gateway component=CatalogClient traceId=e-0155 event=catalog_received message="Публичный каталог получен" durationMs=31 itemCount=6
+2026-11-20T12:00:45.800Z INFO  service=api-gateway component=Http traceId=e-0155 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:45.900Z INFO  service=api-gateway component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=10
+2026-11-20T12:00:46.000Z INFO  service=api-gateway component=Http traceId=e-0156 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:46.100Z INFO  service=api-gateway component=CatalogClient traceId=e-0156 event=catalog_received message="Публичный каталог получен" durationMs=24 itemCount=7
+2026-11-20T12:00:46.200Z INFO  service=api-gateway component=Http traceId=e-0156 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:46.300Z INFO  service=api-gateway component=Http traceId=e-0157 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:46.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0157 event=catalog_received message="Публичный каталог получен" durationMs=10 itemCount=2
+2026-11-20T12:00:46.500Z INFO  service=api-gateway component=Http traceId=e-0157 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:46.600Z INFO  service=api-gateway component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=15
+2026-11-20T12:00:46.700Z INFO  service=api-gateway component=Http traceId=e-0158 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:46.800Z INFO  service=api-gateway component=CatalogClient traceId=e-0158 event=catalog_received message="Публичный каталог получен" durationMs=27 itemCount=9
+2026-11-20T12:00:46.900Z INFO  service=api-gateway component=Http traceId=e-0158 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:47.000Z INFO  service=api-gateway component=Http traceId=e-0159 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:47.100Z INFO  service=api-gateway component=CatalogClient traceId=e-0159 event=catalog_received message="Публичный каталог получен" durationMs=51 itemCount=18
+2026-11-20T12:00:47.200Z INFO  service=api-gateway component=Http traceId=e-0159 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:47.300Z INFO  service=api-gateway component=Http traceId=e-0160 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:47.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0160 event=catalog_received message="Публичный каталог получен" durationMs=14 itemCount=20
+2026-11-20T12:00:47.500Z INFO  service=api-gateway component=Http traceId=e-0160 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:47.600Z INFO  service=api-gateway component=Http traceId=e-0161 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:47.700Z INFO  service=api-gateway component=CatalogClient traceId=e-0161 event=catalog_received message="Публичный каталог получен" durationMs=59 itemCount=14
+2026-11-20T12:00:47.800Z INFO  service=api-gateway component=Http traceId=e-0161 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:47.900Z INFO  service=api-gateway component=Http traceId=e-0162 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:48.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0162 event=catalog_received message="Публичный каталог получен" durationMs=9 itemCount=1
+2026-11-20T12:00:48.100Z INFO  service=api-gateway component=Http traceId=e-0162 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:48.200Z INFO  service=api-gateway component=Http traceId=e-0163 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T12:00:48.300Z INFO  service=api-gateway component=Http traceId=e-0164 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:48.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0164 event=catalog_received message="Публичный каталог получен" durationMs=4 itemCount=12
+2026-11-20T12:00:48.500Z INFO  service=api-gateway component=Http traceId=e-0164 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:48.600Z INFO  service=api-gateway component=Http traceId=e-0165 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:48.700Z INFO  service=api-gateway component=CatalogClient traceId=e-0165 event=catalog_received message="Публичный каталог получен" durationMs=27 itemCount=20
+2026-11-20T12:00:48.800Z INFO  service=api-gateway component=Http traceId=e-0165 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:48.900Z INFO  service=api-gateway component=Http traceId=e-0166 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:49.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0166 event=catalog_received message="Публичный каталог получен" durationMs=27 itemCount=4
+2026-11-20T12:00:49.100Z INFO  service=api-gateway component=Http traceId=e-0166 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:49.200Z INFO  service=api-gateway component=Http traceId=e-0167 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:49.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0167 event=catalog_received message="Публичный каталог получен" durationMs=16 itemCount=10
+2026-11-20T12:00:49.400Z INFO  service=api-gateway component=Http traceId=e-0167 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:49.500Z INFO  service=api-gateway component=Http traceId=e-0168 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:49.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0168 event=catalog_received message="Публичный каталог получен" durationMs=13 itemCount=4
+2026-11-20T12:00:49.700Z INFO  service=api-gateway component=Http traceId=e-0168 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:49.800Z INFO  service=api-gateway component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=13
+2026-11-20T12:00:49.900Z INFO  service=api-gateway component=Http traceId=e-0169 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:50.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0169 event=catalog_received message="Публичный каталог получен" durationMs=42 itemCount=9
+2026-11-20T12:00:50.100Z INFO  service=api-gateway component=Http traceId=e-0169 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:50.200Z INFO  service=api-gateway component=Http traceId=e-0170 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T12:00:50.300Z INFO  service=api-gateway component=Http traceId=e-0171 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:50.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0171 event=catalog_received message="Публичный каталог получен" durationMs=13 itemCount=2
+2026-11-20T12:00:50.500Z INFO  service=api-gateway component=Http traceId=e-0171 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:50.600Z INFO  service=api-gateway component=Http traceId=e-0172 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:50.700Z INFO  service=api-gateway component=CatalogClient traceId=e-0172 event=catalog_received message="Публичный каталог получен" durationMs=54 itemCount=2
+2026-11-20T12:00:50.800Z INFO  service=api-gateway component=Http traceId=e-0172 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:50.900Z INFO  service=api-gateway component=Http traceId=e-0173 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:51.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0173 event=catalog_received message="Публичный каталог получен" durationMs=5 itemCount=16
+2026-11-20T12:00:51.100Z INFO  service=api-gateway component=Http traceId=e-0173 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:51.200Z INFO  service=api-gateway component=Http traceId=e-0174 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:51.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0174 event=catalog_received message="Публичный каталог получен" durationMs=10 itemCount=2
+2026-11-20T12:00:51.400Z INFO  service=api-gateway component=Http traceId=e-0174 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:51.500Z INFO  service=api-gateway component=Http traceId=e-0175 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:51.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0175 event=catalog_received message="Публичный каталог получен" durationMs=63 itemCount=1
+2026-11-20T12:00:51.700Z INFO  service=api-gateway component=Http traceId=e-0175 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:51.800Z INFO  service=api-gateway component=Http traceId=e-0176 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:51.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0176 event=catalog_received message="Публичный каталог получен" durationMs=61 itemCount=15
+2026-11-20T12:00:52.000Z INFO  service=api-gateway component=Http traceId=e-0176 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:52.100Z INFO  service=api-gateway component=Http traceId=e-0177 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:52.200Z INFO  service=api-gateway component=CatalogClient traceId=e-0177 event=catalog_received message="Публичный каталог получен" durationMs=49 itemCount=15
+2026-11-20T12:00:52.300Z INFO  service=api-gateway component=Http traceId=e-0177 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:52.400Z INFO  service=api-gateway component=Http traceId=e-0178 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:52.500Z INFO  service=api-gateway component=CatalogClient traceId=e-0178 event=catalog_received message="Публичный каталог получен" durationMs=38 itemCount=14
+2026-11-20T12:00:52.600Z INFO  service=api-gateway component=Http traceId=e-0178 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:52.700Z INFO  service=api-gateway component=Http traceId=e-0179 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:52.800Z INFO  service=api-gateway component=CatalogClient traceId=e-0179 event=catalog_received message="Публичный каталог получен" durationMs=52 itemCount=9
+2026-11-20T12:00:52.900Z INFO  service=api-gateway component=Http traceId=e-0179 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:53.000Z INFO  service=api-gateway component=Http traceId=e-0180 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:53.100Z INFO  service=api-gateway component=CatalogClient traceId=e-0180 event=catalog_received message="Публичный каталог получен" durationMs=16 itemCount=14
+2026-11-20T12:00:53.200Z INFO  service=api-gateway component=Http traceId=e-0180 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:53.300Z INFO  service=api-gateway component=Http traceId=e-0181 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:53.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0181 event=catalog_received message="Публичный каталог получен" durationMs=48 itemCount=19
+2026-11-20T12:00:53.500Z INFO  service=api-gateway component=Http traceId=e-0181 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:53.600Z INFO  service=api-gateway component=Http traceId=e-0182 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:53.700Z INFO  service=api-gateway component=CatalogClient traceId=e-0182 event=catalog_received message="Публичный каталог получен" durationMs=54 itemCount=2
+2026-11-20T12:00:53.800Z INFO  service=api-gateway component=Http traceId=e-0182 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:53.900Z INFO  service=api-gateway component=Http traceId=e-0183 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:54.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0183 event=catalog_received message="Публичный каталог получен" durationMs=45 itemCount=4
+2026-11-20T12:00:54.100Z INFO  service=api-gateway component=Http traceId=e-0183 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:54.200Z INFO  service=api-gateway component=Http traceId=e-0184 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:54.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0184 event=catalog_received message="Публичный каталог получен" durationMs=23 itemCount=18
+2026-11-20T12:00:54.400Z INFO  service=api-gateway component=Http traceId=e-0184 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:54.500Z INFO  service=api-gateway component=Http traceId=e-0185 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T12:00:54.600Z INFO  service=api-gateway component=Http traceId=e-0186 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:54.700Z INFO  service=api-gateway component=CatalogClient traceId=e-0186 event=catalog_received message="Публичный каталог получен" durationMs=46 itemCount=14
+2026-11-20T12:00:54.800Z INFO  service=api-gateway component=Http traceId=e-0186 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:54.900Z INFO  service=api-gateway component=Http traceId=e-0187 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:55.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0187 event=catalog_received message="Публичный каталог получен" durationMs=41 itemCount=1
+2026-11-20T12:00:55.100Z INFO  service=api-gateway component=Http traceId=e-0187 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:55.200Z INFO  service=api-gateway component=Http traceId=e-0188 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:55.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0188 event=catalog_received message="Публичный каталог получен" durationMs=26 itemCount=8
+2026-11-20T12:00:55.400Z INFO  service=api-gateway component=Http traceId=e-0188 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:55.500Z INFO  service=api-gateway component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=12
+2026-11-20T12:00:55.600Z INFO  service=api-gateway component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=6
+2026-11-20T12:00:55.700Z INFO  service=api-gateway component=Http traceId=e-0189 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:55.800Z INFO  service=api-gateway component=CatalogClient traceId=e-0189 event=catalog_received message="Публичный каталог получен" durationMs=23 itemCount=1
+2026-11-20T12:00:55.900Z INFO  service=api-gateway component=Http traceId=e-0189 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:56.000Z INFO  service=api-gateway component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=87
+2026-11-20T12:00:56.100Z INFO  service=api-gateway component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=56000
+2026-11-20T12:00:56.200Z INFO  service=api-gateway component=Http traceId=e-0190 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:56.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0190 event=catalog_received message="Публичный каталог получен" durationMs=24 itemCount=11
+2026-11-20T12:00:56.400Z INFO  service=api-gateway component=Http traceId=e-0190 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:56.500Z INFO  service=api-gateway component=Http traceId=e-0191 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T12:00:56.600Z INFO  service=api-gateway component=Http traceId=e-0192 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:56.700Z INFO  service=api-gateway component=CatalogClient traceId=e-0192 event=catalog_received message="Публичный каталог получен" durationMs=40 itemCount=15
+2026-11-20T12:00:56.800Z INFO  service=api-gateway component=Http traceId=e-0192 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:56.900Z INFO  service=api-gateway component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=192
+2026-11-20T12:00:57.000Z INFO  service=api-gateway component=Http traceId=e-0193 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:57.100Z INFO  service=api-gateway component=CatalogClient traceId=e-0193 event=catalog_received message="Публичный каталог получен" durationMs=8 itemCount=3
+2026-11-20T12:00:57.200Z INFO  service=api-gateway component=Http traceId=e-0193 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:57.300Z INFO  service=api-gateway component=Http traceId=e-0194 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:57.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0194 event=catalog_received message="Публичный каталог получен" durationMs=40 itemCount=10
+2026-11-20T12:00:57.500Z INFO  service=api-gateway component=Http traceId=e-0194 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:57.600Z INFO  service=api-gateway component=Http traceId=e-0195 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:57.700Z INFO  service=api-gateway component=CatalogClient traceId=e-0195 event=catalog_received message="Публичный каталог получен" durationMs=4 itemCount=16
+2026-11-20T12:00:57.800Z INFO  service=api-gateway component=Http traceId=e-0195 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:57.900Z INFO  service=api-gateway component=Http traceId=e-0196 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:58.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0196 event=catalog_received message="Публичный каталог получен" durationMs=55 itemCount=12
+2026-11-20T12:00:58.100Z INFO  service=api-gateway component=Http traceId=e-0196 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:58.200Z INFO  service=api-gateway component=Http traceId=e-0197 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:58.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0197 event=catalog_received message="Публичный каталог получен" durationMs=19 itemCount=5
+2026-11-20T12:00:58.400Z INFO  service=api-gateway component=Http traceId=e-0197 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:58.500Z INFO  service=api-gateway component=Http traceId=e-0198 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:58.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0198 event=catalog_received message="Публичный каталог получен" durationMs=17 itemCount=17
+2026-11-20T12:00:58.700Z INFO  service=api-gateway component=Http traceId=e-0198 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:58.800Z INFO  service=api-gateway component=Http traceId=e-0199 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:58.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0199 event=catalog_received message="Публичный каталог получен" durationMs=29 itemCount=10
+2026-11-20T12:00:59.000Z INFO  service=api-gateway component=Http traceId=e-0199 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:59.100Z INFO  service=api-gateway component=Http traceId=e-0200 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:59.200Z INFO  service=api-gateway component=CatalogClient traceId=e-0200 event=catalog_received message="Публичный каталог получен" durationMs=12 itemCount=18
+2026-11-20T12:00:59.300Z INFO  service=api-gateway component=Http traceId=e-0200 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:59.400Z INFO  service=api-gateway component=Http traceId=e-0201 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:59.500Z INFO  service=api-gateway component=CatalogClient traceId=e-0201 event=catalog_received message="Публичный каталог получен" durationMs=18 itemCount=15
+2026-11-20T12:00:59.600Z INFO  service=api-gateway component=Http traceId=e-0201 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:00:59.700Z INFO  service=api-gateway component=Http traceId=e-0202 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:00:59.800Z INFO  service=api-gateway component=CatalogClient traceId=e-0202 event=catalog_received message="Публичный каталог получен" durationMs=37 itemCount=8
+2026-11-20T12:00:59.900Z INFO  service=api-gateway component=Http traceId=e-0202 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:00.000Z INFO  service=api-gateway component=Http traceId=e-0203 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:00.100Z INFO  service=api-gateway component=CatalogClient traceId=e-0203 event=catalog_received message="Публичный каталог получен" durationMs=17 itemCount=2
+2026-11-20T12:01:00.200Z INFO  service=api-gateway component=Http traceId=e-0203 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:00.300Z INFO  service=api-gateway component=Http traceId=e-0204 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:00.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0204 event=catalog_received message="Публичный каталог получен" durationMs=52 itemCount=15
+2026-11-20T12:01:00.500Z INFO  service=api-gateway component=Http traceId=e-0204 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:00.600Z INFO  service=api-gateway component=Http traceId=e-0205 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:00.700Z INFO  service=api-gateway component=CatalogClient traceId=e-0205 event=catalog_received message="Публичный каталог получен" durationMs=32 itemCount=15
+2026-11-20T12:01:00.800Z INFO  service=api-gateway component=Http traceId=e-0205 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:00.900Z INFO  service=api-gateway component=Http traceId=e-0206 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:01.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0206 event=catalog_received message="Публичный каталог получен" durationMs=36 itemCount=17
+2026-11-20T12:01:01.100Z INFO  service=api-gateway component=Http traceId=e-0206 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:01.200Z INFO  service=api-gateway component=Http traceId=e-0207 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:01.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0207 event=catalog_received message="Публичный каталог получен" durationMs=26 itemCount=18
+2026-11-20T12:01:01.400Z INFO  service=api-gateway component=Http traceId=e-0207 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:01.500Z INFO  service=api-gateway component=Http traceId=e-0208 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:01.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0208 event=catalog_received message="Публичный каталог получен" durationMs=18 itemCount=17
+2026-11-20T12:01:01.700Z INFO  service=api-gateway component=Http traceId=e-0208 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:01.800Z INFO  service=api-gateway component=Http traceId=e-0209 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:01.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0209 event=catalog_received message="Публичный каталог получен" durationMs=8 itemCount=19
+2026-11-20T12:01:02.000Z INFO  service=api-gateway component=Http traceId=e-0209 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:02.100Z INFO  service=api-gateway component=Http traceId=e-0210 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:02.200Z INFO  service=api-gateway component=CatalogClient traceId=e-0210 event=catalog_received message="Публичный каталог получен" durationMs=46 itemCount=10
+2026-11-20T12:01:02.300Z INFO  service=api-gateway component=Http traceId=e-0210 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:02.400Z INFO  service=api-gateway component=Http traceId=e-0211 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:02.500Z INFO  service=api-gateway component=CatalogClient traceId=e-0211 event=catalog_received message="Публичный каталог получен" durationMs=60 itemCount=15
+2026-11-20T12:01:02.600Z INFO  service=api-gateway component=Http traceId=e-0211 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:02.700Z INFO  service=api-gateway component=Http traceId=e-0212 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:02.800Z INFO  service=api-gateway component=CatalogClient traceId=e-0212 event=catalog_received message="Публичный каталог получен" durationMs=23 itemCount=12
+2026-11-20T12:01:02.900Z INFO  service=api-gateway component=Http traceId=e-0212 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:03.000Z INFO  service=api-gateway component=Http traceId=e-0213 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:03.100Z INFO  service=api-gateway component=CatalogClient traceId=e-0213 event=catalog_received message="Публичный каталог получен" durationMs=45 itemCount=7
+2026-11-20T12:01:03.200Z INFO  service=api-gateway component=Http traceId=e-0213 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:03.300Z INFO  service=api-gateway component=Http traceId=e-0214 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:03.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0214 event=catalog_received message="Публичный каталог получен" durationMs=62 itemCount=9
+2026-11-20T12:01:03.500Z INFO  service=api-gateway component=Http traceId=e-0214 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:03.600Z INFO  service=api-gateway component=Http traceId=e-0215 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:03.700Z INFO  service=api-gateway component=CatalogClient traceId=e-0215 event=catalog_received message="Публичный каталог получен" durationMs=52 itemCount=14
+2026-11-20T12:01:03.800Z INFO  service=api-gateway component=Http traceId=e-0215 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:03.900Z INFO  service=api-gateway component=Http traceId=e-0216 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:04.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0216 event=catalog_received message="Публичный каталог получен" durationMs=14 itemCount=2
+2026-11-20T12:01:04.100Z INFO  service=api-gateway component=Http traceId=e-0216 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:04.200Z INFO  service=api-gateway component=Http traceId=e-0217 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:04.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0217 event=catalog_received message="Публичный каталог получен" durationMs=21 itemCount=11
+2026-11-20T12:01:04.400Z INFO  service=api-gateway component=Http traceId=e-0217 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:04.500Z INFO  service=api-gateway component=Http traceId=e-0218 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:04.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0218 event=catalog_received message="Публичный каталог получен" durationMs=16 itemCount=14
+2026-11-20T12:01:04.700Z INFO  service=api-gateway component=Http traceId=e-0218 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:04.800Z INFO  service=api-gateway component=Http traceId=e-0219 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:04.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0219 event=catalog_received message="Публичный каталог получен" durationMs=34 itemCount=15
+2026-11-20T12:01:05.000Z INFO  service=api-gateway component=Http traceId=e-0219 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:05.100Z INFO  service=api-gateway component=Http traceId=e-0220 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:05.200Z INFO  service=api-gateway component=CatalogClient traceId=e-0220 event=catalog_received message="Публичный каталог получен" durationMs=28 itemCount=11
+2026-11-20T12:01:05.300Z INFO  service=api-gateway component=Http traceId=e-0220 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:05.400Z INFO  service=api-gateway component=Http traceId=e-0221 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:05.500Z INFO  service=api-gateway component=CatalogClient traceId=e-0221 event=catalog_received message="Публичный каталог получен" durationMs=42 itemCount=7
+2026-11-20T12:01:05.600Z INFO  service=api-gateway component=Http traceId=e-0221 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:05.700Z INFO  service=api-gateway component=Http traceId=e-0222 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:05.800Z INFO  service=api-gateway component=CatalogClient traceId=e-0222 event=catalog_received message="Публичный каталог получен" durationMs=50 itemCount=17
+2026-11-20T12:01:05.900Z INFO  service=api-gateway component=Http traceId=e-0222 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:06.000Z INFO  service=api-gateway component=Http traceId=e-0223 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:06.100Z INFO  service=api-gateway component=CatalogClient traceId=e-0223 event=catalog_received message="Публичный каталог получен" durationMs=33 itemCount=19
+2026-11-20T12:01:06.200Z INFO  service=api-gateway component=Http traceId=e-0223 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:06.300Z INFO  service=api-gateway component=Http traceId=e-0224 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:06.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0224 event=catalog_received message="Публичный каталог получен" durationMs=16 itemCount=18
+2026-11-20T12:01:06.500Z INFO  service=api-gateway component=Http traceId=e-0224 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:06.600Z INFO  service=api-gateway component=Http traceId=e-0225 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:06.700Z INFO  service=api-gateway component=CatalogClient traceId=e-0225 event=catalog_received message="Публичный каталог получен" durationMs=45 itemCount=12
+2026-11-20T12:01:06.800Z INFO  service=api-gateway component=Http traceId=e-0225 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:06.900Z INFO  service=api-gateway component=Http traceId=e-0226 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:07.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0226 event=catalog_received message="Публичный каталог получен" durationMs=8 itemCount=3
+2026-11-20T12:01:07.100Z INFO  service=api-gateway component=Http traceId=e-0226 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:07.200Z INFO  service=api-gateway component=Http traceId=e-0227 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:07.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0227 event=catalog_received message="Публичный каталог получен" durationMs=63 itemCount=9
+2026-11-20T12:01:07.400Z INFO  service=api-gateway component=Http traceId=e-0227 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:07.500Z INFO  service=api-gateway component=Http traceId=e-0228 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:07.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0228 event=catalog_received message="Публичный каталог получен" durationMs=30 itemCount=13
+2026-11-20T12:01:07.700Z INFO  service=api-gateway component=Http traceId=e-0228 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:07.800Z INFO  service=api-gateway component=Http traceId=e-0229 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:07.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0229 event=catalog_received message="Публичный каталог получен" durationMs=9 itemCount=1
+2026-11-20T12:01:08.000Z INFO  service=api-gateway component=Http traceId=e-0229 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:08.100Z INFO  service=api-gateway component=Http traceId=e-0230 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:08.200Z INFO  service=api-gateway component=CatalogClient traceId=e-0230 event=catalog_received message="Публичный каталог получен" durationMs=57 itemCount=20
+2026-11-20T12:01:08.300Z INFO  service=api-gateway component=Http traceId=e-0230 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:08.400Z INFO  service=api-gateway component=Http traceId=e-0231 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:08.500Z INFO  service=api-gateway component=CatalogClient traceId=e-0231 event=catalog_received message="Публичный каталог получен" durationMs=34 itemCount=6
+2026-11-20T12:01:08.600Z INFO  service=api-gateway component=Http traceId=e-0231 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:08.700Z INFO  service=api-gateway component=Http traceId=e-0232 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:08.800Z INFO  service=api-gateway component=CatalogClient traceId=e-0232 event=catalog_received message="Публичный каталог получен" durationMs=32 itemCount=16
+2026-11-20T12:01:08.900Z INFO  service=api-gateway component=Http traceId=e-0232 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:09.000Z INFO  service=api-gateway component=Http traceId=e-0233 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:09.100Z INFO  service=api-gateway component=CatalogClient traceId=e-0233 event=catalog_received message="Публичный каталог получен" durationMs=18 itemCount=16
+2026-11-20T12:01:09.200Z INFO  service=api-gateway component=Http traceId=e-0233 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:09.300Z INFO  service=api-gateway component=Http traceId=e-0234 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:09.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0234 event=catalog_received message="Публичный каталог получен" durationMs=63 itemCount=17
+2026-11-20T12:01:09.500Z INFO  service=api-gateway component=Http traceId=e-0234 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:09.600Z INFO  service=api-gateway component=Http traceId=e-0235 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:09.700Z INFO  service=api-gateway component=CatalogClient traceId=e-0235 event=catalog_received message="Публичный каталог получен" durationMs=26 itemCount=3
+2026-11-20T12:01:09.800Z INFO  service=api-gateway component=Http traceId=e-0235 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:09.900Z INFO  service=api-gateway component=Http traceId=e-0236 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:10.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0236 event=catalog_received message="Публичный каталог получен" durationMs=46 itemCount=17
+2026-11-20T12:01:10.100Z INFO  service=api-gateway component=Http traceId=e-0236 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:10.200Z INFO  service=api-gateway component=Http traceId=e-0237 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:10.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0237 event=catalog_received message="Публичный каталог получен" durationMs=64 itemCount=3
+2026-11-20T12:01:10.400Z INFO  service=api-gateway component=Http traceId=e-0237 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:10.500Z INFO  service=api-gateway component=Http traceId=e-0238 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:10.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0238 event=catalog_received message="Публичный каталог получен" durationMs=66 itemCount=17
+2026-11-20T12:01:10.700Z INFO  service=api-gateway component=Http traceId=e-0238 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:10.800Z INFO  service=api-gateway component=Http traceId=e-0239 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:10.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0239 event=catalog_received message="Публичный каталог получен" durationMs=66 itemCount=4
+2026-11-20T12:01:11.000Z INFO  service=api-gateway component=Http traceId=e-0239 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:11.100Z INFO  service=api-gateway component=Http traceId=e-0240 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:11.200Z INFO  service=api-gateway component=CatalogClient traceId=e-0240 event=catalog_received message="Публичный каталог получен" durationMs=35 itemCount=15
+2026-11-20T12:01:11.300Z INFO  service=api-gateway component=Http traceId=e-0240 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:11.400Z INFO  service=api-gateway component=Http traceId=e-0241 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:11.500Z INFO  service=api-gateway component=CatalogClient traceId=e-0241 event=catalog_received message="Публичный каталог получен" durationMs=21 itemCount=6
+2026-11-20T12:01:11.600Z INFO  service=api-gateway component=Http traceId=e-0241 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:11.700Z INFO  service=api-gateway component=Http traceId=e-0242 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:11.800Z INFO  service=api-gateway component=CatalogClient traceId=e-0242 event=catalog_received message="Публичный каталог получен" durationMs=7 itemCount=9
+2026-11-20T12:01:11.900Z INFO  service=api-gateway component=Http traceId=e-0242 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:12.000Z INFO  service=api-gateway component=Http traceId=e-0243 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:12.100Z INFO  service=api-gateway component=CatalogClient traceId=e-0243 event=catalog_received message="Публичный каталог получен" durationMs=11 itemCount=17
+2026-11-20T12:01:12.200Z INFO  service=api-gateway component=Http traceId=e-0243 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:12.300Z INFO  service=api-gateway component=Http traceId=e-0244 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:12.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0244 event=catalog_received message="Публичный каталог получен" durationMs=50 itemCount=18
+2026-11-20T12:01:12.500Z INFO  service=api-gateway component=Http traceId=e-0244 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:12.600Z INFO  service=api-gateway component=Http traceId=e-0245 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:12.700Z INFO  service=api-gateway component=CatalogClient traceId=e-0245 event=catalog_received message="Публичный каталог получен" durationMs=59 itemCount=7
+2026-11-20T12:01:12.800Z INFO  service=api-gateway component=Http traceId=e-0245 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:12.900Z INFO  service=api-gateway component=Http traceId=e-0246 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:13.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0246 event=catalog_received message="Публичный каталог получен" durationMs=10 itemCount=17
+2026-11-20T12:01:13.100Z INFO  service=api-gateway component=Http traceId=e-0246 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:13.200Z INFO  service=api-gateway component=Http traceId=e-0247 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:13.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0247 event=catalog_received message="Публичный каталог получен" durationMs=68 itemCount=14
+2026-11-20T12:01:13.400Z INFO  service=api-gateway component=Http traceId=e-0247 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:13.500Z INFO  service=api-gateway component=Http traceId=e-0248 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:13.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0248 event=catalog_received message="Публичный каталог получен" durationMs=58 itemCount=12
+2026-11-20T12:01:13.700Z INFO  service=api-gateway component=Http traceId=e-0248 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:13.800Z INFO  service=api-gateway component=Http traceId=e-0249 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:13.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0249 event=catalog_received message="Публичный каталог получен" durationMs=59 itemCount=4
+2026-11-20T12:01:14.000Z INFO  service=api-gateway component=Http traceId=e-0249 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:14.100Z INFO  service=api-gateway component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=28
+2026-11-20T12:01:14.200Z INFO  service=api-gateway component=Http traceId=e-0250 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:14.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0250 event=catalog_received message="Публичный каталог получен" durationMs=50 itemCount=2
+2026-11-20T12:01:14.400Z INFO  service=api-gateway component=Http traceId=e-0250 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:14.500Z INFO  service=api-gateway component=Http traceId=e-0251 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:14.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0251 event=catalog_received message="Публичный каталог получен" durationMs=17 itemCount=3
+2026-11-20T12:01:14.700Z INFO  service=api-gateway component=Http traceId=e-0251 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:14.800Z INFO  service=api-gateway component=Http traceId=e-0252 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:14.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0252 event=catalog_received message="Публичный каталог получен" durationMs=12 itemCount=9
+2026-11-20T12:01:15.000Z INFO  service=api-gateway component=Http traceId=e-0252 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:15.100Z INFO  service=api-gateway component=Http traceId=e-0253 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:15.200Z INFO  service=api-gateway component=CatalogClient traceId=e-0253 event=catalog_received message="Публичный каталог получен" durationMs=36 itemCount=12
+2026-11-20T12:01:15.300Z INFO  service=api-gateway component=Http traceId=e-0253 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:15.400Z INFO  service=api-gateway component=Http traceId=e-0254 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:15.500Z INFO  service=api-gateway component=CatalogClient traceId=e-0254 event=catalog_received message="Публичный каталог получен" durationMs=50 itemCount=6
+2026-11-20T12:01:15.600Z INFO  service=api-gateway component=Http traceId=e-0254 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:15.700Z INFO  service=api-gateway component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=37
+2026-11-20T12:01:15.800Z INFO  service=api-gateway component=Http traceId=e-0255 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:15.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0255 event=catalog_received message="Публичный каталог получен" durationMs=8 itemCount=1
+2026-11-20T12:01:16.000Z INFO  service=api-gateway component=Http traceId=e-0255 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:16.100Z INFO  service=api-gateway component=Http traceId=e-0256 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:16.200Z INFO  service=api-gateway component=CatalogClient traceId=e-0256 event=catalog_received message="Публичный каталог получен" durationMs=10 itemCount=12
+2026-11-20T12:01:16.300Z INFO  service=api-gateway component=Http traceId=e-0256 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:16.400Z INFO  service=api-gateway component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=98
+2026-11-20T12:01:16.500Z INFO  service=api-gateway component=Http traceId=e-0257 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:16.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0257 event=catalog_received message="Публичный каталог получен" durationMs=47 itemCount=10
+2026-11-20T12:01:16.700Z INFO  service=api-gateway component=Http traceId=e-0257 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:16.800Z INFO  service=api-gateway component=Http traceId=e-0258 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:16.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0258 event=catalog_received message="Публичный каталог получен" durationMs=41 itemCount=10
+2026-11-20T12:01:17.000Z INFO  service=api-gateway component=Http traceId=e-0258 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:17.100Z INFO  service=api-gateway component=Http traceId=e-0259 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:17.200Z INFO  service=api-gateway component=CatalogClient traceId=e-0259 event=catalog_received message="Публичный каталог получен" durationMs=41 itemCount=5
+2026-11-20T12:01:17.300Z INFO  service=api-gateway component=Http traceId=e-0259 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:17.400Z INFO  service=api-gateway component=Http traceId=e-0260 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:17.500Z INFO  service=api-gateway component=CatalogClient traceId=e-0260 event=catalog_received message="Публичный каталог получен" durationMs=22 itemCount=16
+2026-11-20T12:01:17.600Z INFO  service=api-gateway component=Http traceId=e-0260 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:17.700Z INFO  service=api-gateway component=Http traceId=e-0261 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:17.800Z INFO  service=api-gateway component=CatalogClient traceId=e-0261 event=catalog_received message="Публичный каталог получен" durationMs=69 itemCount=20
+2026-11-20T12:01:17.900Z INFO  service=api-gateway component=Http traceId=e-0261 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:18.000Z INFO  service=api-gateway component=Http traceId=e-0262 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:18.100Z INFO  service=api-gateway component=CatalogClient traceId=e-0262 event=catalog_received message="Публичный каталог получен" durationMs=44 itemCount=14
+2026-11-20T12:01:18.200Z INFO  service=api-gateway component=Http traceId=e-0262 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:18.300Z INFO  service=api-gateway component=Http traceId=e-0263 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:18.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0263 event=catalog_received message="Публичный каталог получен" durationMs=43 itemCount=11
+2026-11-20T12:01:18.500Z INFO  service=api-gateway component=Http traceId=e-0263 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:18.600Z INFO  service=api-gateway component=Http traceId=e-0264 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:18.700Z INFO  service=api-gateway component=CatalogClient traceId=e-0264 event=catalog_received message="Публичный каталог получен" durationMs=43 itemCount=5
+2026-11-20T12:01:18.800Z INFO  service=api-gateway component=Http traceId=e-0264 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:18.900Z INFO  service=api-gateway component=Http traceId=e-0265 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:19.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0265 event=catalog_received message="Публичный каталог получен" durationMs=56 itemCount=1
+2026-11-20T12:01:19.100Z INFO  service=api-gateway component=Http traceId=e-0265 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:19.200Z INFO  service=api-gateway component=Http traceId=e-0266 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:19.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0266 event=catalog_received message="Публичный каталог получен" durationMs=70 itemCount=8
+2026-11-20T12:01:19.400Z INFO  service=api-gateway component=Http traceId=e-0266 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:19.500Z INFO  service=api-gateway component=Http traceId=e-0267 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:19.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0267 event=catalog_received message="Публичный каталог получен" durationMs=23 itemCount=13
+2026-11-20T12:01:19.700Z INFO  service=api-gateway component=Http traceId=e-0267 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:19.800Z INFO  service=api-gateway component=Http traceId=e-0268 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:19.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0268 event=catalog_received message="Публичный каталог получен" durationMs=18 itemCount=12
+2026-11-20T12:01:20.000Z INFO  service=api-gateway component=Http traceId=e-0268 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:20.100Z INFO  service=api-gateway component=Http traceId=e-0269 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:20.200Z INFO  service=api-gateway component=CatalogClient traceId=e-0269 event=catalog_received message="Публичный каталог получен" durationMs=40 itemCount=11
+2026-11-20T12:01:20.300Z INFO  service=api-gateway component=Http traceId=e-0269 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:20.400Z INFO  service=api-gateway component=Http traceId=e-0270 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:20.500Z INFO  service=api-gateway component=CatalogClient traceId=e-0270 event=catalog_received message="Публичный каталог получен" durationMs=22 itemCount=19
+2026-11-20T12:01:20.600Z INFO  service=api-gateway component=Http traceId=e-0270 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:20.700Z INFO  service=api-gateway component=Http traceId=e-0271 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:20.800Z INFO  service=api-gateway component=CatalogClient traceId=e-0271 event=catalog_received message="Публичный каталог получен" durationMs=8 itemCount=10
+2026-11-20T12:01:20.900Z INFO  service=api-gateway component=Http traceId=e-0271 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:21.000Z INFO  service=api-gateway component=Http traceId=e-0272 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:21.100Z INFO  service=api-gateway component=CatalogClient traceId=e-0272 event=catalog_received message="Публичный каталог получен" durationMs=49 itemCount=15
+2026-11-20T12:01:21.200Z INFO  service=api-gateway component=Http traceId=e-0272 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:21.300Z INFO  service=api-gateway component=Http traceId=e-0273 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:21.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0273 event=catalog_received message="Публичный каталог получен" durationMs=69 itemCount=5
+2026-11-20T12:01:21.500Z INFO  service=api-gateway component=Http traceId=e-0273 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:21.600Z INFO  service=api-gateway component=Http traceId=e-0274 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:21.700Z INFO  service=api-gateway component=CatalogClient traceId=e-0274 event=catalog_received message="Публичный каталог получен" durationMs=67 itemCount=12
+2026-11-20T12:01:21.800Z INFO  service=api-gateway component=Http traceId=e-0274 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:21.900Z INFO  service=api-gateway component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=2
+2026-11-20T12:01:22.000Z INFO  service=api-gateway component=Http traceId=e-0275 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:22.100Z INFO  service=api-gateway component=CatalogClient traceId=e-0275 event=catalog_received message="Публичный каталог получен" durationMs=14 itemCount=14
+2026-11-20T12:01:22.200Z INFO  service=api-gateway component=Http traceId=e-0275 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:22.300Z INFO  service=api-gateway component=Http traceId=e-0276 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:22.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0276 event=catalog_received message="Публичный каталог получен" durationMs=62 itemCount=5
+2026-11-20T12:01:22.500Z INFO  service=api-gateway component=Http traceId=e-0276 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:22.600Z INFO  service=api-gateway component=Http traceId=e-0277 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:22.700Z INFO  service=api-gateway component=CatalogClient traceId=e-0277 event=catalog_received message="Публичный каталог получен" durationMs=65 itemCount=3
+2026-11-20T12:01:22.800Z INFO  service=api-gateway component=Http traceId=e-0277 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:22.900Z INFO  service=api-gateway component=Http traceId=e-0278 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:23.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0278 event=catalog_received message="Публичный каталог получен" durationMs=33 itemCount=11
+2026-11-20T12:01:23.100Z INFO  service=api-gateway component=Http traceId=e-0278 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:23.200Z INFO  service=api-gateway component=Http traceId=e-0279 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:23.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0279 event=catalog_received message="Публичный каталог получен" durationMs=51 itemCount=2
+2026-11-20T12:01:23.400Z INFO  service=api-gateway component=Http traceId=e-0279 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:23.500Z INFO  service=api-gateway component=Http traceId=e-0280 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:23.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0280 event=catalog_received message="Публичный каталог получен" durationMs=49 itemCount=14
+2026-11-20T12:01:23.700Z INFO  service=api-gateway component=Http traceId=e-0280 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:23.800Z INFO  service=api-gateway component=Http traceId=e-0281 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:23.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0281 event=catalog_received message="Публичный каталог получен" durationMs=32 itemCount=19
+2026-11-20T12:01:24.000Z INFO  service=api-gateway component=Http traceId=e-0281 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:24.100Z INFO  service=api-gateway component=Http traceId=e-0282 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:24.200Z INFO  service=api-gateway component=CatalogClient traceId=e-0282 event=catalog_received message="Публичный каталог получен" durationMs=30 itemCount=10
+2026-11-20T12:01:24.300Z INFO  service=api-gateway component=Http traceId=e-0282 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:24.400Z INFO  service=api-gateway component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=84300
+2026-11-20T12:01:24.500Z INFO  service=api-gateway component=Http traceId=e-0283 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:24.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0283 event=catalog_received message="Публичный каталог получен" durationMs=51 itemCount=14
+2026-11-20T12:01:24.700Z INFO  service=api-gateway component=Http traceId=e-0283 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:24.800Z INFO  service=api-gateway component=Http traceId=e-0284 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:24.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0284 event=catalog_received message="Публичный каталог получен" durationMs=34 itemCount=18
+2026-11-20T12:01:25.000Z INFO  service=api-gateway component=Http traceId=e-0284 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:25.100Z INFO  service=api-gateway component=Http traceId=e-0285 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:25.200Z INFO  service=api-gateway component=CatalogClient traceId=e-0285 event=catalog_received message="Публичный каталог получен" durationMs=64 itemCount=16
+2026-11-20T12:01:25.300Z INFO  service=api-gateway component=Http traceId=e-0285 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:25.400Z INFO  service=api-gateway component=Http traceId=e-0286 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:25.500Z INFO  service=api-gateway component=CatalogClient traceId=e-0286 event=catalog_received message="Публичный каталог получен" durationMs=23 itemCount=10
+2026-11-20T12:01:25.600Z INFO  service=api-gateway component=Http traceId=e-0286 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:25.700Z INFO  service=api-gateway component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=85600
+2026-11-20T12:01:25.800Z INFO  service=api-gateway component=Http traceId=e-0287 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:25.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0287 event=catalog_received message="Публичный каталог получен" durationMs=18 itemCount=12
+2026-11-20T12:01:26.000Z INFO  service=api-gateway component=Http traceId=e-0287 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:26.100Z INFO  service=api-gateway component=Http traceId=e-0288 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:26.200Z INFO  service=api-gateway component=CatalogClient traceId=e-0288 event=catalog_received message="Публичный каталог получен" durationMs=66 itemCount=12
+2026-11-20T12:01:26.300Z INFO  service=api-gateway component=Http traceId=e-0288 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:26.400Z INFO  service=api-gateway component=Http traceId=e-0289 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:26.500Z INFO  service=api-gateway component=CatalogClient traceId=e-0289 event=catalog_received message="Публичный каталог получен" durationMs=38 itemCount=6
+2026-11-20T12:01:26.600Z INFO  service=api-gateway component=Http traceId=e-0289 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:26.700Z INFO  service=api-gateway component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=86600
+2026-11-20T12:01:26.800Z INFO  service=api-gateway component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=38
+2026-11-20T12:01:26.900Z INFO  service=api-gateway component=Http traceId=e-0290 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:27.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0290 event=catalog_received message="Публичный каталог получен" durationMs=32 itemCount=20
+2026-11-20T12:01:27.100Z INFO  service=api-gateway component=Http traceId=e-0290 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:27.200Z INFO  service=api-gateway component=Http traceId=e-0291 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:27.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0291 event=catalog_received message="Публичный каталог получен" durationMs=20 itemCount=15
+2026-11-20T12:01:27.400Z INFO  service=api-gateway component=Http traceId=e-0291 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:27.500Z INFO  service=api-gateway component=Http traceId=e-0292 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:27.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0292 event=catalog_received message="Публичный каталог получен" durationMs=7 itemCount=1
+2026-11-20T12:01:27.700Z INFO  service=api-gateway component=Http traceId=e-0292 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:27.800Z INFO  service=api-gateway component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=87700
+2026-11-20T12:01:27.900Z INFO  service=api-gateway component=Http traceId=e-0293 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:28.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0293 event=catalog_received message="Публичный каталог получен" durationMs=21 itemCount=6
+2026-11-20T12:01:28.100Z INFO  service=api-gateway component=Http traceId=e-0293 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:28.200Z INFO  service=api-gateway component=Http traceId=e-0294 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T12:01:28.300Z INFO  service=api-gateway component=Http traceId=e-0295 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:28.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0295 event=catalog_received message="Публичный каталог получен" durationMs=35 itemCount=16
+2026-11-20T12:01:28.500Z INFO  service=api-gateway component=Http traceId=e-0295 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:28.600Z INFO  service=api-gateway component=Http traceId=e-0296 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:28.700Z INFO  service=api-gateway component=CatalogClient traceId=e-0296 event=catalog_received message="Публичный каталог получен" durationMs=31 itemCount=10
+2026-11-20T12:01:28.800Z INFO  service=api-gateway component=Http traceId=e-0296 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:28.900Z INFO  service=api-gateway component=Http traceId=e-0297 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:29.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0297 event=catalog_received message="Публичный каталог получен" durationMs=15 itemCount=19
+2026-11-20T12:01:29.100Z INFO  service=api-gateway component=Http traceId=e-0297 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:29.200Z INFO  service=api-gateway component=Http traceId=e-0298 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:29.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0298 event=catalog_received message="Публичный каталог получен" durationMs=41 itemCount=14
+2026-11-20T12:01:29.400Z INFO  service=api-gateway component=Http traceId=e-0298 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:29.500Z INFO  service=api-gateway component=Http traceId=e-0299 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:29.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0299 event=catalog_received message="Публичный каталог получен" durationMs=43 itemCount=17
+2026-11-20T12:01:29.700Z INFO  service=api-gateway component=Http traceId=e-0299 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:29.800Z INFO  service=api-gateway component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=62
+2026-11-20T12:01:29.900Z INFO  service=api-gateway component=Http traceId=e-0300 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:30.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0300 event=catalog_received message="Публичный каталог получен" durationMs=39 itemCount=4
+2026-11-20T12:01:30.100Z INFO  service=api-gateway component=Http traceId=e-0300 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:30.200Z INFO  service=api-gateway component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=30
+2026-11-20T12:01:30.300Z INFO  service=api-gateway component=Http traceId=e-0301 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:30.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0301 event=catalog_received message="Публичный каталог получен" durationMs=31 itemCount=11
+2026-11-20T12:01:30.500Z INFO  service=api-gateway component=Http traceId=e-0301 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:30.600Z INFO  service=api-gateway component=Http traceId=e-0302 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:30.700Z INFO  service=api-gateway component=CatalogClient traceId=e-0302 event=catalog_received message="Публичный каталог получен" durationMs=50 itemCount=15
+2026-11-20T12:01:30.800Z INFO  service=api-gateway component=Http traceId=e-0302 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:30.900Z INFO  service=api-gateway component=Http traceId=e-0303 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:31.000Z INFO  service=api-gateway component=CatalogClient traceId=e-0303 event=catalog_received message="Публичный каталог получен" durationMs=31 itemCount=10
+2026-11-20T12:01:31.100Z INFO  service=api-gateway component=Http traceId=e-0303 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:31.200Z INFO  service=api-gateway component=Http traceId=e-0304 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:31.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0304 event=catalog_received message="Публичный каталог получен" durationMs=36 itemCount=1
+2026-11-20T12:01:31.400Z INFO  service=api-gateway component=Http traceId=e-0304 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:31.500Z INFO  service=api-gateway component=Http traceId=e-0305 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:31.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0305 event=catalog_received message="Публичный каталог получен" durationMs=16 itemCount=7
+2026-11-20T12:01:31.700Z INFO  service=api-gateway component=Http traceId=e-0305 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:31.800Z INFO  service=api-gateway component=Http traceId=e-0306 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:31.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0306 event=catalog_received message="Публичный каталог получен" durationMs=42 itemCount=7
+2026-11-20T12:01:32.000Z INFO  service=api-gateway component=Http traceId=e-0306 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:32.100Z INFO  service=auth-service component=KeyRotator traceId=- event=key_activated message="Активирован новый ключ подписи" oldKid="key-A" newKid="key-B"
+2026-11-20T12:01:32.200Z INFO  service=auth-service component=JwksEndpoint traceId=- event=keys_published message="Новый публичный ключ доступен через JWKS" kids="key-A,key-B"
+2026-11-20T12:01:32.300Z INFO  service=api-gateway component=Http traceId=e-0307 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:32.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0307 event=catalog_received message="Публичный каталог получен" durationMs=19 itemCount=20
+2026-11-20T12:01:32.500Z INFO  service=api-gateway component=Http traceId=e-0307 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:32.600Z INFO  service=api-gateway component=Http traceId=e-0308 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:32.700Z INFO  service=api-gateway component=CatalogClient traceId=e-0308 event=catalog_received message="Публичный каталог получен" durationMs=60 itemCount=13
+2026-11-20T12:01:32.800Z INFO  service=api-gateway component=Http traceId=e-0308 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:32.900Z INFO  service=api-gateway component=Http traceId=e-0309 event=request_started message="Запрошен личный кабинет" path="/profile" method="GET"
+2026-11-20T12:01:33.000Z INFO  service=api-gateway component=TokenValidator traceId=e-0309 event=token_received message="Получен токен для проверки" kid="key-B"
+2026-11-20T12:01:33.100Z WARN  service=api-gateway component=JwksCache traceId=e-0309 event=key_not_found message="Ключ отсутствует в локальном кеше" requestedKid="key-B" cachedKid="key-A"
+2026-11-20T12:01:33.200Z INFO  service=api-gateway component=JwksCache traceId=e-0309 event=refresh_skipped message="Внеплановое обновление ключей отключено" refreshOnUnknownKid=false
+2026-11-20T12:01:33.300Z ERROR service=api-gateway component=TokenValidator traceId=e-0309 event=token_validation_failed message="Невозможно проверить подпись токена" kid="key-B"
+2026-11-20T12:01:33.400Z WARN  service=api-gateway component=Http traceId=e-0309 event=request_completed message="Доступ отклонён" status=401
+2026-11-20T12:01:33.500Z INFO  service=api-gateway component=Http traceId=e-0310 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:33.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0310 event=catalog_received message="Публичный каталог получен" durationMs=7 itemCount=19
+2026-11-20T12:01:33.700Z INFO  service=api-gateway component=Http traceId=e-0310 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:33.800Z INFO  service=api-gateway component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=30
+2026-11-20T12:01:33.900Z INFO  service=api-gateway component=Http traceId=e-0311 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T12:01:34.000Z INFO  service=api-gateway component=Http traceId=e-0312 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:34.100Z INFO  service=api-gateway component=CatalogClient traceId=e-0312 event=catalog_received message="Публичный каталог получен" durationMs=36 itemCount=2
+2026-11-20T12:01:34.200Z INFO  service=api-gateway component=Http traceId=e-0312 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:34.300Z INFO  service=api-gateway component=Http traceId=e-0313 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:34.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0313 event=catalog_received message="Публичный каталог получен" durationMs=46 itemCount=9
+2026-11-20T12:01:34.500Z INFO  service=api-gateway component=Http traceId=e-0313 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:34.600Z INFO  service=api-gateway component=Http traceId=e-0314 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:34.700Z INFO  service=api-gateway component=CatalogClient traceId=e-0314 event=catalog_received message="Публичный каталог получен" durationMs=63 itemCount=1
+2026-11-20T12:01:34.800Z INFO  service=api-gateway component=Http traceId=e-0314 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:34.900Z INFO  service=api-gateway component=Http traceId=e-0315 event=request_started message="Запрошен личный кабинет" path="/profile" method="GET"
+2026-11-20T12:01:35.000Z INFO  service=api-gateway component=TokenValidator traceId=e-0315 event=token_received message="Получен токен для проверки" kid="key-B"
+2026-11-20T12:01:35.100Z WARN  service=api-gateway component=JwksCache traceId=e-0315 event=key_not_found message="Ключ отсутствует в локальном кеше" requestedKid="key-B" cachedKid="key-A"
+2026-11-20T12:01:35.200Z INFO  service=api-gateway component=JwksCache traceId=e-0315 event=refresh_skipped message="Внеплановое обновление ключей отключено" refreshOnUnknownKid=false
+2026-11-20T12:01:35.300Z ERROR service=api-gateway component=TokenValidator traceId=e-0315 event=token_validation_failed message="Невозможно проверить подпись токена" kid="key-B"
+2026-11-20T12:01:35.400Z WARN  service=api-gateway component=Http traceId=e-0315 event=request_completed message="Доступ отклонён" status=401
+2026-11-20T12:01:35.500Z INFO  service=api-gateway component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=95400
+2026-11-20T12:01:35.600Z INFO  service=api-gateway component=Http traceId=e-0316 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T12:01:35.700Z INFO  service=api-gateway component=Http traceId=e-0317 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:35.800Z INFO  service=api-gateway component=CatalogClient traceId=e-0317 event=catalog_received message="Публичный каталог получен" durationMs=4 itemCount=3
+2026-11-20T12:01:35.900Z INFO  service=api-gateway component=Http traceId=e-0317 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:36.000Z INFO  service=api-gateway component=Http traceId=e-0318 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:36.100Z INFO  service=api-gateway component=CatalogClient traceId=e-0318 event=catalog_received message="Публичный каталог получен" durationMs=62 itemCount=3
+2026-11-20T12:01:36.200Z INFO  service=api-gateway component=Http traceId=e-0318 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:36.300Z INFO  service=api-gateway component=Http traceId=e-0319 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:36.400Z INFO  service=api-gateway component=CatalogClient traceId=e-0319 event=catalog_received message="Публичный каталог получен" durationMs=35 itemCount=6
+2026-11-20T12:01:36.500Z INFO  service=api-gateway component=Http traceId=e-0319 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:36.600Z INFO  service=api-gateway component=Http traceId=e-0320 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:36.700Z INFO  service=api-gateway component=CatalogClient traceId=e-0320 event=catalog_received message="Публичный каталог получен" durationMs=43 itemCount=7
+2026-11-20T12:01:36.800Z INFO  service=api-gateway component=Http traceId=e-0320 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:36.900Z INFO  service=api-gateway component=Http traceId=e-0321 event=request_started message="Запрошен личный кабинет" path="/profile" method="GET"
+2026-11-20T12:01:37.000Z INFO  service=api-gateway component=TokenValidator traceId=e-0321 event=token_received message="Получен токен для проверки" kid="key-B"
+2026-11-20T12:01:37.100Z WARN  service=api-gateway component=JwksCache traceId=e-0321 event=key_not_found message="Ключ отсутствует в локальном кеше" requestedKid="key-B" cachedKid="key-A"
+2026-11-20T12:01:37.200Z INFO  service=api-gateway component=JwksCache traceId=e-0321 event=refresh_skipped message="Внеплановое обновление ключей отключено" refreshOnUnknownKid=false
+2026-11-20T12:01:37.300Z ERROR service=api-gateway component=TokenValidator traceId=e-0321 event=token_validation_failed message="Невозможно проверить подпись токена" kid="key-B"
+2026-11-20T12:01:37.400Z WARN  service=api-gateway component=Http traceId=e-0321 event=request_completed message="Доступ отклонён" status=401
+2026-11-20T12:01:37.500Z INFO  service=api-gateway component=Http traceId=e-0322 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:37.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0322 event=catalog_received message="Публичный каталог получен" durationMs=10 itemCount=9
+2026-11-20T12:01:37.700Z INFO  service=api-gateway component=Http traceId=e-0322 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:37.800Z INFO  service=api-gateway component=Http traceId=e-0323 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:37.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0323 event=catalog_received message="Публичный каталог получен" durationMs=48 itemCount=20
+2026-11-20T12:01:38.000Z INFO  service=api-gateway component=Http traceId=e-0323 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:38.100Z INFO  service=api-gateway component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=33
+2026-11-20T12:01:38.200Z INFO  service=api-gateway component=Http traceId=e-0324 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:38.300Z INFO  service=api-gateway component=CatalogClient traceId=e-0324 event=catalog_received message="Публичный каталог получен" durationMs=6 itemCount=5
+2026-11-20T12:01:38.400Z INFO  service=api-gateway component=Http traceId=e-0324 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:38.500Z INFO  service=api-gateway component=Http traceId=e-0325 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:38.600Z INFO  service=api-gateway component=CatalogClient traceId=e-0325 event=catalog_received message="Публичный каталог получен" durationMs=29 itemCount=2
+2026-11-20T12:01:38.700Z INFO  service=api-gateway component=Http traceId=e-0325 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:38.800Z INFO  service=api-gateway component=Http traceId=e-0326 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:38.900Z INFO  service=api-gateway component=CatalogClient traceId=e-0326 event=catalog_received message="Публичный каталог получен" durationMs=44 itemCount=3
+2026-11-20T12:01:39.000Z INFO  service=api-gateway component=Http traceId=e-0326 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:39.100Z INFO  service=api-gateway component=Http traceId=e-0327 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:39.200Z INFO  service=api-gateway component=CatalogClient traceId=e-0327 event=catalog_received message="Публичный каталог получен" durationMs=41 itemCount=3
+2026-11-20T12:01:39.300Z INFO  service=api-gateway component=Http traceId=e-0327 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:39.400Z INFO  service=api-gateway component=Http traceId=e-0328 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:39.500Z INFO  service=api-gateway component=CatalogClient traceId=e-0328 event=catalog_received message="Публичный каталог получен" durationMs=33 itemCount=11
+2026-11-20T12:01:39.600Z INFO  service=api-gateway component=Http traceId=e-0328 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:39.700Z INFO  service=api-gateway component=Http traceId=e-0329 event=request_started message="Получен запрос" method="GET" path="/public/catalog"
+2026-11-20T12:01:39.800Z INFO  service=api-gateway component=CatalogClient traceId=e-0329 event=catalog_received message="Публичный каталог получен" durationMs=31 itemCount=7
+2026-11-20T12:01:39.900Z INFO  service=api-gateway component=Http traceId=e-0329 event=request_completed message="Запрос обработан" status=200
+2026-11-20T12:01:40.000Z INFO  service=api-gateway component=Http traceId=e-0330 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>LogPulse RCA — Automated Test Runner</title>
+</head>
+<body>
+  <pre id="test-output">RUNNING...</pre>
+  <script src="../js/parser.js"></script>
+  <script src="../js/patterns.js"></script>
+  <script src="../js/analyzer.js"></script>
+  <script src="../js/samples.js"></script>
+  <script src="../js/benchmark.js"></script>
+  <script src="run_tests.js"></script>
+  <script>
+    (function () {
+      var out = document.getElementById('test-output');
+      try {
+        out.textContent = JSON.stringify(window.__LOG_RCA_TEST_REPORT__, null, 2);
+      } catch (err) {
+        out.textContent = 'ERROR: ' + String(err);
+      }
+    })();
+  </script>
+</body>
+</html>

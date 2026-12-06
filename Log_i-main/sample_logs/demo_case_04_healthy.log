@@ -1,0 +1,6 @@
+2026-11-28 11:00:00 INFO [api-gateway] Listening on port 8080
+2026-11-28 11:00:04 INFO [auth-service] Token validated for user=ivanov
+2026-11-28 11:00:05 INFO [order-service] Order #5512 created successfully in 42ms
+2026-11-28 11:00:09 WARN [api-gateway] Deprecated query parameter ?v=1 will be removed in next release
+2026-11-28 11:00:12 INFO [db-pool] Healthcheck OK (active=4/50)
+2026-11-28 11:00:15 INFO [payment-service] Payment #9910 settled

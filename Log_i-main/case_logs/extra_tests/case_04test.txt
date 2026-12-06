@@ -1,0 +1,23 @@
+2026-11-18T12:00:00.100Z INFO  service=auth-service component=Startup traceId=- event=application_started message="Сервис аутентификации запущен" version="2.4"
+2026-11-18T12:00:00.300Z INFO  service=auth-service component=CertStore traceId=- event=cert_loaded message="Загружен сертификат подписи токенов" kid="key-2025" validUntil="2026-11-18T12:00:05.000Z"
+2026-11-18T12:00:00.500Z INFO  service=auth-service component=Http traceId=d-001 event=request_started message="Получен запрос на вход" path="/login"
+2026-11-18T12:00:00.700Z INFO  service=auth-service component=TokenSigner traceId=d-001 event=token_issued message="Токен успешно подписан" kid="key-2025"
+2026-11-18T12:00:00.900Z INFO  service=auth-service component=Http traceId=d-001 event=request_completed message="Успешная аутентификация" status=200
+2026-11-18T12:00:01.200Z INFO  service=auth-service component=Http traceId=d-002 event=request_started message="Получен запрос на вход" path="/login"
+2026-11-18T12:00:01.400Z INFO  service=auth-service component=TokenSigner traceId=d-002 event=token_issued message="Токен успешно подписан" kid="key-2025"
+2026-11-18T12:00:01.600Z INFO  service=auth-service component=Http traceId=d-002 event=request_completed message="Успешная аутентификация" status=200
+2026-11-18T12:00:02.000Z WARN  service=auth-service component=RateLimiter traceId=d-003 event=rate_limit_exceeded message="Превышен лимит попыток входа с IP" ip="192.168.1.45" status=429
+2026-11-18T12:00:02.500Z INFO  service=auth-service component=CertRotator traceId=- event=rotation_check message="Запущена плановая проверка обновления ключей"
+2026-11-18T12:00:02.700Z WARN  service=auth-service component=CertRotator traceId=- event=rotation_skipped message="Обновление ключа пропущено: отключено флагом конфигурации" autoRotate=false
+2026-11-18T12:00:03.100Z INFO  service=auth-service component=Http traceId=d-004 event=request_started message="Получен запрос на вход" path="/login"
+2026-11-18T12:00:03.300Z INFO  service=auth-service component=TokenSigner traceId=d-004 event=token_issued message="Токен успешно подписан" kid="key-2025"
+2026-11-18T12:00:03.500Z INFO  service=auth-service component=Http traceId=d-004 event=request_completed message="Успешная аутентификация" status=200
+2026-11-18T12:00:05.200Z INFO  service=auth-service component=Http traceId=d-005 event=request_started message="Получен запрос на вход" path="/login"
+2026-11-18T12:00:05.400Z ERROR service=auth-service component=TokenSigner traceId=d-005 event=signing_failed message="Не удалось подписать токен: срок действия сертификата истёк" kid="key-2025" exception="CertificateExpiredException"
+2026-11-18T12:00:05.600Z ERROR service=auth-service component=AuthController traceId=d-005 event=login_failed message="Ошибка генерации сессии"
+2026-11-18T12:00:05.800Z ERROR service=auth-service component=Http traceId=d-005 event=request_completed message="Внутренняя ошибка сервера" status=500
+2026-11-18T12:00:06.100Z INFO  service=auth-service component=Http traceId=d-006 event=request_started message="Получен запрос на вход" path="/login"
+2026-11-18T12:00:06.300Z ERROR service=auth-service component=TokenSigner traceId=d-006 event=signing_failed message="Не удалось подписать токен: срок действия сертификата истёк" kid="key-2025" exception="CertificateExpiredException"
+2026-11-18T12:00:06.500Z ERROR service=auth-service component=AuthController traceId=d-006 event=login_failed message="Ошибка генерации сессии"
+2026-11-18T12:00:06.700Z ERROR service=auth-service component=Http traceId=d-006 event=request_completed message="Внутренняя ошибка сервера" status=500
+2026-11-18T12:00:07.000Z INFO  service=auth-service component=Http traceId=d-007 event=request_completed message="Проверка жизни сервиса" path="/health" status=200

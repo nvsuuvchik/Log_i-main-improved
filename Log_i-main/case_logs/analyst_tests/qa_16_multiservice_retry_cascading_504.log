@@ -1,0 +1,5 @@
+2026-11-20T17:00:00.100Z INFO  service=api-gateway component=Http traceId=m-1 event=request_started method="POST" path="/checkout"
+2026-11-20T17:00:00.200Z INFO  service=checkout-service component=InventoryClient traceId=m-1 event=call_started dependency="inventory-service"
+2026-11-20T17:00:04.800Z WARN  service=inventory-service component=DbClient traceId=m-1 event=full_table_scan durationMs=4800 message="Full table scan on table stock: missing index"
+2026-11-20T17:00:05.000Z ERROR service=checkout-service component=InventoryClient traceId=m-1 dependency="inventory-service" exception="SocketTimeoutException" message="Превышено время ожидания ответа от inventory-service"
+2026-11-20T17:00:05.100Z ERROR service=api-gateway component=Http traceId=m-1 status=504 message="504 Gateway Timeout"

@@ -1,0 +1,20 @@
+2026-11-18T15:00:00.100Z INFO  service=media-worker component=Startup traceId=- event=application_started message="Воркер обработки медиафайлов запущен" version="4.0"
+2026-11-18T15:00:00.300Z INFO  service=media-worker component=JvmMonitor traceId=- event=memory_state message="Состояние оперативной памяти" maxHeapMb=1024 usedHeapMb=256
+2026-11-18T15:00:00.500Z INFO  service=media-worker component=QueueConsumer traceId=g-001 event=job_received message="Получена задача из очереди" file="promo_1080p.mp4" sizeMb=40
+2026-11-18T15:00:00.700Z INFO  service=media-worker component=VideoDecoder traceId=g-001 event=frame_extracted message="Кадр извлечён в память" resolution="1920x1080" bufferMb=8
+2026-11-18T15:00:00.900Z INFO  service=media-worker component=ImageResizer traceId=g-001 event=thumbnail_saved message="Превью успешно создано" output="promo_1080p_thumb.jpg"
+2026-11-18T15:00:01.100Z INFO  service=media-worker component=QueueConsumer traceId=g-001 event=job_completed message="Задача завершена, сообщение подтверждено"
+2026-11-18T15:00:01.300Z WARN  service=media-worker component=QueueConsumer traceId=- event=queue_lag message="Задержка чтения из брокера сообщений" lagMessages=12
+2026-11-18T15:00:01.500Z INFO  service=media-worker component=QueueConsumer traceId=g-002 event=job_received message="Получена задача из очереди" file="stream_4k.mp4" sizeMb=350
+2026-11-18T15:00:01.700Z INFO  service=media-worker component=VideoDecoder traceId=g-002 event=frame_extracted message="Кадр извлечён в память" resolution="3840x2160" bufferMb=32
+2026-11-18T15:00:01.900Z INFO  service=media-worker component=ImageResizer traceId=g-002 event=thumbnail_saved message="Превью успешно создано" output="stream_4k_thumb.jpg"
+2026-11-18T15:00:02.100Z INFO  service=media-worker component=QueueConsumer traceId=g-002 event=job_completed message="Задача завершена, сообщение подтверждено"
+2026-11-18T15:00:02.300Z INFO  service=media-worker component=QueueConsumer traceId=g-003 event=job_received message="Получена задача из очереди" file="satellite_raw.tiff" sizeMb=120
+2026-11-18T15:00:02.500Z INFO  service=media-worker component=ImageDecoder traceId=g-003 event=image_loaded message="Изображение загружено в буфер без сжатия" resolution="32768x32768" bufferMb=4096
+2026-11-18T15:00:02.550Z ERROR service=media-worker component=ImageDecoder traceId=g-003 event=allocation_failed message="Не удалось выделить память под буфер изображения" requestedMb=4096 freeHeapMb=710 exception="OutOfMemoryError"
+2026-11-18T15:00:02.700Z ERROR service=media-worker component=QueueConsumer traceId=g-003 event=job_failed message="Аварийное прерывание задачи; сообщение возвращено в очередь (requeue)"
+2026-11-18T15:00:02.900Z INFO  service=media-worker component=QueueConsumer traceId=g-003 event=job_received message="Получена задача из очереди" file="satellite_raw.tiff" sizeMb=120 retry=1
+2026-11-18T15:00:03.100Z INFO  service=media-worker component=ImageDecoder traceId=g-003 event=image_loaded message="Изображение загружено в буфер без сжатия" resolution="32768x32768" bufferMb=4096
+2026-11-18T15:00:03.150Z ERROR service=media-worker component=ImageDecoder traceId=g-003 event=allocation_failed message="Не удалось выделить память под буфер изображения" requestedMb=4096 freeHeapMb=710 exception="OutOfMemoryError"
+2026-11-18T15:00:03.300Z ERROR service=media-worker component=WorkerSupervisor traceId=- event=worker_crashed message="Критическая ошибка памяти в рабочем потоке, очередь заблокирована отравленным сообщением (poison pill)"
+2026-11-18T15:00:03.500Z INFO  service=media-worker component=Http traceId=g-004 event=request_completed message="Статус воркера" path="/health" status=200

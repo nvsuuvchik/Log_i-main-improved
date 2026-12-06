@@ -1,0 +1,15 @@
+2026-11-19T17:00:00.100Z INFO  service=accounts-app component=Startup traceId=- event=application_started message="Приложение запущено"
+2026-11-19T17:00:00.200Z INFO  service=accounts-app component=DbClient traceId=- event=db_connected message="Подключение к базе данных установлено"
+2026-11-19T17:00:00.300Z INFO  service=accounts-app component=Http traceId=p-001 event=request_started message="Получен запрос" method="GET" path="/accounts/100"
+2026-11-19T17:00:00.340Z INFO  service=accounts-app component=DbClient traceId=p-001 event=query_completed message="Данные прочитаны" durationMs=14
+2026-11-19T17:00:00.360Z INFO  service=accounts-app component=Http traceId=p-001 event=request_completed message="Данные получены" status=200
+2026-11-19T17:00:00.500Z WARN  service=accounts-app component=Cache traceId=p-002 event=cache_miss message="Запись отсутствует в кеше" key="account:101"
+2026-11-19T17:00:00.530Z INFO  service=accounts-app component=DbClient traceId=p-002 event=query_completed message="Данные прочитаны" durationMs=13
+2026-11-19T17:00:00.550Z INFO  service=accounts-app component=Cache traceId=p-002 event=cache_updated message="Запись добавлена в кеш"
+2026-11-19T17:00:00.570Z INFO  service=accounts-app component=Http traceId=p-002 event=request_completed message="Данные получены" status=200
+2026-11-19T17:00:00.700Z WARN  service=accounts-app component=Validation traceId=p-003 event=request_rejected message="Некорректный формат идентификатора" status=400
+2026-11-19T17:00:00.900Z INFO  service=accounts-app component=Http traceId=p-004 event=request_started message="Получен запрос" method="GET" path="/accounts/999"
+2026-11-19T17:00:00.940Z INFO  service=accounts-app component=DbClient traceId=p-004 event=query_completed message="Запись не найдена" rows=0 durationMs=11
+2026-11-19T17:00:00.960Z INFO  service=accounts-app component=Http traceId=p-004 event=request_completed message="Запись отсутствует" status=404
+2026-11-19T17:00:01.100Z INFO  service=accounts-app component=Http traceId=p-005 event=request_completed message="Проверка состояния" path="/health" status=200
+2026-11-19T17:00:01.300Z INFO  service=accounts-app component=DbPool traceId=- event=pool_state message="Состояние пула" active=0 idle=5 maxConnections=5

@@ -1,0 +1,14 @@
+2026-11-28 14:00:01.102 INFO  [api-gateway] Service started on port 8080
+2026-11-28 14:00:05.210 INFO  [order-service] Healthcheck OK
+2026-11-28 14:00:12.400 WARN  [api-gateway] Deprecation warning: legacy header X-Client-Ver will be removed in v3
+2026-11-28 14:01:02.011 INFO  [api-gateway] req_id=REQ-4012 POST /api/v1/orders received
+2026-11-28 14:01:02.045 INFO  [order-service] req_id=REQ-4012 Validating cart for user_id=772
+2026-11-28 14:01:02.180 INFO  [payment-service] req_id=REQ-4012 Initiating balance hold
+2026-11-28 14:01:03.500 WARN  [db-pool] Slow query detected on table orders (3420ms)
+2026-11-28 14:01:04.110 WARN  [db-pool] Connection pool usage at 94% (active connections=47/50)
+2026-11-28 14:01:05.004 ERROR [db-pool] req_id=REQ-4012 Connection pool exhausted: unable to acquire JDBC connection within 3000ms (active=50/50)
+2026-11-28 14:01:05.120 ERROR [payment-service] req_id=REQ-4012 Failed to persist hold transaction: timeout waiting for db-pool
+2026-11-28 14:01:06.150 WARN  [order-service] req_id=REQ-4012 Retry 1/3 calling payment-service failed
+2026-11-28 14:01:07.800 ERROR [order-service] req_id=REQ-4012 Retries exhausted: upstream timeout from payment-service, transaction rolled back
+2026-11-28 14:01:07.845 WARN  [api-gateway] Circuit breaker OPEN for order-service (error rate 82%)
+2026-11-28 14:01:07.890 ERROR [api-gateway] req_id=REQ-4012 POST /api/v1/orders -> 503 Service Unavailable

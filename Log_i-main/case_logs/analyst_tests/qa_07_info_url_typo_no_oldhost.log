@@ -1,0 +1,10 @@
+2026-11-20T09:00:00.100Z INFO  service=checkout-app component=Startup traceId=- event=application_started message="Сервис запущен" version="2.0"
+2026-11-20T09:00:00.300Z INFO  service=checkout-app component=BillingClient traceId=u-001 event=http_call message="Отправка запроса в биллинг" url="https://billing-api.demo.example/pay"
+2026-11-20T09:00:00.500Z INFO  service=checkout-app component=BillingClient traceId=u-001 event=http_ok message="Ответ получен" status=200 durationMs=45
+2026-11-20T09:00:00.700Z INFO  service=checkout-app component=Http traceId=u-001 event=request_completed message="Оплата принята" status=200
+2026-11-20T09:00:01.000Z INFO  service=checkout-app component=Config traceId=- event=config_reload_started message="Загрузка новой конфигурации"
+2026-11-20T09:00:01.200Z INFO  service=checkout-app component=Config traceId=- event=config_applied message="Применён адрес внешнего сервиса биллинга" url="https://biling-api.demo.example/pay"
+2026-11-20T09:00:01.500Z INFO  service=checkout-app component=Http traceId=u-002 event=request_started message="Получен запрос на оплату" path="/pay"
+2026-11-20T09:00:01.700Z ERROR service=checkout-app component=BillingClient traceId=u-002 event=name_resolution_failed message="Имя узла не найдено: IP-адрес получить не удалось" url="https://biling-api.demo.example/pay" exception="UnknownHostException"
+2026-11-20T09:00:01.900Z ERROR service=checkout-app component=CheckoutService traceId=u-002 event=payment_failed message="Не удалось провести оплату: сервис биллинга недоступен"
+2026-11-20T09:00:02.100Z ERROR service=checkout-app component=Http traceId=u-002 event=request_completed message="Внутренняя ошибка сервера" status=500

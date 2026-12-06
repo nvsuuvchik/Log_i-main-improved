@@ -1,0 +1,8 @@
+28.11.2026 09:15:00 INFO [deploy-agent] Запуск обновления сервиса auth-service v2.4.1
+28.11.2026 09:15:01 INFO [config-loader] Загрузка конфигурации из окружения production
+28.11.2026 09:15:01 INFO [billing-service] Плановая синхронизация справочника завершена
+28.11.2026 09:15:02 WARN [config-loader] Reloading config: обнаружено изменение схемы параметров
+28.11.2026 09:15:02 ERROR [config-loader] Отсутствует обязательный параметр конфигурации JWT_SIGNING_KEY (environment variable not set)
+28.11.2026 09:15:03 ERROR [auth-service] tx=TX-881 Не удалось проверить подпись токена: ошибка чтения ключа из config-loader
+28.11.2026 09:15:04 ERROR [profile-service] tx=TX-881 Ошибка обращения к auth-service: получен ответ 401 Unauthorized
+28.11.2026 09:15:04 ERROR [api-gateway] tx=TX-881 Запрос GET /api/profile завершился с ошибкой 500 Internal Server Error

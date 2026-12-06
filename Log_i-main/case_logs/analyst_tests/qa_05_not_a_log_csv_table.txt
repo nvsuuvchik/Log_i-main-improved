@@ -1,0 +1,4 @@
+order_id,customer,status,error_reason,amount
+1001,Ivanov,OK,none,1500
+1002,Petrov,500,Connection refused to database,3200
+1003,Sidorov,OK,none,890

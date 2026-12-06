@@ -1,0 +1,1 @@
+2026-11-20T10:00:01.000Z ERROR service=billing component=DbClient traceId=r-1 message="Connection refused to postgres:5432"

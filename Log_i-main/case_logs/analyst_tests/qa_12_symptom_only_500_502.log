@@ -1,0 +1,5 @@
+2026-11-20T13:00:00.100Z INFO  service=api-gw component=Startup traceId=- event=application_started message="Шлюз запущен"
+2026-11-20T13:00:01.000Z INFO  service=api-gw component=Http traceId=s-1 event=request_completed path="/orders" status=200
+2026-11-20T13:00:02.000Z ERROR service=api-gw component=Http traceId=s-2 event=request_completed path="/orders" message="Внутренняя ошибка сервера" status=500
+2026-11-20T13:00:03.000Z ERROR service=api-gw component=Http traceId=s-3 event=request_completed path="/orders" message="Bad Gateway" status=502
+2026-11-20T13:00:04.000Z INFO  service=api-gw component=Heartbeat traceId=- event=application_running message="Процесс работает"

@@ -1,0 +1,1000 @@
+2026-11-20T15:00:00.100Z INFO  service=analytics-app component=Startup traceId=- event=application_started message="Приложение запущено" version="2.3"
+2026-11-20T15:00:00.200Z INFO  service=analytics-app component=Http traceId=h-0001 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:00.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0001 event=query_completed message="Список панелей прочитан" durationMs=41 itemCount=6
+2026-11-20T15:00:00.400Z INFO  service=analytics-app component=Http traceId=h-0001 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:00.500Z INFO  service=analytics-app component=Http traceId=h-0002 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:00.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0002 event=query_completed message="Список панелей прочитан" durationMs=13 itemCount=11
+2026-11-20T15:00:00.700Z INFO  service=analytics-app component=Http traceId=h-0002 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:00.800Z INFO  service=analytics-app component=Http traceId=h-0003 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:00.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0003 event=query_completed message="Список панелей прочитан" durationMs=51 itemCount=8
+2026-11-20T15:00:01.000Z INFO  service=analytics-app component=Http traceId=h-0003 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:01.100Z INFO  service=analytics-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=6
+2026-11-20T15:00:01.200Z INFO  service=analytics-app component=Http traceId=h-0004 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:01.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0004 event=query_completed message="Список панелей прочитан" durationMs=20 itemCount=17
+2026-11-20T15:00:01.400Z INFO  service=analytics-app component=Http traceId=h-0004 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:01.500Z INFO  service=analytics-app component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=84
+2026-11-20T15:00:01.600Z INFO  service=analytics-app component=Http traceId=h-0005 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:01.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0005 event=query_completed message="Список панелей прочитан" durationMs=12 itemCount=6
+2026-11-20T15:00:01.800Z INFO  service=analytics-app component=Http traceId=h-0005 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:01.900Z INFO  service=analytics-app component=Http traceId=h-0006 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:02.000Z INFO  service=analytics-app component=DashboardRepository traceId=h-0006 event=query_completed message="Список панелей прочитан" durationMs=12 itemCount=6
+2026-11-20T15:00:02.100Z INFO  service=analytics-app component=Http traceId=h-0006 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:02.200Z INFO  service=analytics-app component=Http traceId=h-0007 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:02.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0007 event=query_completed message="Список панелей прочитан" durationMs=23 itemCount=1
+2026-11-20T15:00:02.400Z INFO  service=analytics-app component=Http traceId=h-0007 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:02.500Z INFO  service=analytics-app component=Http traceId=h-0008 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:02.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0008 event=query_completed message="Список панелей прочитан" durationMs=19 itemCount=4
+2026-11-20T15:00:02.700Z INFO  service=analytics-app component=Http traceId=h-0008 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:02.800Z INFO  service=analytics-app component=Http traceId=h-0009 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:02.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0009 event=query_completed message="Список панелей прочитан" durationMs=34 itemCount=20
+2026-11-20T15:00:03.000Z INFO  service=analytics-app component=Http traceId=h-0009 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:03.100Z INFO  service=analytics-app component=Http traceId=h-0010 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:03.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0010 event=query_completed message="Список панелей прочитан" durationMs=63 itemCount=6
+2026-11-20T15:00:03.300Z INFO  service=analytics-app component=Http traceId=h-0010 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:03.400Z INFO  service=analytics-app component=Http traceId=h-0011 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:03.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0011 event=query_completed message="Список панелей прочитан" durationMs=58 itemCount=17
+2026-11-20T15:00:03.600Z INFO  service=analytics-app component=Http traceId=h-0011 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:03.700Z INFO  service=analytics-app component=Http traceId=h-0012 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:03.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0012 event=query_completed message="Список панелей прочитан" durationMs=42 itemCount=20
+2026-11-20T15:00:03.900Z INFO  service=analytics-app component=Http traceId=h-0012 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:04.000Z INFO  service=analytics-app component=Http traceId=h-0013 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:04.100Z INFO  service=analytics-app component=DashboardRepository traceId=h-0013 event=query_completed message="Список панелей прочитан" durationMs=69 itemCount=17
+2026-11-20T15:00:04.200Z INFO  service=analytics-app component=Http traceId=h-0013 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:04.300Z INFO  service=analytics-app component=Http traceId=h-0014 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:04.400Z INFO  service=analytics-app component=DashboardRepository traceId=h-0014 event=query_completed message="Список панелей прочитан" durationMs=40 itemCount=3
+2026-11-20T15:00:04.500Z INFO  service=analytics-app component=Http traceId=h-0014 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:04.600Z INFO  service=analytics-app component=Http traceId=h-0015 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:04.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0015 event=query_completed message="Список панелей прочитан" durationMs=70 itemCount=5
+2026-11-20T15:00:04.800Z INFO  service=analytics-app component=Http traceId=h-0015 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:04.900Z INFO  service=analytics-app component=Http traceId=h-0016 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:05.000Z INFO  service=analytics-app component=DashboardRepository traceId=h-0016 event=query_completed message="Список панелей прочитан" durationMs=41 itemCount=3
+2026-11-20T15:00:05.100Z INFO  service=analytics-app component=Http traceId=h-0016 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:05.200Z INFO  service=analytics-app component=Http traceId=h-0017 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:05.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0017 event=query_completed message="Список панелей прочитан" durationMs=15 itemCount=3
+2026-11-20T15:00:05.400Z INFO  service=analytics-app component=Http traceId=h-0017 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:05.500Z INFO  service=analytics-app component=Http traceId=h-0018 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:05.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0018 event=query_completed message="Список панелей прочитан" durationMs=42 itemCount=14
+2026-11-20T15:00:05.700Z INFO  service=analytics-app component=Http traceId=h-0018 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:05.800Z INFO  service=analytics-app component=Http traceId=h-0019 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:05.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0019 event=query_completed message="Список панелей прочитан" durationMs=31 itemCount=12
+2026-11-20T15:00:06.000Z INFO  service=analytics-app component=Http traceId=h-0019 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:06.100Z INFO  service=analytics-app component=Http traceId=h-0020 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:06.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0020 event=query_completed message="Список панелей прочитан" durationMs=60 itemCount=10
+2026-11-20T15:00:06.300Z INFO  service=analytics-app component=Http traceId=h-0020 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:06.400Z INFO  service=analytics-app component=Http traceId=h-0021 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:06.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0021 event=query_completed message="Список панелей прочитан" durationMs=9 itemCount=14
+2026-11-20T15:00:06.600Z INFO  service=analytics-app component=Http traceId=h-0021 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:06.700Z INFO  service=analytics-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=10
+2026-11-20T15:00:06.800Z INFO  service=analytics-app component=Http traceId=h-0022 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:06.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0022 event=query_completed message="Список панелей прочитан" durationMs=30 itemCount=10
+2026-11-20T15:00:07.000Z INFO  service=analytics-app component=Http traceId=h-0022 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:07.100Z INFO  service=analytics-app component=Http traceId=h-0023 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:07.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0023 event=query_completed message="Список панелей прочитан" durationMs=28 itemCount=15
+2026-11-20T15:00:07.300Z INFO  service=analytics-app component=Http traceId=h-0023 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:07.400Z INFO  service=analytics-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=37
+2026-11-20T15:00:07.500Z INFO  service=analytics-app component=Http traceId=h-0024 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:07.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0024 event=query_completed message="Список панелей прочитан" durationMs=17 itemCount=13
+2026-11-20T15:00:07.700Z INFO  service=analytics-app component=Http traceId=h-0024 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:07.800Z INFO  service=analytics-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=48
+2026-11-20T15:00:07.900Z INFO  service=analytics-app component=Http traceId=h-0025 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:08.000Z INFO  service=analytics-app component=DashboardRepository traceId=h-0025 event=query_completed message="Список панелей прочитан" durationMs=55 itemCount=20
+2026-11-20T15:00:08.100Z INFO  service=analytics-app component=Http traceId=h-0025 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:08.200Z INFO  service=analytics-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=19
+2026-11-20T15:00:08.300Z INFO  service=analytics-app component=Http traceId=h-0026 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:08.400Z INFO  service=analytics-app component=DashboardRepository traceId=h-0026 event=query_completed message="Список панелей прочитан" durationMs=43 itemCount=14
+2026-11-20T15:00:08.500Z INFO  service=analytics-app component=Http traceId=h-0026 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:08.600Z INFO  service=analytics-app component=Http traceId=h-0027 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:08.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0027 event=query_completed message="Список панелей прочитан" durationMs=44 itemCount=7
+2026-11-20T15:00:08.800Z INFO  service=analytics-app component=Http traceId=h-0027 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:08.900Z INFO  service=analytics-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=8800
+2026-11-20T15:00:09.000Z INFO  service=analytics-app component=Http traceId=h-0028 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T15:00:09.100Z WARN  service=analytics-app component=Metrics traceId=- event=metrics_delivery_delayed message="Внешний сборщик метрик временно недоступен" dependency="metrics-collector"
+2026-11-20T15:00:09.200Z ERROR service=analytics-app component=Metrics traceId=- event=metrics_push_failed message="Не удалось отправить необязательные метрики" exception="SocketTimeoutException" affectsRequests=false
+2026-11-20T15:00:09.300Z INFO  service=analytics-app component=Metrics traceId=- event=metrics_push_completed message="Повторная отправка метрик завершена"
+2026-11-20T15:00:09.400Z INFO  service=analytics-app component=Http traceId=h-0029 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:09.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0029 event=query_completed message="Список панелей прочитан" durationMs=69 itemCount=11
+2026-11-20T15:00:09.600Z INFO  service=analytics-app component=Http traceId=h-0029 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:09.700Z INFO  service=analytics-app component=Http traceId=h-0030 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:09.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0030 event=query_completed message="Список панелей прочитан" durationMs=43 itemCount=5
+2026-11-20T15:00:09.900Z INFO  service=analytics-app component=Http traceId=h-0030 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:10.000Z INFO  service=analytics-app component=Http traceId=h-0031 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T15:00:10.100Z INFO  service=analytics-app component=Http traceId=h-0032 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:10.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0032 event=query_completed message="Список панелей прочитан" durationMs=55 itemCount=8
+2026-11-20T15:00:10.300Z INFO  service=analytics-app component=Http traceId=h-0032 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:10.400Z INFO  service=analytics-app component=Http traceId=h-0033 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:10.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0033 event=query_completed message="Список панелей прочитан" durationMs=49 itemCount=14
+2026-11-20T15:00:10.600Z INFO  service=analytics-app component=Http traceId=h-0033 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:10.700Z INFO  service=analytics-app component=Http traceId=h-0034 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:10.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0034 event=query_completed message="Список панелей прочитан" durationMs=30 itemCount=16
+2026-11-20T15:00:10.900Z INFO  service=analytics-app component=Http traceId=h-0034 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:11.000Z INFO  service=analytics-app component=Http traceId=h-0035 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:11.100Z INFO  service=analytics-app component=DashboardRepository traceId=h-0035 event=query_completed message="Список панелей прочитан" durationMs=50 itemCount=16
+2026-11-20T15:00:11.200Z INFO  service=analytics-app component=Http traceId=h-0035 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:11.300Z INFO  service=analytics-app component=Http traceId=h-0036 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:11.400Z INFO  service=analytics-app component=DashboardRepository traceId=h-0036 event=query_completed message="Список панелей прочитан" durationMs=4 itemCount=9
+2026-11-20T15:00:11.500Z INFO  service=analytics-app component=Http traceId=h-0036 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:11.600Z INFO  service=analytics-app component=Http traceId=h-0037 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:11.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0037 event=query_completed message="Список панелей прочитан" durationMs=22 itemCount=14
+2026-11-20T15:00:11.800Z INFO  service=analytics-app component=Http traceId=h-0037 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:11.900Z INFO  service=analytics-app component=Http traceId=h-0038 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:12.000Z INFO  service=analytics-app component=DashboardRepository traceId=h-0038 event=query_completed message="Список панелей прочитан" durationMs=23 itemCount=4
+2026-11-20T15:00:12.100Z INFO  service=analytics-app component=Http traceId=h-0038 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:12.200Z INFO  service=analytics-app component=Http traceId=h-0039 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:12.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0039 event=query_completed message="Список панелей прочитан" durationMs=10 itemCount=9
+2026-11-20T15:00:12.400Z INFO  service=analytics-app component=Http traceId=h-0039 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:12.500Z INFO  service=analytics-app component=Http traceId=h-0040 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:12.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0040 event=query_completed message="Список панелей прочитан" durationMs=63 itemCount=8
+2026-11-20T15:00:12.700Z INFO  service=analytics-app component=Http traceId=h-0040 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:12.800Z INFO  service=analytics-app component=Http traceId=h-0041 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:12.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0041 event=query_completed message="Список панелей прочитан" durationMs=52 itemCount=18
+2026-11-20T15:00:13.000Z INFO  service=analytics-app component=Http traceId=h-0041 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:13.100Z INFO  service=analytics-app component=Http traceId=h-0042 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:13.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0042 event=query_completed message="Список панелей прочитан" durationMs=9 itemCount=10
+2026-11-20T15:00:13.300Z INFO  service=analytics-app component=Http traceId=h-0042 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:13.400Z INFO  service=analytics-app component=Http traceId=h-0043 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:13.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0043 event=query_completed message="Список панелей прочитан" durationMs=45 itemCount=20
+2026-11-20T15:00:13.600Z INFO  service=analytics-app component=Http traceId=h-0043 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:13.700Z INFO  service=analytics-app component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=138
+2026-11-20T15:00:13.800Z INFO  service=analytics-app component=Http traceId=h-0044 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:13.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0044 event=query_completed message="Список панелей прочитан" durationMs=67 itemCount=6
+2026-11-20T15:00:14.000Z INFO  service=analytics-app component=Http traceId=h-0044 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:14.100Z INFO  service=analytics-app component=Http traceId=h-0045 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:14.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0045 event=query_completed message="Список панелей прочитан" durationMs=22 itemCount=6
+2026-11-20T15:00:14.300Z INFO  service=analytics-app component=Http traceId=h-0045 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:14.400Z INFO  service=analytics-app component=Http traceId=h-0046 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:14.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0046 event=query_completed message="Список панелей прочитан" durationMs=14 itemCount=20
+2026-11-20T15:00:14.600Z INFO  service=analytics-app component=Http traceId=h-0046 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:14.700Z INFO  service=analytics-app component=Http traceId=h-0047 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:14.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0047 event=query_completed message="Список панелей прочитан" durationMs=17 itemCount=2
+2026-11-20T15:00:14.900Z INFO  service=analytics-app component=Http traceId=h-0047 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:15.000Z INFO  service=analytics-app component=Http traceId=h-0048 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:15.100Z INFO  service=analytics-app component=DashboardRepository traceId=h-0048 event=query_completed message="Список панелей прочитан" durationMs=46 itemCount=7
+2026-11-20T15:00:15.200Z INFO  service=analytics-app component=Http traceId=h-0048 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:15.300Z INFO  service=analytics-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=31
+2026-11-20T15:00:15.400Z INFO  service=analytics-app component=Http traceId=h-0049 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:15.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0049 event=query_completed message="Список панелей прочитан" durationMs=20 itemCount=9
+2026-11-20T15:00:15.600Z INFO  service=analytics-app component=Http traceId=h-0049 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:15.700Z INFO  service=analytics-app component=Http traceId=h-0050 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:15.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0050 event=query_completed message="Список панелей прочитан" durationMs=6 itemCount=6
+2026-11-20T15:00:15.900Z INFO  service=analytics-app component=Http traceId=h-0050 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:16.000Z INFO  service=analytics-app component=Http traceId=h-0051 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:16.100Z INFO  service=analytics-app component=DashboardRepository traceId=h-0051 event=query_completed message="Список панелей прочитан" durationMs=16 itemCount=17
+2026-11-20T15:00:16.200Z INFO  service=analytics-app component=Http traceId=h-0051 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:16.300Z INFO  service=analytics-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=26
+2026-11-20T15:00:16.400Z INFO  service=analytics-app component=Http traceId=h-0052 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:16.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0052 event=query_completed message="Список панелей прочитан" durationMs=11 itemCount=14
+2026-11-20T15:00:16.600Z INFO  service=analytics-app component=Http traceId=h-0052 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:16.700Z INFO  service=analytics-app component=Http traceId=h-0053 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:16.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0053 event=query_completed message="Список панелей прочитан" durationMs=26 itemCount=8
+2026-11-20T15:00:16.900Z INFO  service=analytics-app component=Http traceId=h-0053 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:17.000Z INFO  service=analytics-app component=Http traceId=h-0054 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:17.100Z INFO  service=analytics-app component=DashboardRepository traceId=h-0054 event=query_completed message="Список панелей прочитан" durationMs=5 itemCount=14
+2026-11-20T15:00:17.200Z INFO  service=analytics-app component=Http traceId=h-0054 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:17.300Z INFO  service=analytics-app component=Http traceId=h-0055 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:17.400Z INFO  service=analytics-app component=DashboardRepository traceId=h-0055 event=query_completed message="Список панелей прочитан" durationMs=31 itemCount=19
+2026-11-20T15:00:17.500Z INFO  service=analytics-app component=Http traceId=h-0055 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:17.600Z INFO  service=analytics-app component=Http traceId=h-0056 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:17.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0056 event=query_completed message="Список панелей прочитан" durationMs=11 itemCount=6
+2026-11-20T15:00:17.800Z INFO  service=analytics-app component=Http traceId=h-0056 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:17.900Z INFO  service=analytics-app component=Http traceId=h-0057 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:18.000Z INFO  service=analytics-app component=DashboardRepository traceId=h-0057 event=query_completed message="Список панелей прочитан" durationMs=39 itemCount=2
+2026-11-20T15:00:18.100Z INFO  service=analytics-app component=Http traceId=h-0057 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:18.200Z INFO  service=analytics-app component=Http traceId=h-0058 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:18.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0058 event=query_completed message="Список панелей прочитан" durationMs=51 itemCount=14
+2026-11-20T15:00:18.400Z INFO  service=analytics-app component=Http traceId=h-0058 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:18.500Z INFO  service=analytics-app component=Http traceId=h-0059 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:18.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0059 event=query_completed message="Список панелей прочитан" durationMs=35 itemCount=5
+2026-11-20T15:00:18.700Z INFO  service=analytics-app component=Http traceId=h-0059 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:18.800Z INFO  service=analytics-app component=Http traceId=h-0060 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:18.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0060 event=query_completed message="Список панелей прочитан" durationMs=67 itemCount=19
+2026-11-20T15:00:19.000Z INFO  service=analytics-app component=Http traceId=h-0060 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:19.100Z INFO  service=analytics-app component=Http traceId=h-0061 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:19.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0061 event=query_completed message="Список панелей прочитан" durationMs=52 itemCount=9
+2026-11-20T15:00:19.300Z INFO  service=analytics-app component=Http traceId=h-0061 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:19.400Z INFO  service=analytics-app component=Http traceId=h-0062 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:19.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0062 event=query_completed message="Список панелей прочитан" durationMs=15 itemCount=1
+2026-11-20T15:00:19.600Z INFO  service=analytics-app component=Http traceId=h-0062 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:19.700Z INFO  service=analytics-app component=Http traceId=h-0063 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:19.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0063 event=query_completed message="Список панелей прочитан" durationMs=47 itemCount=19
+2026-11-20T15:00:19.900Z INFO  service=analytics-app component=Http traceId=h-0063 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:20.000Z INFO  service=analytics-app component=Http traceId=h-0064 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:20.100Z INFO  service=analytics-app component=DashboardRepository traceId=h-0064 event=query_completed message="Список панелей прочитан" durationMs=21 itemCount=18
+2026-11-20T15:00:20.200Z INFO  service=analytics-app component=Http traceId=h-0064 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:20.300Z INFO  service=analytics-app component=Http traceId=h-0065 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:20.400Z INFO  service=analytics-app component=DashboardRepository traceId=h-0065 event=query_completed message="Список панелей прочитан" durationMs=7 itemCount=6
+2026-11-20T15:00:20.500Z INFO  service=analytics-app component=Http traceId=h-0065 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:20.600Z INFO  service=analytics-app component=Http traceId=h-0066 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:20.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0066 event=query_completed message="Список панелей прочитан" durationMs=65 itemCount=5
+2026-11-20T15:00:20.800Z INFO  service=analytics-app component=Http traceId=h-0066 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:20.900Z INFO  service=analytics-app component=Http traceId=h-0067 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:21.000Z INFO  service=analytics-app component=DashboardRepository traceId=h-0067 event=query_completed message="Список панелей прочитан" durationMs=33 itemCount=14
+2026-11-20T15:00:21.100Z INFO  service=analytics-app component=Http traceId=h-0067 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:21.200Z INFO  service=analytics-app component=Http traceId=h-0068 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:21.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0068 event=query_completed message="Список панелей прочитан" durationMs=40 itemCount=17
+2026-11-20T15:00:21.400Z INFO  service=analytics-app component=Http traceId=h-0068 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:21.500Z INFO  service=analytics-app component=Http traceId=h-0069 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:21.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0069 event=query_completed message="Список панелей прочитан" durationMs=56 itemCount=4
+2026-11-20T15:00:21.700Z INFO  service=analytics-app component=Http traceId=h-0069 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:21.800Z INFO  service=analytics-app component=Http traceId=h-0070 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:21.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0070 event=query_completed message="Список панелей прочитан" durationMs=44 itemCount=5
+2026-11-20T15:00:22.000Z INFO  service=analytics-app component=Http traceId=h-0070 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:22.100Z INFO  service=analytics-app component=Http traceId=h-0071 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:22.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0071 event=query_completed message="Список панелей прочитан" durationMs=21 itemCount=6
+2026-11-20T15:00:22.300Z INFO  service=analytics-app component=Http traceId=h-0071 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:22.400Z INFO  service=analytics-app component=Http traceId=h-0072 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T15:00:22.500Z INFO  service=analytics-app component=Http traceId=h-0073 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:22.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0073 event=query_completed message="Список панелей прочитан" durationMs=12 itemCount=18
+2026-11-20T15:00:22.700Z INFO  service=analytics-app component=Http traceId=h-0073 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:22.800Z INFO  service=analytics-app component=Http traceId=h-0074 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:22.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0074 event=query_completed message="Список панелей прочитан" durationMs=68 itemCount=11
+2026-11-20T15:00:23.000Z INFO  service=analytics-app component=Http traceId=h-0074 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:23.100Z INFO  service=analytics-app component=Http traceId=h-0075 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:23.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0075 event=query_completed message="Список панелей прочитан" durationMs=30 itemCount=15
+2026-11-20T15:00:23.300Z INFO  service=analytics-app component=Http traceId=h-0075 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:23.400Z INFO  service=analytics-app component=Http traceId=h-0076 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:23.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0076 event=query_completed message="Список панелей прочитан" durationMs=10 itemCount=20
+2026-11-20T15:00:23.600Z INFO  service=analytics-app component=Http traceId=h-0076 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:23.700Z INFO  service=analytics-app component=Http traceId=h-0077 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:23.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0077 event=query_completed message="Список панелей прочитан" durationMs=19 itemCount=19
+2026-11-20T15:00:23.900Z INFO  service=analytics-app component=Http traceId=h-0077 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:24.000Z INFO  service=analytics-app component=Http traceId=h-0078 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:24.100Z INFO  service=analytics-app component=DashboardRepository traceId=h-0078 event=query_completed message="Список панелей прочитан" durationMs=22 itemCount=15
+2026-11-20T15:00:24.200Z INFO  service=analytics-app component=Http traceId=h-0078 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:24.300Z INFO  service=analytics-app component=Http traceId=h-0079 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:24.400Z INFO  service=analytics-app component=DashboardRepository traceId=h-0079 event=query_completed message="Список панелей прочитан" durationMs=7 itemCount=17
+2026-11-20T15:00:24.500Z INFO  service=analytics-app component=Http traceId=h-0079 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:24.600Z INFO  service=analytics-app component=Http traceId=h-0080 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:24.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0080 event=query_completed message="Список панелей прочитан" durationMs=16 itemCount=10
+2026-11-20T15:00:24.800Z INFO  service=analytics-app component=Http traceId=h-0080 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:24.900Z INFO  service=analytics-app component=Http traceId=h-0081 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:25.000Z INFO  service=analytics-app component=DashboardRepository traceId=h-0081 event=query_completed message="Список панелей прочитан" durationMs=65 itemCount=4
+2026-11-20T15:00:25.100Z INFO  service=analytics-app component=Http traceId=h-0081 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:25.200Z INFO  service=analytics-app component=Http traceId=h-0082 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:25.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0082 event=query_completed message="Список панелей прочитан" durationMs=64 itemCount=7
+2026-11-20T15:00:25.400Z INFO  service=analytics-app component=Http traceId=h-0082 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:25.500Z INFO  service=analytics-app component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=133
+2026-11-20T15:00:25.600Z INFO  service=analytics-app component=Http traceId=h-0083 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:25.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0083 event=query_completed message="Список панелей прочитан" durationMs=22 itemCount=5
+2026-11-20T15:00:25.800Z INFO  service=analytics-app component=Http traceId=h-0083 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:25.900Z INFO  service=analytics-app component=Http traceId=h-0084 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:26.000Z INFO  service=analytics-app component=DashboardRepository traceId=h-0084 event=query_completed message="Список панелей прочитан" durationMs=6 itemCount=9
+2026-11-20T15:00:26.100Z INFO  service=analytics-app component=Http traceId=h-0084 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:26.200Z INFO  service=analytics-app component=Http traceId=h-0085 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:26.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0085 event=query_completed message="Список панелей прочитан" durationMs=51 itemCount=20
+2026-11-20T15:00:26.400Z INFO  service=analytics-app component=Http traceId=h-0085 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:26.500Z INFO  service=analytics-app component=Http traceId=h-0086 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:26.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0086 event=query_completed message="Список панелей прочитан" durationMs=16 itemCount=13
+2026-11-20T15:00:26.700Z INFO  service=analytics-app component=Http traceId=h-0086 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:26.800Z INFO  service=analytics-app component=Http traceId=h-0087 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:26.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0087 event=query_completed message="Список панелей прочитан" durationMs=30 itemCount=15
+2026-11-20T15:00:27.000Z INFO  service=analytics-app component=Http traceId=h-0087 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:27.100Z INFO  service=analytics-app component=Http traceId=h-0088 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:27.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0088 event=query_completed message="Список панелей прочитан" durationMs=70 itemCount=16
+2026-11-20T15:00:27.300Z INFO  service=analytics-app component=Http traceId=h-0088 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:27.400Z INFO  service=analytics-app component=Http traceId=h-0089 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:27.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0089 event=query_completed message="Список панелей прочитан" durationMs=61 itemCount=6
+2026-11-20T15:00:27.600Z INFO  service=analytics-app component=Http traceId=h-0089 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:27.700Z INFO  service=analytics-app component=Http traceId=h-0090 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:27.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0090 event=query_completed message="Список панелей прочитан" durationMs=28 itemCount=4
+2026-11-20T15:00:27.900Z INFO  service=analytics-app component=Http traceId=h-0090 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:28.000Z INFO  service=analytics-app component=Http traceId=h-0091 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:28.100Z INFO  service=analytics-app component=DashboardRepository traceId=h-0091 event=query_completed message="Список панелей прочитан" durationMs=12 itemCount=6
+2026-11-20T15:00:28.200Z INFO  service=analytics-app component=Http traceId=h-0091 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:28.300Z INFO  service=analytics-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=28200
+2026-11-20T15:00:28.400Z INFO  service=analytics-app component=Http traceId=h-0092 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:28.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0092 event=query_completed message="Список панелей прочитан" durationMs=64 itemCount=10
+2026-11-20T15:00:28.600Z INFO  service=analytics-app component=Http traceId=h-0092 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:28.700Z INFO  service=analytics-app component=Http traceId=h-0093 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:28.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0093 event=query_completed message="Список панелей прочитан" durationMs=46 itemCount=7
+2026-11-20T15:00:28.900Z INFO  service=analytics-app component=Http traceId=h-0093 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:29.000Z INFO  service=analytics-app component=Http traceId=h-0094 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:29.100Z INFO  service=analytics-app component=DashboardRepository traceId=h-0094 event=query_completed message="Список панелей прочитан" durationMs=46 itemCount=3
+2026-11-20T15:00:29.200Z INFO  service=analytics-app component=Http traceId=h-0094 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:29.300Z INFO  service=analytics-app component=Http traceId=h-0095 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:29.400Z INFO  service=analytics-app component=DashboardRepository traceId=h-0095 event=query_completed message="Список панелей прочитан" durationMs=5 itemCount=6
+2026-11-20T15:00:29.500Z INFO  service=analytics-app component=Http traceId=h-0095 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:29.600Z INFO  service=analytics-app component=Http traceId=h-0096 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:29.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0096 event=query_completed message="Список панелей прочитан" durationMs=37 itemCount=8
+2026-11-20T15:00:29.800Z INFO  service=analytics-app component=Http traceId=h-0096 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:29.900Z INFO  service=analytics-app component=Http traceId=h-0097 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:30.000Z INFO  service=analytics-app component=DashboardRepository traceId=h-0097 event=query_completed message="Список панелей прочитан" durationMs=62 itemCount=2
+2026-11-20T15:00:30.100Z INFO  service=analytics-app component=Http traceId=h-0097 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:30.200Z INFO  service=analytics-app component=Http traceId=h-0098 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:30.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0098 event=query_completed message="Список панелей прочитан" durationMs=8 itemCount=4
+2026-11-20T15:00:30.400Z INFO  service=analytics-app component=Http traceId=h-0098 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:30.500Z INFO  service=analytics-app component=Http traceId=h-0099 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:30.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0099 event=query_completed message="Список панелей прочитан" durationMs=33 itemCount=19
+2026-11-20T15:00:30.700Z INFO  service=analytics-app component=Http traceId=h-0099 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:30.800Z INFO  service=analytics-app component=Http traceId=h-0100 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:30.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0100 event=query_completed message="Список панелей прочитан" durationMs=39 itemCount=6
+2026-11-20T15:00:31.000Z INFO  service=analytics-app component=Http traceId=h-0100 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:31.100Z INFO  service=analytics-app component=Http traceId=h-0101 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:31.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0101 event=query_completed message="Список панелей прочитан" durationMs=55 itemCount=10
+2026-11-20T15:00:31.300Z INFO  service=analytics-app component=Http traceId=h-0101 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:31.400Z INFO  service=analytics-app component=Http traceId=h-0102 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:31.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0102 event=query_completed message="Список панелей прочитан" durationMs=38 itemCount=13
+2026-11-20T15:00:31.600Z INFO  service=analytics-app component=Http traceId=h-0102 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:31.700Z INFO  service=analytics-app component=Http traceId=h-0103 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:31.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0103 event=query_completed message="Список панелей прочитан" durationMs=47 itemCount=8
+2026-11-20T15:00:31.900Z INFO  service=analytics-app component=Http traceId=h-0103 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:32.000Z INFO  service=analytics-app component=Http traceId=h-0104 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:32.100Z INFO  service=analytics-app component=DashboardRepository traceId=h-0104 event=query_completed message="Список панелей прочитан" durationMs=56 itemCount=18
+2026-11-20T15:00:32.200Z INFO  service=analytics-app component=Http traceId=h-0104 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:32.300Z INFO  service=analytics-app component=Http traceId=h-0105 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:32.400Z INFO  service=analytics-app component=DashboardRepository traceId=h-0105 event=query_completed message="Список панелей прочитан" durationMs=56 itemCount=15
+2026-11-20T15:00:32.500Z INFO  service=analytics-app component=Http traceId=h-0105 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:32.600Z INFO  service=analytics-app component=Http traceId=h-0106 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:32.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0106 event=query_completed message="Список панелей прочитан" durationMs=67 itemCount=11
+2026-11-20T15:00:32.800Z INFO  service=analytics-app component=Http traceId=h-0106 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:32.900Z INFO  service=analytics-app component=Http traceId=h-0107 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:33.000Z INFO  service=analytics-app component=DashboardRepository traceId=h-0107 event=query_completed message="Список панелей прочитан" durationMs=59 itemCount=3
+2026-11-20T15:00:33.100Z INFO  service=analytics-app component=Http traceId=h-0107 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:33.200Z INFO  service=analytics-app component=Http traceId=h-0108 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:33.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0108 event=query_completed message="Список панелей прочитан" durationMs=64 itemCount=17
+2026-11-20T15:00:33.400Z INFO  service=analytics-app component=Http traceId=h-0108 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:33.500Z INFO  service=analytics-app component=Http traceId=h-0109 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:33.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0109 event=query_completed message="Список панелей прочитан" durationMs=61 itemCount=11
+2026-11-20T15:00:33.700Z INFO  service=analytics-app component=Http traceId=h-0109 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:33.800Z INFO  service=analytics-app component=Http traceId=h-0110 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:33.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0110 event=query_completed message="Список панелей прочитан" durationMs=18 itemCount=18
+2026-11-20T15:00:34.000Z INFO  service=analytics-app component=Http traceId=h-0110 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:34.100Z INFO  service=analytics-app component=Http traceId=h-0111 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:34.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0111 event=query_completed message="Список панелей прочитан" durationMs=51 itemCount=17
+2026-11-20T15:00:34.300Z INFO  service=analytics-app component=Http traceId=h-0111 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:34.400Z INFO  service=analytics-app component=Http traceId=h-0112 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:34.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0112 event=query_completed message="Список панелей прочитан" durationMs=70 itemCount=2
+2026-11-20T15:00:34.600Z INFO  service=analytics-app component=Http traceId=h-0112 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:34.700Z INFO  service=analytics-app component=Http traceId=h-0113 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:34.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0113 event=query_completed message="Список панелей прочитан" durationMs=8 itemCount=5
+2026-11-20T15:00:34.900Z INFO  service=analytics-app component=Http traceId=h-0113 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:35.000Z INFO  service=analytics-app component=Http traceId=h-0114 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:35.100Z INFO  service=analytics-app component=DashboardRepository traceId=h-0114 event=query_completed message="Список панелей прочитан" durationMs=24 itemCount=3
+2026-11-20T15:00:35.200Z INFO  service=analytics-app component=Http traceId=h-0114 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:35.300Z INFO  service=analytics-app component=Http traceId=h-0115 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:35.400Z INFO  service=analytics-app component=DashboardRepository traceId=h-0115 event=query_completed message="Список панелей прочитан" durationMs=68 itemCount=7
+2026-11-20T15:00:35.500Z INFO  service=analytics-app component=Http traceId=h-0115 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:35.600Z INFO  service=analytics-app component=Http traceId=h-0116 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:35.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0116 event=query_completed message="Список панелей прочитан" durationMs=40 itemCount=15
+2026-11-20T15:00:35.800Z INFO  service=analytics-app component=Http traceId=h-0116 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:35.900Z INFO  service=analytics-app component=Http traceId=h-0117 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T15:00:36.000Z INFO  service=analytics-app component=Http traceId=h-0118 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:36.100Z INFO  service=analytics-app component=DashboardRepository traceId=h-0118 event=query_completed message="Список панелей прочитан" durationMs=41 itemCount=16
+2026-11-20T15:00:36.200Z INFO  service=analytics-app component=Http traceId=h-0118 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:36.300Z INFO  service=analytics-app component=Http traceId=h-0119 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:36.400Z INFO  service=analytics-app component=DashboardRepository traceId=h-0119 event=query_completed message="Список панелей прочитан" durationMs=28 itemCount=13
+2026-11-20T15:00:36.500Z INFO  service=analytics-app component=Http traceId=h-0119 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:36.600Z INFO  service=analytics-app component=Http traceId=h-0120 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:36.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0120 event=query_completed message="Список панелей прочитан" durationMs=64 itemCount=10
+2026-11-20T15:00:36.800Z INFO  service=analytics-app component=Http traceId=h-0120 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:36.900Z INFO  service=analytics-app component=Http traceId=h-0121 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:37.000Z INFO  service=analytics-app component=DashboardRepository traceId=h-0121 event=query_completed message="Список панелей прочитан" durationMs=9 itemCount=13
+2026-11-20T15:00:37.100Z INFO  service=analytics-app component=Http traceId=h-0121 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:37.200Z INFO  service=analytics-app component=Http traceId=h-0122 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:37.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0122 event=query_completed message="Список панелей прочитан" durationMs=23 itemCount=19
+2026-11-20T15:00:37.400Z INFO  service=analytics-app component=Http traceId=h-0122 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:37.500Z INFO  service=analytics-app component=Http traceId=h-0123 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:37.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0123 event=query_completed message="Список панелей прочитан" durationMs=7 itemCount=9
+2026-11-20T15:00:37.700Z INFO  service=analytics-app component=Http traceId=h-0123 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:37.800Z INFO  service=analytics-app component=Http traceId=h-0124 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:37.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0124 event=query_completed message="Список панелей прочитан" durationMs=54 itemCount=16
+2026-11-20T15:00:38.000Z INFO  service=analytics-app component=Http traceId=h-0124 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:38.100Z INFO  service=analytics-app component=Http traceId=h-0125 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:38.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0125 event=query_completed message="Список панелей прочитан" durationMs=64 itemCount=20
+2026-11-20T15:00:38.300Z INFO  service=analytics-app component=Http traceId=h-0125 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:38.400Z INFO  service=analytics-app component=Http traceId=h-0126 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:38.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0126 event=query_completed message="Список панелей прочитан" durationMs=65 itemCount=7
+2026-11-20T15:00:38.600Z INFO  service=analytics-app component=Http traceId=h-0126 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:38.700Z INFO  service=analytics-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=38600
+2026-11-20T15:00:38.800Z INFO  service=analytics-app component=Http traceId=h-0127 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:38.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0127 event=query_completed message="Список панелей прочитан" durationMs=25 itemCount=8
+2026-11-20T15:00:39.000Z INFO  service=analytics-app component=Http traceId=h-0127 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:39.100Z INFO  service=analytics-app component=Http traceId=h-0128 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:39.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0128 event=query_completed message="Список панелей прочитан" durationMs=18 itemCount=2
+2026-11-20T15:00:39.300Z INFO  service=analytics-app component=Http traceId=h-0128 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:39.400Z INFO  service=analytics-app component=Http traceId=h-0129 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:39.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0129 event=query_completed message="Список панелей прочитан" durationMs=50 itemCount=5
+2026-11-20T15:00:39.600Z INFO  service=analytics-app component=Http traceId=h-0129 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:39.700Z INFO  service=analytics-app component=Http traceId=h-0130 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:39.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0130 event=query_completed message="Список панелей прочитан" durationMs=63 itemCount=16
+2026-11-20T15:00:39.900Z INFO  service=analytics-app component=Http traceId=h-0130 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:40.000Z INFO  service=analytics-app component=Http traceId=h-0131 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:40.100Z INFO  service=analytics-app component=DashboardRepository traceId=h-0131 event=query_completed message="Список панелей прочитан" durationMs=12 itemCount=5
+2026-11-20T15:00:40.200Z INFO  service=analytics-app component=Http traceId=h-0131 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:40.300Z INFO  service=analytics-app component=Http traceId=h-0132 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:40.400Z INFO  service=analytics-app component=DashboardRepository traceId=h-0132 event=query_completed message="Список панелей прочитан" durationMs=8 itemCount=18
+2026-11-20T15:00:40.500Z INFO  service=analytics-app component=Http traceId=h-0132 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:40.600Z INFO  service=analytics-app component=Http traceId=h-0133 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:40.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0133 event=query_completed message="Список панелей прочитан" durationMs=16 itemCount=1
+2026-11-20T15:00:40.800Z INFO  service=analytics-app component=Http traceId=h-0133 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:40.900Z INFO  service=analytics-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=45
+2026-11-20T15:00:41.000Z INFO  service=analytics-app component=Http traceId=h-0134 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:41.100Z INFO  service=analytics-app component=DashboardRepository traceId=h-0134 event=query_completed message="Список панелей прочитан" durationMs=42 itemCount=15
+2026-11-20T15:00:41.200Z INFO  service=analytics-app component=Http traceId=h-0134 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:41.300Z INFO  service=analytics-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=6
+2026-11-20T15:00:41.400Z INFO  service=analytics-app component=Http traceId=h-0135 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:41.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0135 event=query_completed message="Список панелей прочитан" durationMs=24 itemCount=18
+2026-11-20T15:00:41.600Z INFO  service=analytics-app component=Http traceId=h-0135 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:41.700Z INFO  service=analytics-app component=Http traceId=h-0136 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:41.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0136 event=query_completed message="Список панелей прочитан" durationMs=30 itemCount=5
+2026-11-20T15:00:41.900Z INFO  service=analytics-app component=Http traceId=h-0136 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:42.000Z INFO  service=analytics-app component=Http traceId=h-0137 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:42.100Z INFO  service=analytics-app component=DashboardRepository traceId=h-0137 event=query_completed message="Список панелей прочитан" durationMs=36 itemCount=19
+2026-11-20T15:00:42.200Z INFO  service=analytics-app component=Http traceId=h-0137 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:42.300Z INFO  service=analytics-app component=Http traceId=h-0138 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:42.400Z INFO  service=analytics-app component=DashboardRepository traceId=h-0138 event=query_completed message="Список панелей прочитан" durationMs=18 itemCount=18
+2026-11-20T15:00:42.500Z INFO  service=analytics-app component=Http traceId=h-0138 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:42.600Z INFO  service=analytics-app component=Http traceId=h-0139 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:42.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0139 event=query_completed message="Список панелей прочитан" durationMs=24 itemCount=17
+2026-11-20T15:00:42.800Z INFO  service=analytics-app component=Http traceId=h-0139 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:42.900Z INFO  service=analytics-app component=Http traceId=h-0140 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:43.000Z INFO  service=analytics-app component=DashboardRepository traceId=h-0140 event=query_completed message="Список панелей прочитан" durationMs=12 itemCount=12
+2026-11-20T15:00:43.100Z INFO  service=analytics-app component=Http traceId=h-0140 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:43.200Z INFO  service=analytics-app component=Http traceId=h-0141 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:43.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0141 event=query_completed message="Список панелей прочитан" durationMs=10 itemCount=1
+2026-11-20T15:00:43.400Z INFO  service=analytics-app component=Http traceId=h-0141 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:43.500Z INFO  service=analytics-app component=Http traceId=h-0142 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:43.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0142 event=query_completed message="Список панелей прочитан" durationMs=38 itemCount=8
+2026-11-20T15:00:43.700Z INFO  service=analytics-app component=Http traceId=h-0142 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:43.800Z INFO  service=analytics-app component=Http traceId=h-0143 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:43.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0143 event=query_completed message="Список панелей прочитан" durationMs=22 itemCount=9
+2026-11-20T15:00:44.000Z INFO  service=analytics-app component=Http traceId=h-0143 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:44.100Z INFO  service=analytics-app component=Http traceId=h-0144 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:44.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0144 event=query_completed message="Список панелей прочитан" durationMs=54 itemCount=9
+2026-11-20T15:00:44.300Z INFO  service=analytics-app component=Http traceId=h-0144 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:44.400Z INFO  service=analytics-app component=Http traceId=h-0145 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:44.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0145 event=query_completed message="Список панелей прочитан" durationMs=25 itemCount=10
+2026-11-20T15:00:44.600Z INFO  service=analytics-app component=Http traceId=h-0145 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:44.700Z INFO  service=analytics-app component=Http traceId=h-0146 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:44.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0146 event=query_completed message="Список панелей прочитан" durationMs=62 itemCount=8
+2026-11-20T15:00:44.900Z INFO  service=analytics-app component=Http traceId=h-0146 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:45.000Z INFO  service=analytics-app component=Http traceId=h-0147 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:45.100Z INFO  service=analytics-app component=DashboardRepository traceId=h-0147 event=query_completed message="Список панелей прочитан" durationMs=7 itemCount=15
+2026-11-20T15:00:45.200Z INFO  service=analytics-app component=Http traceId=h-0147 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:45.300Z INFO  service=analytics-app component=Http traceId=h-0148 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:45.400Z INFO  service=analytics-app component=DashboardRepository traceId=h-0148 event=query_completed message="Список панелей прочитан" durationMs=68 itemCount=2
+2026-11-20T15:00:45.500Z INFO  service=analytics-app component=Http traceId=h-0148 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:45.600Z INFO  service=analytics-app component=Diagnostics traceId=- event=dependency_logging_disabled message="Подробное журналирование зависимостей выключено" enabled=false
+2026-11-20T15:00:45.700Z INFO  service=analytics-app component=Http traceId=h-0149 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:45.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0149 event=query_completed message="Список панелей прочитан" durationMs=40 itemCount=5
+2026-11-20T15:00:45.900Z INFO  service=analytics-app component=Http traceId=h-0149 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:46.000Z INFO  service=analytics-app component=Http traceId=h-0150 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:46.100Z INFO  service=analytics-app component=DashboardRepository traceId=h-0150 event=query_completed message="Список панелей прочитан" durationMs=64 itemCount=20
+2026-11-20T15:00:46.200Z INFO  service=analytics-app component=Http traceId=h-0150 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:46.300Z INFO  service=analytics-app component=Http traceId=h-0151 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:46.400Z INFO  service=analytics-app component=DashboardRepository traceId=h-0151 event=query_completed message="Список панелей прочитан" durationMs=46 itemCount=6
+2026-11-20T15:00:46.500Z INFO  service=analytics-app component=Http traceId=h-0151 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:46.600Z INFO  service=analytics-app component=Http traceId=h-0152 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:46.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0152 event=query_completed message="Список панелей прочитан" durationMs=46 itemCount=16
+2026-11-20T15:00:46.800Z INFO  service=analytics-app component=Http traceId=h-0152 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:46.900Z INFO  service=analytics-app component=Http traceId=h-0153 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:47.000Z INFO  service=analytics-app component=DashboardRepository traceId=h-0153 event=query_completed message="Список панелей прочитан" durationMs=47 itemCount=17
+2026-11-20T15:00:47.100Z INFO  service=analytics-app component=Http traceId=h-0153 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:47.200Z INFO  service=analytics-app component=Http traceId=h-0154 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:47.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0154 event=query_completed message="Список панелей прочитан" durationMs=48 itemCount=9
+2026-11-20T15:00:47.400Z INFO  service=analytics-app component=Http traceId=h-0154 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:47.500Z INFO  service=analytics-app component=Http traceId=h-0155 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T15:00:47.600Z INFO  service=analytics-app component=Http traceId=h-0156 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:47.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0156 event=query_completed message="Список панелей прочитан" durationMs=49 itemCount=19
+2026-11-20T15:00:47.800Z INFO  service=analytics-app component=Http traceId=h-0156 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:47.900Z INFO  service=analytics-app component=Http traceId=h-0157 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:48.000Z INFO  service=analytics-app component=DashboardRepository traceId=h-0157 event=query_completed message="Список панелей прочитан" durationMs=68 itemCount=18
+2026-11-20T15:00:48.100Z INFO  service=analytics-app component=Http traceId=h-0157 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:48.200Z INFO  service=analytics-app component=Http traceId=h-0158 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:48.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0158 event=query_completed message="Список панелей прочитан" durationMs=15 itemCount=1
+2026-11-20T15:00:48.400Z INFO  service=analytics-app component=Http traceId=h-0158 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:48.500Z INFO  service=analytics-app component=Http traceId=h-0159 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:48.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0159 event=query_completed message="Список панелей прочитан" durationMs=62 itemCount=8
+2026-11-20T15:00:48.700Z INFO  service=analytics-app component=Http traceId=h-0159 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:48.800Z INFO  service=analytics-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=48700
+2026-11-20T15:00:48.900Z INFO  service=analytics-app component=Http traceId=h-0160 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:49.000Z INFO  service=analytics-app component=DashboardRepository traceId=h-0160 event=query_completed message="Список панелей прочитан" durationMs=24 itemCount=19
+2026-11-20T15:00:49.100Z INFO  service=analytics-app component=Http traceId=h-0160 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:49.200Z INFO  service=analytics-app component=Http traceId=h-0161 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:49.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0161 event=query_completed message="Список панелей прочитан" durationMs=70 itemCount=20
+2026-11-20T15:00:49.400Z INFO  service=analytics-app component=Http traceId=h-0161 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:49.500Z INFO  service=analytics-app component=Http traceId=h-0162 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:49.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0162 event=query_completed message="Список панелей прочитан" durationMs=38 itemCount=19
+2026-11-20T15:00:49.700Z INFO  service=analytics-app component=Http traceId=h-0162 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:49.800Z INFO  service=analytics-app component=Http traceId=h-0163 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:49.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0163 event=query_completed message="Список панелей прочитан" durationMs=48 itemCount=1
+2026-11-20T15:00:50.000Z INFO  service=analytics-app component=Http traceId=h-0163 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:50.100Z INFO  service=analytics-app component=Http traceId=h-0164 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:50.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0164 event=query_completed message="Список панелей прочитан" durationMs=32 itemCount=16
+2026-11-20T15:00:50.300Z INFO  service=analytics-app component=Http traceId=h-0164 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:50.400Z INFO  service=analytics-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=42
+2026-11-20T15:00:50.500Z INFO  service=analytics-app component=Http traceId=h-0165 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:50.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0165 event=query_completed message="Список панелей прочитан" durationMs=57 itemCount=12
+2026-11-20T15:00:50.700Z INFO  service=analytics-app component=Http traceId=h-0165 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:50.800Z INFO  service=analytics-app component=Http traceId=h-0166 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:50.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0166 event=query_completed message="Список панелей прочитан" durationMs=54 itemCount=14
+2026-11-20T15:00:51.000Z INFO  service=analytics-app component=Http traceId=h-0166 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:51.100Z INFO  service=analytics-app component=Http traceId=h-0167 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:51.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0167 event=query_completed message="Список панелей прочитан" durationMs=51 itemCount=12
+2026-11-20T15:00:51.300Z INFO  service=analytics-app component=Http traceId=h-0167 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:51.400Z INFO  service=analytics-app component=Http traceId=h-0168 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:51.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0168 event=query_completed message="Список панелей прочитан" durationMs=33 itemCount=14
+2026-11-20T15:00:51.600Z INFO  service=analytics-app component=Http traceId=h-0168 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:51.700Z INFO  service=analytics-app component=Http traceId=h-0169 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:51.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0169 event=query_completed message="Список панелей прочитан" durationMs=17 itemCount=1
+2026-11-20T15:00:51.900Z INFO  service=analytics-app component=Http traceId=h-0169 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:52.000Z INFO  service=analytics-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=12
+2026-11-20T15:00:52.100Z INFO  service=analytics-app component=Http traceId=h-0170 event=request_started message="Запрошено построение отчёта" path="/analytics/run" method="POST"
+2026-11-20T15:00:52.200Z ERROR service=analytics-app component=AnalyticsController traceId=h-0170 event=execution_failed message="Не удалось выполнить обработку запроса" errorCode="INTERNAL_ERROR"
+2026-11-20T15:00:52.300Z ERROR service=analytics-app component=Http traceId=h-0170 event=request_completed message="Внутренняя ошибка сервера" status=500
+2026-11-20T15:00:52.400Z INFO  service=analytics-app component=Http traceId=h-0171 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:52.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0171 event=query_completed message="Список панелей прочитан" durationMs=31 itemCount=12
+2026-11-20T15:00:52.600Z INFO  service=analytics-app component=Http traceId=h-0171 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:52.700Z INFO  service=analytics-app component=Http traceId=h-0172 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:52.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0172 event=query_completed message="Список панелей прочитан" durationMs=47 itemCount=8
+2026-11-20T15:00:52.900Z INFO  service=analytics-app component=Http traceId=h-0172 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:53.000Z INFO  service=analytics-app component=Http traceId=h-0173 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:53.100Z INFO  service=analytics-app component=DashboardRepository traceId=h-0173 event=query_completed message="Список панелей прочитан" durationMs=49 itemCount=4
+2026-11-20T15:00:53.200Z INFO  service=analytics-app component=Http traceId=h-0173 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:53.300Z INFO  service=analytics-app component=Http traceId=h-0174 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:53.400Z INFO  service=analytics-app component=DashboardRepository traceId=h-0174 event=query_completed message="Список панелей прочитан" durationMs=47 itemCount=13
+2026-11-20T15:00:53.500Z INFO  service=analytics-app component=Http traceId=h-0174 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:53.600Z INFO  service=analytics-app component=Http traceId=h-0175 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:53.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0175 event=query_completed message="Список панелей прочитан" durationMs=22 itemCount=11
+2026-11-20T15:00:53.800Z INFO  service=analytics-app component=Http traceId=h-0175 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:53.900Z INFO  service=analytics-app component=Http traceId=h-0176 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:54.000Z INFO  service=analytics-app component=DashboardRepository traceId=h-0176 event=query_completed message="Список панелей прочитан" durationMs=29 itemCount=7
+2026-11-20T15:00:54.100Z INFO  service=analytics-app component=Http traceId=h-0176 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:54.200Z INFO  service=analytics-app component=Http traceId=h-0177 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:54.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0177 event=query_completed message="Список панелей прочитан" durationMs=65 itemCount=5
+2026-11-20T15:00:54.400Z INFO  service=analytics-app component=Http traceId=h-0177 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:54.500Z INFO  service=analytics-app component=Http traceId=h-0178 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:54.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0178 event=query_completed message="Список панелей прочитан" durationMs=14 itemCount=15
+2026-11-20T15:00:54.700Z INFO  service=analytics-app component=Http traceId=h-0178 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:54.800Z INFO  service=analytics-app component=Http traceId=h-0179 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:54.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0179 event=query_completed message="Список панелей прочитан" durationMs=44 itemCount=15
+2026-11-20T15:00:55.000Z INFO  service=analytics-app component=Http traceId=h-0179 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:55.100Z INFO  service=analytics-app component=Http traceId=h-0180 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:55.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0180 event=query_completed message="Список панелей прочитан" durationMs=42 itemCount=19
+2026-11-20T15:00:55.300Z INFO  service=analytics-app component=Http traceId=h-0180 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:55.400Z INFO  service=analytics-app component=Http traceId=h-0181 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:55.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0181 event=query_completed message="Список панелей прочитан" durationMs=19 itemCount=18
+2026-11-20T15:00:55.600Z INFO  service=analytics-app component=Http traceId=h-0181 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:55.700Z INFO  service=analytics-app component=Http traceId=h-0182 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:55.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0182 event=query_completed message="Список панелей прочитан" durationMs=49 itemCount=9
+2026-11-20T15:00:55.900Z INFO  service=analytics-app component=Http traceId=h-0182 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:56.000Z INFO  service=analytics-app component=Http traceId=h-0183 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:56.100Z INFO  service=analytics-app component=DashboardRepository traceId=h-0183 event=query_completed message="Список панелей прочитан" durationMs=38 itemCount=4
+2026-11-20T15:00:56.200Z INFO  service=analytics-app component=Http traceId=h-0183 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:56.300Z INFO  service=analytics-app component=Http traceId=h-0184 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:56.400Z INFO  service=analytics-app component=DashboardRepository traceId=h-0184 event=query_completed message="Список панелей прочитан" durationMs=25 itemCount=6
+2026-11-20T15:00:56.500Z INFO  service=analytics-app component=Http traceId=h-0184 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:56.600Z INFO  service=analytics-app component=Http traceId=h-0185 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:56.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0185 event=query_completed message="Список панелей прочитан" durationMs=27 itemCount=6
+2026-11-20T15:00:56.800Z INFO  service=analytics-app component=Http traceId=h-0185 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:56.900Z INFO  service=analytics-app component=Http traceId=h-0186 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:57.000Z INFO  service=analytics-app component=DashboardRepository traceId=h-0186 event=query_completed message="Список панелей прочитан" durationMs=33 itemCount=5
+2026-11-20T15:00:57.100Z INFO  service=analytics-app component=Http traceId=h-0186 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:57.200Z INFO  service=analytics-app component=Http traceId=h-0187 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:57.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0187 event=query_completed message="Список панелей прочитан" durationMs=12 itemCount=4
+2026-11-20T15:00:57.400Z INFO  service=analytics-app component=Http traceId=h-0187 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:57.500Z INFO  service=analytics-app component=Http traceId=h-0188 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:57.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0188 event=query_completed message="Список панелей прочитан" durationMs=63 itemCount=4
+2026-11-20T15:00:57.700Z INFO  service=analytics-app component=Http traceId=h-0188 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:57.800Z INFO  service=analytics-app component=Http traceId=h-0189 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:57.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0189 event=query_completed message="Список панелей прочитан" durationMs=47 itemCount=13
+2026-11-20T15:00:58.000Z INFO  service=analytics-app component=Http traceId=h-0189 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:58.100Z INFO  service=analytics-app component=Http traceId=h-0190 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:58.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0190 event=query_completed message="Список панелей прочитан" durationMs=27 itemCount=2
+2026-11-20T15:00:58.300Z INFO  service=analytics-app component=Http traceId=h-0190 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:58.400Z INFO  service=analytics-app component=Http traceId=h-0191 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:58.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0191 event=query_completed message="Список панелей прочитан" durationMs=44 itemCount=6
+2026-11-20T15:00:58.600Z INFO  service=analytics-app component=Http traceId=h-0191 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:58.700Z INFO  service=analytics-app component=Http traceId=h-0192 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:58.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0192 event=query_completed message="Список панелей прочитан" durationMs=25 itemCount=9
+2026-11-20T15:00:58.900Z INFO  service=analytics-app component=Http traceId=h-0192 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:59.000Z INFO  service=analytics-app component=Http traceId=h-0193 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:59.100Z INFO  service=analytics-app component=DashboardRepository traceId=h-0193 event=query_completed message="Список панелей прочитан" durationMs=12 itemCount=2
+2026-11-20T15:00:59.200Z INFO  service=analytics-app component=Http traceId=h-0193 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:59.300Z INFO  service=analytics-app component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=142
+2026-11-20T15:00:59.400Z INFO  service=analytics-app component=Http traceId=h-0194 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:59.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0194 event=query_completed message="Список панелей прочитан" durationMs=35 itemCount=1
+2026-11-20T15:00:59.600Z INFO  service=analytics-app component=Http traceId=h-0194 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:00:59.700Z INFO  service=analytics-app component=Http traceId=h-0195 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:00:59.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0195 event=query_completed message="Список панелей прочитан" durationMs=18 itemCount=12
+2026-11-20T15:00:59.900Z INFO  service=analytics-app component=Http traceId=h-0195 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:00.000Z INFO  service=analytics-app component=Http traceId=h-0196 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:00.100Z INFO  service=analytics-app component=DashboardRepository traceId=h-0196 event=query_completed message="Список панелей прочитан" durationMs=67 itemCount=15
+2026-11-20T15:01:00.200Z INFO  service=analytics-app component=Http traceId=h-0196 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:00.300Z INFO  service=analytics-app component=Http traceId=h-0197 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:00.400Z INFO  service=analytics-app component=DashboardRepository traceId=h-0197 event=query_completed message="Список панелей прочитан" durationMs=12 itemCount=9
+2026-11-20T15:01:00.500Z INFO  service=analytics-app component=Http traceId=h-0197 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:00.600Z INFO  service=analytics-app component=Http traceId=h-0198 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:00.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0198 event=query_completed message="Список панелей прочитан" durationMs=54 itemCount=19
+2026-11-20T15:01:00.800Z INFO  service=analytics-app component=Http traceId=h-0198 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:00.900Z INFO  service=analytics-app component=Http traceId=h-0199 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:01.000Z INFO  service=analytics-app component=DashboardRepository traceId=h-0199 event=query_completed message="Список панелей прочитан" durationMs=5 itemCount=17
+2026-11-20T15:01:01.100Z INFO  service=analytics-app component=Http traceId=h-0199 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:01.200Z INFO  service=analytics-app component=Http traceId=h-0200 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:01.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0200 event=query_completed message="Список панелей прочитан" durationMs=48 itemCount=3
+2026-11-20T15:01:01.400Z INFO  service=analytics-app component=Http traceId=h-0200 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:01.500Z INFO  service=analytics-app component=Http traceId=h-0201 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:01.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0201 event=query_completed message="Список панелей прочитан" durationMs=5 itemCount=2
+2026-11-20T15:01:01.700Z INFO  service=analytics-app component=Http traceId=h-0201 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:01.800Z INFO  service=analytics-app component=Http traceId=h-0202 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:01.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0202 event=query_completed message="Список панелей прочитан" durationMs=37 itemCount=19
+2026-11-20T15:01:02.000Z INFO  service=analytics-app component=Http traceId=h-0202 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:02.100Z INFO  service=analytics-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=62000
+2026-11-20T15:01:02.200Z INFO  service=analytics-app component=Http traceId=h-0203 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:02.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0203 event=query_completed message="Список панелей прочитан" durationMs=48 itemCount=18
+2026-11-20T15:01:02.400Z INFO  service=analytics-app component=Http traceId=h-0203 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:02.500Z INFO  service=analytics-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=15
+2026-11-20T15:01:02.600Z INFO  service=analytics-app component=Http traceId=h-0204 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:02.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0204 event=query_completed message="Список панелей прочитан" durationMs=17 itemCount=6
+2026-11-20T15:01:02.800Z INFO  service=analytics-app component=Http traceId=h-0204 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:02.900Z INFO  service=analytics-app component=Http traceId=h-0205 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:03.000Z INFO  service=analytics-app component=DashboardRepository traceId=h-0205 event=query_completed message="Список панелей прочитан" durationMs=31 itemCount=19
+2026-11-20T15:01:03.100Z INFO  service=analytics-app component=Http traceId=h-0205 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:03.200Z INFO  service=analytics-app component=Http traceId=h-0206 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:03.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0206 event=query_completed message="Список панелей прочитан" durationMs=23 itemCount=7
+2026-11-20T15:01:03.400Z INFO  service=analytics-app component=Http traceId=h-0206 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:03.500Z INFO  service=analytics-app component=Http traceId=h-0207 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:03.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0207 event=query_completed message="Список панелей прочитан" durationMs=30 itemCount=11
+2026-11-20T15:01:03.700Z INFO  service=analytics-app component=Http traceId=h-0207 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:03.800Z INFO  service=analytics-app component=Http traceId=h-0208 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:03.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0208 event=query_completed message="Список панелей прочитан" durationMs=11 itemCount=20
+2026-11-20T15:01:04.000Z INFO  service=analytics-app component=Http traceId=h-0208 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:04.100Z INFO  service=analytics-app component=Http traceId=h-0209 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:04.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0209 event=query_completed message="Список панелей прочитан" durationMs=7 itemCount=1
+2026-11-20T15:01:04.300Z INFO  service=analytics-app component=Http traceId=h-0209 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:04.400Z INFO  service=analytics-app component=Http traceId=h-0210 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:04.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0210 event=query_completed message="Список панелей прочитан" durationMs=27 itemCount=13
+2026-11-20T15:01:04.600Z INFO  service=analytics-app component=Http traceId=h-0210 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:04.700Z INFO  service=analytics-app component=Http traceId=h-0211 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:04.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0211 event=query_completed message="Список панелей прочитан" durationMs=58 itemCount=19
+2026-11-20T15:01:04.900Z INFO  service=analytics-app component=Http traceId=h-0211 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:05.000Z INFO  service=analytics-app component=Http traceId=h-0212 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:05.100Z INFO  service=analytics-app component=DashboardRepository traceId=h-0212 event=query_completed message="Список панелей прочитан" durationMs=20 itemCount=19
+2026-11-20T15:01:05.200Z INFO  service=analytics-app component=Http traceId=h-0212 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:05.300Z INFO  service=analytics-app component=Http traceId=h-0213 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:05.400Z INFO  service=analytics-app component=DashboardRepository traceId=h-0213 event=query_completed message="Список панелей прочитан" durationMs=36 itemCount=17
+2026-11-20T15:01:05.500Z INFO  service=analytics-app component=Http traceId=h-0213 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:05.600Z INFO  service=analytics-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=2
+2026-11-20T15:01:05.700Z INFO  service=analytics-app component=Http traceId=h-0214 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:05.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0214 event=query_completed message="Список панелей прочитан" durationMs=39 itemCount=11
+2026-11-20T15:01:05.900Z INFO  service=analytics-app component=Http traceId=h-0214 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:06.000Z INFO  service=analytics-app component=Http traceId=h-0215 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:06.100Z INFO  service=analytics-app component=DashboardRepository traceId=h-0215 event=query_completed message="Список панелей прочитан" durationMs=5 itemCount=20
+2026-11-20T15:01:06.200Z INFO  service=analytics-app component=Http traceId=h-0215 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:06.300Z INFO  service=analytics-app component=Http traceId=h-0216 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:06.400Z INFO  service=analytics-app component=DashboardRepository traceId=h-0216 event=query_completed message="Список панелей прочитан" durationMs=60 itemCount=19
+2026-11-20T15:01:06.500Z INFO  service=analytics-app component=Http traceId=h-0216 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:06.600Z INFO  service=analytics-app component=Http traceId=h-0217 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:06.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0217 event=query_completed message="Список панелей прочитан" durationMs=9 itemCount=10
+2026-11-20T15:01:06.800Z INFO  service=analytics-app component=Http traceId=h-0217 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:06.900Z INFO  service=analytics-app component=Http traceId=h-0218 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:07.000Z INFO  service=analytics-app component=DashboardRepository traceId=h-0218 event=query_completed message="Список панелей прочитан" durationMs=69 itemCount=18
+2026-11-20T15:01:07.100Z INFO  service=analytics-app component=Http traceId=h-0218 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:07.200Z INFO  service=analytics-app component=Http traceId=h-0219 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:07.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0219 event=query_completed message="Список панелей прочитан" durationMs=35 itemCount=10
+2026-11-20T15:01:07.400Z INFO  service=analytics-app component=Http traceId=h-0219 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:07.500Z INFO  service=analytics-app component=Http traceId=h-0220 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:07.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0220 event=query_completed message="Список панелей прочитан" durationMs=17 itemCount=8
+2026-11-20T15:01:07.700Z INFO  service=analytics-app component=Http traceId=h-0220 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:07.800Z INFO  service=analytics-app component=Http traceId=h-0221 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:07.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0221 event=query_completed message="Список панелей прочитан" durationMs=4 itemCount=7
+2026-11-20T15:01:08.000Z INFO  service=analytics-app component=Http traceId=h-0221 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:08.100Z INFO  service=analytics-app component=Http traceId=h-0222 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:08.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0222 event=query_completed message="Список панелей прочитан" durationMs=47 itemCount=5
+2026-11-20T15:01:08.300Z INFO  service=analytics-app component=Http traceId=h-0222 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:08.400Z INFO  service=analytics-app component=Http traceId=h-0223 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:08.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0223 event=query_completed message="Список панелей прочитан" durationMs=67 itemCount=1
+2026-11-20T15:01:08.600Z INFO  service=analytics-app component=Http traceId=h-0223 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:08.700Z INFO  service=analytics-app component=Http traceId=h-0224 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:08.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0224 event=query_completed message="Список панелей прочитан" durationMs=17 itemCount=19
+2026-11-20T15:01:08.900Z INFO  service=analytics-app component=Http traceId=h-0224 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:09.000Z INFO  service=analytics-app component=Http traceId=h-0225 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:09.100Z INFO  service=analytics-app component=DashboardRepository traceId=h-0225 event=query_completed message="Список панелей прочитан" durationMs=7 itemCount=2
+2026-11-20T15:01:09.200Z INFO  service=analytics-app component=Http traceId=h-0225 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:09.300Z INFO  service=analytics-app component=Http traceId=h-0226 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:09.400Z INFO  service=analytics-app component=DashboardRepository traceId=h-0226 event=query_completed message="Список панелей прочитан" durationMs=42 itemCount=10
+2026-11-20T15:01:09.500Z INFO  service=analytics-app component=Http traceId=h-0226 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:09.600Z INFO  service=analytics-app component=Http traceId=h-0227 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:09.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0227 event=query_completed message="Список панелей прочитан" durationMs=15 itemCount=12
+2026-11-20T15:01:09.800Z INFO  service=analytics-app component=Http traceId=h-0227 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:09.900Z INFO  service=analytics-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=15
+2026-11-20T15:01:10.000Z INFO  service=analytics-app component=Http traceId=h-0228 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:10.100Z INFO  service=analytics-app component=DashboardRepository traceId=h-0228 event=query_completed message="Список панелей прочитан" durationMs=20 itemCount=16
+2026-11-20T15:01:10.200Z INFO  service=analytics-app component=Http traceId=h-0228 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:10.300Z INFO  service=analytics-app component=Http traceId=h-0229 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:10.400Z INFO  service=analytics-app component=DashboardRepository traceId=h-0229 event=query_completed message="Список панелей прочитан" durationMs=11 itemCount=12
+2026-11-20T15:01:10.500Z INFO  service=analytics-app component=Http traceId=h-0229 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:10.600Z INFO  service=analytics-app component=Http traceId=h-0230 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:10.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0230 event=query_completed message="Список панелей прочитан" durationMs=56 itemCount=13
+2026-11-20T15:01:10.800Z INFO  service=analytics-app component=Http traceId=h-0230 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:10.900Z INFO  service=analytics-app component=Http traceId=h-0231 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:11.000Z INFO  service=analytics-app component=DashboardRepository traceId=h-0231 event=query_completed message="Список панелей прочитан" durationMs=12 itemCount=11
+2026-11-20T15:01:11.100Z INFO  service=analytics-app component=Http traceId=h-0231 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:11.200Z INFO  service=analytics-app component=Http traceId=h-0232 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:11.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0232 event=query_completed message="Список панелей прочитан" durationMs=5 itemCount=9
+2026-11-20T15:01:11.400Z INFO  service=analytics-app component=Http traceId=h-0232 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:11.500Z INFO  service=analytics-app component=Http traceId=h-0233 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:11.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0233 event=query_completed message="Список панелей прочитан" durationMs=19 itemCount=9
+2026-11-20T15:01:11.700Z INFO  service=analytics-app component=Http traceId=h-0233 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:11.800Z INFO  service=analytics-app component=Http traceId=h-0234 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:11.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0234 event=query_completed message="Список панелей прочитан" durationMs=18 itemCount=11
+2026-11-20T15:01:12.000Z INFO  service=analytics-app component=Http traceId=h-0234 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:12.100Z INFO  service=analytics-app component=Http traceId=h-0235 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:12.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0235 event=query_completed message="Список панелей прочитан" durationMs=33 itemCount=15
+2026-11-20T15:01:12.300Z INFO  service=analytics-app component=Http traceId=h-0235 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:12.400Z INFO  service=analytics-app component=Http traceId=h-0236 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:12.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0236 event=query_completed message="Список панелей прочитан" durationMs=48 itemCount=3
+2026-11-20T15:01:12.600Z INFO  service=analytics-app component=Http traceId=h-0236 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:12.700Z INFO  service=analytics-app component=Http traceId=h-0237 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:12.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0237 event=query_completed message="Список панелей прочитан" durationMs=8 itemCount=1
+2026-11-20T15:01:12.900Z INFO  service=analytics-app component=Http traceId=h-0237 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:13.000Z INFO  service=analytics-app component=Http traceId=h-0238 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:13.100Z INFO  service=analytics-app component=DashboardRepository traceId=h-0238 event=query_completed message="Список панелей прочитан" durationMs=31 itemCount=7
+2026-11-20T15:01:13.200Z INFO  service=analytics-app component=Http traceId=h-0238 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:13.300Z INFO  service=analytics-app component=Http traceId=h-0239 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:13.400Z INFO  service=analytics-app component=DashboardRepository traceId=h-0239 event=query_completed message="Список панелей прочитан" durationMs=66 itemCount=14
+2026-11-20T15:01:13.500Z INFO  service=analytics-app component=Http traceId=h-0239 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:13.600Z INFO  service=analytics-app component=Http traceId=h-0240 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:13.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0240 event=query_completed message="Список панелей прочитан" durationMs=62 itemCount=5
+2026-11-20T15:01:13.800Z INFO  service=analytics-app component=Http traceId=h-0240 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:13.900Z INFO  service=analytics-app component=Http traceId=h-0241 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:14.000Z INFO  service=analytics-app component=DashboardRepository traceId=h-0241 event=query_completed message="Список панелей прочитан" durationMs=32 itemCount=13
+2026-11-20T15:01:14.100Z INFO  service=analytics-app component=Http traceId=h-0241 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:14.200Z INFO  service=analytics-app component=Http traceId=h-0242 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:14.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0242 event=query_completed message="Список панелей прочитан" durationMs=25 itemCount=6
+2026-11-20T15:01:14.400Z INFO  service=analytics-app component=Http traceId=h-0242 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:14.500Z INFO  service=analytics-app component=Http traceId=h-0243 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:14.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0243 event=query_completed message="Список панелей прочитан" durationMs=63 itemCount=17
+2026-11-20T15:01:14.700Z INFO  service=analytics-app component=Http traceId=h-0243 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:14.800Z INFO  service=analytics-app component=Http traceId=h-0244 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T15:01:14.900Z INFO  service=analytics-app component=Http traceId=h-0245 event=request_started message="Запрошено построение отчёта" path="/analytics/run" method="POST"
+2026-11-20T15:01:15.000Z ERROR service=analytics-app component=AnalyticsController traceId=h-0245 event=execution_failed message="Не удалось выполнить обработку запроса" errorCode="INTERNAL_ERROR"
+2026-11-20T15:01:15.100Z ERROR service=analytics-app component=Http traceId=h-0245 event=request_completed message="Внутренняя ошибка сервера" status=500
+2026-11-20T15:01:15.200Z INFO  service=analytics-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=12
+2026-11-20T15:01:15.300Z INFO  service=analytics-app component=Http traceId=h-0246 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:15.400Z INFO  service=analytics-app component=DashboardRepository traceId=h-0246 event=query_completed message="Список панелей прочитан" durationMs=17 itemCount=7
+2026-11-20T15:01:15.500Z INFO  service=analytics-app component=Http traceId=h-0246 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:15.600Z INFO  service=analytics-app component=Http traceId=h-0247 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:15.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0247 event=query_completed message="Список панелей прочитан" durationMs=61 itemCount=6
+2026-11-20T15:01:15.800Z INFO  service=analytics-app component=Http traceId=h-0247 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:15.900Z INFO  service=analytics-app component=Http traceId=h-0248 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:16.000Z INFO  service=analytics-app component=DashboardRepository traceId=h-0248 event=query_completed message="Список панелей прочитан" durationMs=51 itemCount=6
+2026-11-20T15:01:16.100Z INFO  service=analytics-app component=Http traceId=h-0248 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:16.200Z INFO  service=analytics-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=76100
+2026-11-20T15:01:16.300Z INFO  service=analytics-app component=Http traceId=h-0249 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:16.400Z INFO  service=analytics-app component=DashboardRepository traceId=h-0249 event=query_completed message="Список панелей прочитан" durationMs=14 itemCount=14
+2026-11-20T15:01:16.500Z INFO  service=analytics-app component=Http traceId=h-0249 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:16.600Z INFO  service=analytics-app component=Http traceId=h-0250 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:16.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0250 event=query_completed message="Список панелей прочитан" durationMs=63 itemCount=20
+2026-11-20T15:01:16.800Z INFO  service=analytics-app component=Http traceId=h-0250 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:16.900Z INFO  service=analytics-app component=Http traceId=h-0251 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:17.000Z INFO  service=analytics-app component=DashboardRepository traceId=h-0251 event=query_completed message="Список панелей прочитан" durationMs=39 itemCount=7
+2026-11-20T15:01:17.100Z INFO  service=analytics-app component=Http traceId=h-0251 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:17.200Z INFO  service=analytics-app component=Http traceId=h-0252 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:17.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0252 event=query_completed message="Список панелей прочитан" durationMs=51 itemCount=2
+2026-11-20T15:01:17.400Z INFO  service=analytics-app component=Http traceId=h-0252 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:17.500Z INFO  service=analytics-app component=Http traceId=h-0253 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:17.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0253 event=query_completed message="Список панелей прочитан" durationMs=37 itemCount=7
+2026-11-20T15:01:17.700Z INFO  service=analytics-app component=Http traceId=h-0253 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:17.800Z INFO  service=analytics-app component=Http traceId=h-0254 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:17.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0254 event=query_completed message="Список панелей прочитан" durationMs=37 itemCount=16
+2026-11-20T15:01:18.000Z INFO  service=analytics-app component=Http traceId=h-0254 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:18.100Z INFO  service=analytics-app component=Http traceId=h-0255 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:18.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0255 event=query_completed message="Список панелей прочитан" durationMs=39 itemCount=11
+2026-11-20T15:01:18.300Z INFO  service=analytics-app component=Http traceId=h-0255 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:18.400Z INFO  service=analytics-app component=Http traceId=h-0256 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:18.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0256 event=query_completed message="Список панелей прочитан" durationMs=67 itemCount=15
+2026-11-20T15:01:18.600Z INFO  service=analytics-app component=Http traceId=h-0256 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:18.700Z INFO  service=analytics-app component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=52
+2026-11-20T15:01:18.800Z INFO  service=analytics-app component=Http traceId=h-0257 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:18.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0257 event=query_completed message="Список панелей прочитан" durationMs=45 itemCount=14
+2026-11-20T15:01:19.000Z INFO  service=analytics-app component=Http traceId=h-0257 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:19.100Z INFO  service=analytics-app component=Http traceId=h-0258 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:19.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0258 event=query_completed message="Список панелей прочитан" durationMs=46 itemCount=11
+2026-11-20T15:01:19.300Z INFO  service=analytics-app component=Http traceId=h-0258 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:19.400Z INFO  service=analytics-app component=Http traceId=h-0259 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:19.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0259 event=query_completed message="Список панелей прочитан" durationMs=35 itemCount=7
+2026-11-20T15:01:19.600Z INFO  service=analytics-app component=Http traceId=h-0259 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:19.700Z INFO  service=analytics-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=8
+2026-11-20T15:01:19.800Z INFO  service=analytics-app component=Http traceId=h-0260 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:19.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0260 event=query_completed message="Список панелей прочитан" durationMs=47 itemCount=19
+2026-11-20T15:01:20.000Z INFO  service=analytics-app component=Http traceId=h-0260 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:20.100Z INFO  service=analytics-app component=Http traceId=h-0261 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:20.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0261 event=query_completed message="Список панелей прочитан" durationMs=11 itemCount=10
+2026-11-20T15:01:20.300Z INFO  service=analytics-app component=Http traceId=h-0261 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:20.400Z INFO  service=analytics-app component=Http traceId=h-0262 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:20.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0262 event=query_completed message="Список панелей прочитан" durationMs=36 itemCount=8
+2026-11-20T15:01:20.600Z INFO  service=analytics-app component=Http traceId=h-0262 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:20.700Z INFO  service=analytics-app component=Http traceId=h-0263 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:20.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0263 event=query_completed message="Список панелей прочитан" durationMs=45 itemCount=2
+2026-11-20T15:01:20.900Z INFO  service=analytics-app component=Http traceId=h-0263 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:21.000Z INFO  service=analytics-app component=Http traceId=h-0264 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:21.100Z INFO  service=analytics-app component=DashboardRepository traceId=h-0264 event=query_completed message="Список панелей прочитан" durationMs=43 itemCount=17
+2026-11-20T15:01:21.200Z INFO  service=analytics-app component=Http traceId=h-0264 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:21.300Z INFO  service=analytics-app component=Http traceId=h-0265 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:21.400Z INFO  service=analytics-app component=DashboardRepository traceId=h-0265 event=query_completed message="Список панелей прочитан" durationMs=15 itemCount=7
+2026-11-20T15:01:21.500Z INFO  service=analytics-app component=Http traceId=h-0265 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:21.600Z INFO  service=analytics-app component=Http traceId=h-0266 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:21.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0266 event=query_completed message="Список панелей прочитан" durationMs=45 itemCount=4
+2026-11-20T15:01:21.800Z INFO  service=analytics-app component=Http traceId=h-0266 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:21.900Z INFO  service=analytics-app component=Http traceId=h-0267 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:22.000Z INFO  service=analytics-app component=DashboardRepository traceId=h-0267 event=query_completed message="Список панелей прочитан" durationMs=42 itemCount=12
+2026-11-20T15:01:22.100Z INFO  service=analytics-app component=Http traceId=h-0267 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:22.200Z INFO  service=analytics-app component=Http traceId=h-0268 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:22.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0268 event=query_completed message="Список панелей прочитан" durationMs=55 itemCount=19
+2026-11-20T15:01:22.400Z INFO  service=analytics-app component=Http traceId=h-0268 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:22.500Z INFO  service=analytics-app component=Http traceId=h-0269 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:22.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0269 event=query_completed message="Список панелей прочитан" durationMs=67 itemCount=20
+2026-11-20T15:01:22.700Z INFO  service=analytics-app component=Http traceId=h-0269 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:22.800Z INFO  service=analytics-app component=Http traceId=h-0270 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:22.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0270 event=query_completed message="Список панелей прочитан" durationMs=69 itemCount=15
+2026-11-20T15:01:23.000Z INFO  service=analytics-app component=Http traceId=h-0270 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:23.100Z INFO  service=analytics-app component=Http traceId=h-0271 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:23.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0271 event=query_completed message="Список панелей прочитан" durationMs=7 itemCount=3
+2026-11-20T15:01:23.300Z INFO  service=analytics-app component=Http traceId=h-0271 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:23.400Z INFO  service=analytics-app component=Http traceId=h-0272 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T15:01:23.500Z INFO  service=analytics-app component=Http traceId=h-0273 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:23.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0273 event=query_completed message="Список панелей прочитан" durationMs=70 itemCount=16
+2026-11-20T15:01:23.700Z INFO  service=analytics-app component=Http traceId=h-0273 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:23.800Z INFO  service=analytics-app component=Http traceId=h-0274 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:23.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0274 event=query_completed message="Список панелей прочитан" durationMs=65 itemCount=14
+2026-11-20T15:01:24.000Z INFO  service=analytics-app component=Http traceId=h-0274 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:24.100Z INFO  service=analytics-app component=Http traceId=h-0275 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:24.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0275 event=query_completed message="Список панелей прочитан" durationMs=52 itemCount=9
+2026-11-20T15:01:24.300Z INFO  service=analytics-app component=Http traceId=h-0275 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:24.400Z INFO  service=analytics-app component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=105
+2026-11-20T15:01:24.500Z INFO  service=analytics-app component=Http traceId=h-0276 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:24.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0276 event=query_completed message="Список панелей прочитан" durationMs=41 itemCount=20
+2026-11-20T15:01:24.700Z INFO  service=analytics-app component=Http traceId=h-0276 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:24.800Z INFO  service=analytics-app component=Http traceId=h-0277 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:24.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0277 event=query_completed message="Список панелей прочитан" durationMs=8 itemCount=4
+2026-11-20T15:01:25.000Z INFO  service=analytics-app component=Http traceId=h-0277 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:25.100Z INFO  service=analytics-app component=Http traceId=h-0278 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:25.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0278 event=query_completed message="Список панелей прочитан" durationMs=15 itemCount=13
+2026-11-20T15:01:25.300Z INFO  service=analytics-app component=Http traceId=h-0278 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:25.400Z INFO  service=analytics-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=85300
+2026-11-20T15:01:25.500Z INFO  service=analytics-app component=Http traceId=h-0279 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:25.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0279 event=query_completed message="Список панелей прочитан" durationMs=30 itemCount=9
+2026-11-20T15:01:25.700Z INFO  service=analytics-app component=Http traceId=h-0279 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:25.800Z INFO  service=analytics-app component=Http traceId=h-0280 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:25.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0280 event=query_completed message="Список панелей прочитан" durationMs=4 itemCount=17
+2026-11-20T15:01:26.000Z INFO  service=analytics-app component=Http traceId=h-0280 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:26.100Z INFO  service=analytics-app component=Http traceId=h-0281 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:26.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0281 event=query_completed message="Список панелей прочитан" durationMs=9 itemCount=19
+2026-11-20T15:01:26.300Z INFO  service=analytics-app component=Http traceId=h-0281 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:26.400Z INFO  service=analytics-app component=Http traceId=h-0282 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:26.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0282 event=query_completed message="Список панелей прочитан" durationMs=53 itemCount=3
+2026-11-20T15:01:26.600Z INFO  service=analytics-app component=Http traceId=h-0282 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:26.700Z INFO  service=analytics-app component=Http traceId=h-0283 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:26.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0283 event=query_completed message="Список панелей прочитан" durationMs=24 itemCount=10
+2026-11-20T15:01:26.900Z INFO  service=analytics-app component=Http traceId=h-0283 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:27.000Z INFO  service=analytics-app component=Http traceId=h-0284 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:27.100Z INFO  service=analytics-app component=DashboardRepository traceId=h-0284 event=query_completed message="Список панелей прочитан" durationMs=33 itemCount=18
+2026-11-20T15:01:27.200Z INFO  service=analytics-app component=Http traceId=h-0284 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:27.300Z INFO  service=analytics-app component=Http traceId=h-0285 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:27.400Z INFO  service=analytics-app component=DashboardRepository traceId=h-0285 event=query_completed message="Список панелей прочитан" durationMs=61 itemCount=18
+2026-11-20T15:01:27.500Z INFO  service=analytics-app component=Http traceId=h-0285 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:27.600Z INFO  service=analytics-app component=Http traceId=h-0286 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:27.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0286 event=query_completed message="Список панелей прочитан" durationMs=31 itemCount=8
+2026-11-20T15:01:27.800Z INFO  service=analytics-app component=Http traceId=h-0286 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:27.900Z INFO  service=analytics-app component=Http traceId=h-0287 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:28.000Z INFO  service=analytics-app component=DashboardRepository traceId=h-0287 event=query_completed message="Список панелей прочитан" durationMs=43 itemCount=12
+2026-11-20T15:01:28.100Z INFO  service=analytics-app component=Http traceId=h-0287 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:28.200Z INFO  service=analytics-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=18
+2026-11-20T15:01:28.300Z INFO  service=analytics-app component=Http traceId=h-0288 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:28.400Z INFO  service=analytics-app component=DashboardRepository traceId=h-0288 event=query_completed message="Список панелей прочитан" durationMs=30 itemCount=17
+2026-11-20T15:01:28.500Z INFO  service=analytics-app component=Http traceId=h-0288 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:28.600Z INFO  service=analytics-app component=Http traceId=h-0289 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:28.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0289 event=query_completed message="Список панелей прочитан" durationMs=33 itemCount=7
+2026-11-20T15:01:28.800Z INFO  service=analytics-app component=Http traceId=h-0289 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:28.900Z INFO  service=analytics-app component=Http traceId=h-0290 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:29.000Z INFO  service=analytics-app component=DashboardRepository traceId=h-0290 event=query_completed message="Список панелей прочитан" durationMs=7 itemCount=12
+2026-11-20T15:01:29.100Z INFO  service=analytics-app component=Http traceId=h-0290 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:29.200Z INFO  service=analytics-app component=Http traceId=h-0291 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:29.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0291 event=query_completed message="Список панелей прочитан" durationMs=62 itemCount=8
+2026-11-20T15:01:29.400Z INFO  service=analytics-app component=Http traceId=h-0291 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:29.500Z INFO  service=analytics-app component=Http traceId=h-0292 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:29.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0292 event=query_completed message="Список панелей прочитан" durationMs=39 itemCount=4
+2026-11-20T15:01:29.700Z INFO  service=analytics-app component=Http traceId=h-0292 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:29.800Z INFO  service=analytics-app component=Http traceId=h-0293 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:29.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0293 event=query_completed message="Список панелей прочитан" durationMs=35 itemCount=17
+2026-11-20T15:01:30.000Z INFO  service=analytics-app component=Http traceId=h-0293 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:30.100Z INFO  service=analytics-app component=Http traceId=h-0294 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T15:01:30.200Z INFO  service=analytics-app component=Http traceId=h-0295 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:30.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0295 event=query_completed message="Список панелей прочитан" durationMs=64 itemCount=9
+2026-11-20T15:01:30.400Z INFO  service=analytics-app component=Http traceId=h-0295 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:30.500Z INFO  service=analytics-app component=Http traceId=h-0296 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:30.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0296 event=query_completed message="Список панелей прочитан" durationMs=55 itemCount=10
+2026-11-20T15:01:30.700Z INFO  service=analytics-app component=Http traceId=h-0296 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:30.800Z INFO  service=analytics-app component=Http traceId=h-0297 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:30.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0297 event=query_completed message="Список панелей прочитан" durationMs=5 itemCount=5
+2026-11-20T15:01:31.000Z INFO  service=analytics-app component=Http traceId=h-0297 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:31.100Z INFO  service=analytics-app component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=58
+2026-11-20T15:01:31.200Z INFO  service=analytics-app component=Http traceId=h-0298 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:31.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0298 event=query_completed message="Список панелей прочитан" durationMs=13 itemCount=13
+2026-11-20T15:01:31.400Z INFO  service=analytics-app component=Http traceId=h-0298 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:31.500Z INFO  service=analytics-app component=Http traceId=h-0299 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:31.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0299 event=query_completed message="Список панелей прочитан" durationMs=25 itemCount=11
+2026-11-20T15:01:31.700Z INFO  service=analytics-app component=Http traceId=h-0299 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:31.800Z INFO  service=analytics-app component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=180
+2026-11-20T15:01:31.900Z INFO  service=analytics-app component=Http traceId=h-0300 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:32.000Z INFO  service=analytics-app component=DashboardRepository traceId=h-0300 event=query_completed message="Список панелей прочитан" durationMs=19 itemCount=3
+2026-11-20T15:01:32.100Z INFO  service=analytics-app component=Http traceId=h-0300 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:32.200Z INFO  service=analytics-app component=Http traceId=h-0301 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:32.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0301 event=query_completed message="Список панелей прочитан" durationMs=53 itemCount=6
+2026-11-20T15:01:32.400Z INFO  service=analytics-app component=Http traceId=h-0301 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:32.500Z INFO  service=analytics-app component=Http traceId=h-0302 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:32.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0302 event=query_completed message="Список панелей прочитан" durationMs=38 itemCount=14
+2026-11-20T15:01:32.700Z INFO  service=analytics-app component=Http traceId=h-0302 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:32.800Z INFO  service=analytics-app component=Http traceId=h-0303 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:32.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0303 event=query_completed message="Список панелей прочитан" durationMs=41 itemCount=20
+2026-11-20T15:01:33.000Z INFO  service=analytics-app component=Http traceId=h-0303 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:33.100Z INFO  service=analytics-app component=Http traceId=h-0304 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:33.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0304 event=query_completed message="Список панелей прочитан" durationMs=66 itemCount=1
+2026-11-20T15:01:33.300Z INFO  service=analytics-app component=Http traceId=h-0304 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:33.400Z INFO  service=analytics-app component=Http traceId=h-0305 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:33.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0305 event=query_completed message="Список панелей прочитан" durationMs=60 itemCount=1
+2026-11-20T15:01:33.600Z INFO  service=analytics-app component=Http traceId=h-0305 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:33.700Z INFO  service=analytics-app component=Http traceId=h-0306 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:33.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0306 event=query_completed message="Список панелей прочитан" durationMs=23 itemCount=6
+2026-11-20T15:01:33.900Z INFO  service=analytics-app component=Http traceId=h-0306 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:34.000Z INFO  service=analytics-app component=Http traceId=h-0307 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:34.100Z INFO  service=analytics-app component=DashboardRepository traceId=h-0307 event=query_completed message="Список панелей прочитан" durationMs=13 itemCount=1
+2026-11-20T15:01:34.200Z INFO  service=analytics-app component=Http traceId=h-0307 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:34.300Z INFO  service=analytics-app component=Http traceId=h-0308 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:34.400Z INFO  service=analytics-app component=DashboardRepository traceId=h-0308 event=query_completed message="Список панелей прочитан" durationMs=13 itemCount=19
+2026-11-20T15:01:34.500Z INFO  service=analytics-app component=Http traceId=h-0308 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:34.600Z INFO  service=analytics-app component=Http traceId=h-0309 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:34.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0309 event=query_completed message="Список панелей прочитан" durationMs=58 itemCount=7
+2026-11-20T15:01:34.800Z INFO  service=analytics-app component=Http traceId=h-0309 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:34.900Z INFO  service=analytics-app component=Http traceId=h-0310 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:35.000Z INFO  service=analytics-app component=DashboardRepository traceId=h-0310 event=query_completed message="Список панелей прочитан" durationMs=48 itemCount=11
+2026-11-20T15:01:35.100Z INFO  service=analytics-app component=Http traceId=h-0310 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:35.200Z INFO  service=analytics-app component=Http traceId=h-0311 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:35.300Z INFO  service=analytics-app component=DashboardRepository traceId=h-0311 event=query_completed message="Список панелей прочитан" durationMs=48 itemCount=17
+2026-11-20T15:01:35.400Z INFO  service=analytics-app component=Http traceId=h-0311 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:35.500Z INFO  service=analytics-app component=Http traceId=h-0312 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:35.600Z INFO  service=analytics-app component=DashboardRepository traceId=h-0312 event=query_completed message="Список панелей прочитан" durationMs=49 itemCount=4
+2026-11-20T15:01:35.700Z INFO  service=analytics-app component=Http traceId=h-0312 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:35.800Z INFO  service=analytics-app component=Http traceId=h-0313 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:35.900Z INFO  service=analytics-app component=DashboardRepository traceId=h-0313 event=query_completed message="Список панелей прочитан" durationMs=68 itemCount=2
+2026-11-20T15:01:36.000Z INFO  service=analytics-app component=Http traceId=h-0313 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:36.100Z INFO  service=analytics-app component=Http traceId=h-0314 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:36.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0314 event=query_completed message="Список панелей прочитан" durationMs=65 itemCount=5
+2026-11-20T15:01:36.300Z INFO  service=analytics-app component=Http traceId=h-0314 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:36.400Z INFO  service=analytics-app component=Http traceId=h-0315 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:36.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0315 event=query_completed message="Список панелей прочитан" durationMs=33 itemCount=1
+2026-11-20T15:01:36.600Z INFO  service=analytics-app component=Http traceId=h-0315 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:36.700Z INFO  service=analytics-app component=Http traceId=h-0316 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:36.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0316 event=query_completed message="Список панелей прочитан" durationMs=11 itemCount=11
+2026-11-20T15:01:36.900Z INFO  service=analytics-app component=Http traceId=h-0316 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:37.000Z INFO  service=analytics-app component=Http traceId=h-0317 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T15:01:37.100Z INFO  service=analytics-app component=Http traceId=h-0318 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:37.200Z INFO  service=analytics-app component=DashboardRepository traceId=h-0318 event=query_completed message="Список панелей прочитан" durationMs=21 itemCount=4
+2026-11-20T15:01:37.300Z INFO  service=analytics-app component=Http traceId=h-0318 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:37.400Z INFO  service=analytics-app component=Http traceId=h-0319 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:37.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0319 event=query_completed message="Список панелей прочитан" durationMs=49 itemCount=6
+2026-11-20T15:01:37.600Z INFO  service=analytics-app component=Http traceId=h-0319 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:37.700Z INFO  service=analytics-app component=Http traceId=h-0320 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:37.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0320 event=query_completed message="Список панелей прочитан" durationMs=8 itemCount=14
+2026-11-20T15:01:37.900Z INFO  service=analytics-app component=Http traceId=h-0320 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:38.000Z INFO  service=analytics-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=18
+2026-11-20T15:01:38.100Z INFO  service=analytics-app component=Http traceId=h-0321 event=request_started message="Запрошено построение отчёта" path="/analytics/run" method="POST"
+2026-11-20T15:01:38.200Z ERROR service=analytics-app component=AnalyticsController traceId=h-0321 event=execution_failed message="Не удалось выполнить обработку запроса" errorCode="INTERNAL_ERROR"
+2026-11-20T15:01:38.300Z ERROR service=analytics-app component=Http traceId=h-0321 event=request_completed message="Внутренняя ошибка сервера" status=500
+2026-11-20T15:01:38.400Z INFO  service=analytics-app component=Http traceId=h-0322 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:38.500Z INFO  service=analytics-app component=DashboardRepository traceId=h-0322 event=query_completed message="Список панелей прочитан" durationMs=31 itemCount=13
+2026-11-20T15:01:38.600Z INFO  service=analytics-app component=Http traceId=h-0322 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:38.700Z INFO  service=analytics-app component=Http traceId=h-0323 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:38.800Z INFO  service=analytics-app component=DashboardRepository traceId=h-0323 event=query_completed message="Список панелей прочитан" durationMs=29 itemCount=2
+2026-11-20T15:01:38.900Z INFO  service=analytics-app component=Http traceId=h-0323 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:39.000Z INFO  service=analytics-app component=Http traceId=h-0324 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:39.100Z INFO  service=analytics-app component=DashboardRepository traceId=h-0324 event=query_completed message="Список панелей прочитан" durationMs=68 itemCount=13
+2026-11-20T15:01:39.200Z INFO  service=analytics-app component=Http traceId=h-0324 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:39.300Z INFO  service=analytics-app component=Http traceId=h-0325 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:39.400Z INFO  service=analytics-app component=DashboardRepository traceId=h-0325 event=query_completed message="Список панелей прочитан" durationMs=15 itemCount=7
+2026-11-20T15:01:39.500Z INFO  service=analytics-app component=Http traceId=h-0325 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:39.600Z INFO  service=analytics-app component=Http traceId=h-0326 event=request_started message="Получен запрос" method="GET" path="/dashboards"
+2026-11-20T15:01:39.700Z INFO  service=analytics-app component=DashboardRepository traceId=h-0326 event=query_completed message="Список панелей прочитан" durationMs=53 itemCount=13
+2026-11-20T15:01:39.800Z INFO  service=analytics-app component=Http traceId=h-0326 event=request_completed message="Запрос обработан" status=200
+2026-11-20T15:01:39.900Z INFO  service=analytics-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=3
+2026-11-20T15:01:40.000Z INFO  service=analytics-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=44

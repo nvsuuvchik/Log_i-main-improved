@@ -1,0 +1,21 @@
+2026-11-18T14:00:00.100Z INFO  service=inventory-service component=Startup traceId=- event=application_started message="Сервис управления остатками запущен" version="1.8"
+2026-11-18T14:00:00.300Z INFO  service=inventory-service component=RedisCache traceId=- event=cache_connected message="Подключение к кешу остатков установлено" host="redis-inv.demo.example"
+2026-11-18T14:00:00.500Z INFO  service=inventory-service component=Http traceId=f-001 event=request_started message="Запрос на резервирование товара" path="/reserve" sku="SKU-100" qty=1
+2026-11-18T14:00:00.600Z INFO  service=inventory-service component=StockService traceId=f-001 event=stock_checked message="Проверка остатка товара" sku="SKU-100" available=2
+2026-11-18T14:00:00.800Z INFO  service=inventory-service component=DbClient traceId=f-001 event=stock_updated message="Остаток списан в БД" sku="SKU-100" newAvailable=1
+2026-11-18T14:00:01.000Z INFO  service=inventory-service component=Http traceId=f-001 event=request_completed message="Товар зарезервирован" status=200
+2026-11-18T14:00:01.200Z WARN  service=inventory-service component=RedisCache traceId=- event=cache_eviction message="Вытеснение старых ключей из кеша по политике LRU" evictedKeys=5
+2026-11-18T14:00:01.400Z INFO  service=inventory-service component=Http traceId=f-002 event=request_started message="Запрос на резервирование товара" path="/reserve" sku="SKU-100" qty=1
+2026-11-18T14:00:01.450Z INFO  service=inventory-service component=Http traceId=f-003 event=request_started message="Запрос на резервирование товара" path="/reserve" sku="SKU-100" qty=1
+2026-11-18T14:00:01.500Z INFO  service=inventory-service component=StockService traceId=f-002 event=stock_checked message="Проверка остатка товара" sku="SKU-100" available=1
+2026-11-18T14:00:01.520Z INFO  service=inventory-service component=StockService traceId=f-003 event=stock_checked message="Проверка остатка товара" sku="SKU-100" available=1
+2026-11-18T14:00:01.700Z INFO  service=inventory-service component=DbClient traceId=f-002 event=stock_updated message="Остаток списан в БД" sku="SKU-100" newAvailable=0
+2026-11-18T14:00:01.750Z INFO  service=inventory-service component=DbClient traceId=f-003 event=stock_updated message="Остаток списан в БД" sku="SKU-100" newAvailable=-1
+2026-11-18T14:00:01.800Z INFO  service=inventory-service component=Http traceId=f-002 event=request_completed message="Товар зарезервирован" status=200
+2026-11-18T14:00:01.850Z INFO  service=inventory-service component=Http traceId=f-003 event=request_completed message="Товар зарезервирован" status=200
+2026-11-18T14:00:02.000Z INFO  service=inventory-service component=AuditWorker traceId=- event=integrity_check_started message="Запущена фоновая сверка баланса склада"
+2026-11-18T14:00:02.200Z ERROR service=inventory-service component=AuditWorker traceId=- event=negative_stock_detected message="Обнаружен отрицательный остаток товара! Блокировка операций" sku="SKU-100" balance=-1
+2026-11-18T14:00:02.400Z INFO  service=inventory-service component=Http traceId=f-004 event=request_started message="Запрос на резервирование товара" path="/reserve" sku="SKU-200" qty=1
+2026-11-18T14:00:02.600Z ERROR service=inventory-service component=StockService traceId=f-004 event=service_locked message="Резервирование приостановлено из-за нарушения целостности данных"
+2026-11-18T14:00:02.800Z ERROR service=inventory-service component=Http traceId=f-004 event=request_completed message="Сервис временно недоступен" status=503
+2026-11-18T14:00:03.000Z INFO  service=inventory-service component=Http traceId=f-005 event=request_completed message="Проверка здоровья" path="/health" status=200

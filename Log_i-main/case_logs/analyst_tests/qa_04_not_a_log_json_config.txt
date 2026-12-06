@@ -1,0 +1,2 @@
+{"service": "orders-app", "env": "production", "dbHost": "orders-db.internal", "timeoutMs": 5000}
+{"service": "orders-app", "featureFlags": {"strictErrors": true}, "errorMode": "timeout_retry"}

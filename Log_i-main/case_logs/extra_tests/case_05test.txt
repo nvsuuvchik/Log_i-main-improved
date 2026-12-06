@@ -1,0 +1,20 @@
+2026-11-18T13:00:00.100Z INFO  service=payments-app component=Startup traceId=- event=application_started message="Сервис платежей запущен" version="3.1"
+2026-11-18T13:00:00.300Z INFO  service=payments-app component=WorkerPool traceId=- event=workers_initialized message="Запущены обработчики платежей" threads=4 queueCapacity=100
+2026-11-18T13:00:00.500Z INFO  service=payments-app component=Http traceId=e-001 event=request_started message="Получен запрос на оплату" path="/pay" amount=1500
+2026-11-18T13:00:00.700Z INFO  service=payments-app component=BankGateway traceId=e-001 event=bank_request_sent message="Запрос отправлен в банк-эквайер" timeoutMs=5000
+2026-11-18T13:00:00.900Z INFO  service=payments-app component=BankGateway traceId=e-001 event=bank_response_received message="Оплата подтверждена банком" durationMs=200
+2026-11-18T13:00:01.100Z INFO  service=payments-app component=Http traceId=e-001 event=request_completed message="Платёж проведён" status=200
+2026-11-18T13:00:01.400Z INFO  service=payments-app component=Config traceId=- event=config_reload_started message="Обновление параметров шлюза"
+2026-11-18T13:00:01.600Z INFO  service=payments-app component=Config traceId=- event=config_applied message="Применены настройки таймаутов" oldTimeoutMs=5000 newTimeoutMs=50
+2026-11-18T13:00:01.900Z INFO  service=payments-app component=CacheCleaner traceId=- event=cache_evicted message="Очищены устаревшие курсы валют" entries=14
+2026-11-18T13:00:02.200Z INFO  service=payments-app component=Http traceId=e-002 event=request_started message="Получен запрос на оплату" path="/pay" amount=3200
+2026-11-18T13:00:02.400Z INFO  service=payments-app component=BankGateway traceId=e-002 event=bank_request_sent message="Запрос отправлен в банк-эквайер" timeoutMs=50
+2026-11-18T13:00:02.455Z ERROR service=payments-app component=BankGateway traceId=e-002 event=bank_timeout message="Превышено время ожидания ответа от банка" elapsedMs=55 timeoutMs=50 exception="SocketTimeoutException"
+2026-11-18T13:00:02.600Z ERROR service=payments-app component=PaymentService traceId=e-002 event=payment_failed message="Платёж отклонён из-за сбоя шлюза"
+2026-11-18T13:00:02.800Z ERROR service=payments-app component=Http traceId=e-002 event=request_completed message="Ошибка проведения платежа" status=502
+2026-11-18T13:00:03.100Z INFO  service=payments-app component=Http traceId=e-003 event=request_started message="Получен запрос на оплату" path="/pay" amount=890
+2026-11-18T13:00:03.300Z INFO  service=payments-app component=BankGateway traceId=e-003 event=bank_request_sent message="Запрос отправлен в банк-эквайер" timeoutMs=50
+2026-11-18T13:00:03.352Z ERROR service=payments-app component=BankGateway traceId=e-003 event=bank_timeout message="Превышено время ожидания ответа от банка" elapsedMs=52 timeoutMs=50 exception="SocketTimeoutException"
+2026-11-18T13:00:03.500Z ERROR service=payments-app component=PaymentService traceId=e-003 event=payment_failed message="Платёж отклонён из-за сбоя шлюза"
+2026-11-18T13:00:03.700Z ERROR service=payments-app component=Http traceId=e-003 event=request_completed message="Ошибка проведения платежа" status=502
+2026-11-18T13:00:04.000Z INFO  service=payments-app component=Http traceId=e-004 event=request_completed message="Статус сервиса" path="/health" status=200

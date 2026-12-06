@@ -1,0 +1,100 @@
+2026-11-20T09:00:00.100Z INFO  service=media-app component=Startup traceId=- event=application_started message="Приложение запущено" version="2.3"
+2026-11-20T09:00:00.200Z INFO  service=media-store component=StorageMonitor traceId=- event=storage_state message="Состояние файловой системы" volume="/var/demo/media" freeBytes=8589934592 freeInodes=120 totalInodes=50000
+2026-11-20T09:00:00.300Z INFO  service=media-app component=Http traceId=b-0001 event=request_started message="Получен запрос" method="GET" path="/media"
+2026-11-20T09:00:00.400Z INFO  service=media-app component=MediaRepository traceId=b-0001 event=query_completed message="Список файлов получен" durationMs=54 itemCount=17
+2026-11-20T09:00:00.500Z INFO  service=media-app component=Http traceId=b-0001 event=request_completed message="Запрос обработан" status=200
+2026-11-20T09:00:00.600Z INFO  service=media-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=12
+2026-11-20T09:00:00.700Z INFO  service=media-app component=Http traceId=b-0002 event=request_started message="Получен запрос" method="GET" path="/media"
+2026-11-20T09:00:00.800Z INFO  service=media-app component=MediaRepository traceId=b-0002 event=query_completed message="Список файлов получен" durationMs=49 itemCount=12
+2026-11-20T09:00:00.900Z INFO  service=media-app component=Http traceId=b-0002 event=request_completed message="Запрос обработан" status=200
+2026-11-20T09:00:01.000Z INFO  service=media-app component=Http traceId=b-0003 event=request_started message="Получен запрос" method="GET" path="/media"
+2026-11-20T09:00:01.100Z INFO  service=media-app component=MediaRepository traceId=b-0003 event=query_completed message="Список файлов получен" durationMs=8 itemCount=3
+2026-11-20T09:00:01.200Z INFO  service=media-app component=Http traceId=b-0003 event=request_completed message="Запрос обработан" status=200
+2026-11-20T09:00:01.300Z INFO  service=media-app component=Http traceId=b-0004 event=request_started message="Получен запрос" method="GET" path="/media"
+2026-11-20T09:00:01.400Z INFO  service=media-app component=MediaRepository traceId=b-0004 event=query_completed message="Список файлов получен" durationMs=69 itemCount=16
+2026-11-20T09:00:01.500Z INFO  service=media-app component=Http traceId=b-0004 event=request_completed message="Запрос обработан" status=200
+2026-11-20T09:00:01.600Z INFO  service=media-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=1500
+2026-11-20T09:00:01.700Z INFO  service=media-app component=Http traceId=b-0005 event=request_started message="Получен запрос" method="GET" path="/media"
+2026-11-20T09:00:01.800Z INFO  service=media-app component=MediaRepository traceId=b-0005 event=query_completed message="Список файлов получен" durationMs=23 itemCount=4
+2026-11-20T09:00:01.900Z INFO  service=media-app component=Http traceId=b-0005 event=request_completed message="Запрос обработан" status=200
+2026-11-20T09:00:02.000Z INFO  service=media-app component=Http traceId=b-0006 event=request_started message="Получен запрос" method="GET" path="/media"
+2026-11-20T09:00:02.100Z INFO  service=media-app component=MediaRepository traceId=b-0006 event=query_completed message="Список файлов получен" durationMs=12 itemCount=15
+2026-11-20T09:00:02.200Z INFO  service=media-app component=Http traceId=b-0006 event=request_completed message="Запрос обработан" status=200
+2026-11-20T09:00:02.300Z INFO  service=media-app component=Http traceId=b-0007 event=request_started message="Получен запрос" method="GET" path="/media"
+2026-11-20T09:00:02.400Z INFO  service=media-app component=MediaRepository traceId=b-0007 event=query_completed message="Список файлов получен" durationMs=11 itemCount=5
+2026-11-20T09:00:02.500Z INFO  service=media-app component=Http traceId=b-0007 event=request_completed message="Запрос обработан" status=200
+2026-11-20T09:00:02.600Z INFO  service=media-app component=Http traceId=b-0008 event=request_started message="Получен запрос" method="GET" path="/media"
+2026-11-20T09:00:02.700Z INFO  service=media-app component=MediaRepository traceId=b-0008 event=query_completed message="Список файлов получен" durationMs=68 itemCount=10
+2026-11-20T09:00:02.800Z INFO  service=media-app component=Http traceId=b-0008 event=request_completed message="Запрос обработан" status=200
+2026-11-20T09:00:02.900Z INFO  service=media-app component=Http traceId=b-0009 event=request_started message="Получен запрос" method="GET" path="/media"
+2026-11-20T09:00:03.000Z INFO  service=media-app component=MediaRepository traceId=b-0009 event=query_completed message="Список файлов получен" durationMs=51 itemCount=9
+2026-11-20T09:00:03.100Z INFO  service=media-app component=Http traceId=b-0009 event=request_completed message="Запрос обработан" status=200
+2026-11-20T09:00:03.200Z INFO  service=media-app component=Http traceId=b-0010 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T09:00:03.300Z WARN  service=media-app component=Metrics traceId=- event=metrics_delivery_delayed message="Внешний сборщик метрик временно недоступен" dependency="metrics-collector"
+2026-11-20T09:00:03.400Z ERROR service=media-app component=Metrics traceId=- event=metrics_push_failed message="Не удалось отправить необязательные метрики" exception="SocketTimeoutException" affectsRequests=false
+2026-11-20T09:00:03.500Z INFO  service=media-app component=Metrics traceId=- event=metrics_push_completed message="Повторная отправка метрик завершена"
+2026-11-20T09:00:03.600Z INFO  service=media-app component=Http traceId=b-0011 event=request_started message="Получен запрос" method="GET" path="/media"
+2026-11-20T09:00:03.700Z INFO  service=media-app component=MediaRepository traceId=b-0011 event=query_completed message="Список файлов получен" durationMs=70 itemCount=1
+2026-11-20T09:00:03.800Z INFO  service=media-app component=Http traceId=b-0011 event=request_completed message="Запрос обработан" status=200
+2026-11-20T09:00:03.900Z INFO  service=media-app component=Http traceId=b-0012 event=request_started message="Получен запрос" method="GET" path="/media"
+2026-11-20T09:00:04.000Z INFO  service=media-app component=MediaRepository traceId=b-0012 event=query_completed message="Список файлов получен" durationMs=25 itemCount=11
+2026-11-20T09:00:04.100Z INFO  service=media-app component=Http traceId=b-0012 event=request_completed message="Запрос обработан" status=200
+2026-11-20T09:00:04.200Z INFO  service=media-app component=Http traceId=b-0013 event=request_started message="Получен запрос" method="GET" path="/media"
+2026-11-20T09:00:04.300Z INFO  service=media-app component=MediaRepository traceId=b-0013 event=query_completed message="Список файлов получен" durationMs=31 itemCount=18
+2026-11-20T09:00:04.400Z INFO  service=media-app component=Http traceId=b-0013 event=request_completed message="Запрос обработан" status=200
+2026-11-20T09:00:04.500Z INFO  service=media-app component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=184
+2026-11-20T09:00:04.600Z INFO  service=media-app component=Http traceId=b-0014 event=request_started message="Получен запрос" method="GET" path="/media"
+2026-11-20T09:00:04.700Z INFO  service=media-app component=MediaRepository traceId=b-0014 event=query_completed message="Список файлов получен" durationMs=4 itemCount=5
+2026-11-20T09:00:04.800Z INFO  service=media-app component=Http traceId=b-0014 event=request_completed message="Запрос обработан" status=200
+2026-11-20T09:00:04.900Z INFO  service=media-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=4800
+2026-11-20T09:00:05.000Z INFO  service=media-app component=Http traceId=b-0015 event=request_started message="Получен запрос" method="GET" path="/media"
+2026-11-20T09:00:05.100Z INFO  service=media-app component=MediaRepository traceId=b-0015 event=query_completed message="Список файлов получен" durationMs=70 itemCount=10
+2026-11-20T09:00:05.200Z INFO  service=media-app component=Http traceId=b-0015 event=request_completed message="Запрос обработан" status=200
+2026-11-20T09:00:05.300Z INFO  service=media-app component=Http traceId=b-0016 event=request_started message="Получен запрос" method="GET" path="/media"
+2026-11-20T09:00:05.400Z INFO  service=media-app component=MediaRepository traceId=b-0016 event=query_completed message="Список файлов получен" durationMs=40 itemCount=18
+2026-11-20T09:00:05.500Z INFO  service=media-app component=Http traceId=b-0016 event=request_completed message="Запрос обработан" status=200
+2026-11-20T09:00:05.600Z INFO  service=media-app component=Http traceId=b-0017 event=request_started message="Получен запрос" method="GET" path="/media"
+2026-11-20T09:00:05.700Z INFO  service=media-app component=MediaRepository traceId=b-0017 event=query_completed message="Список файлов получен" durationMs=45 itemCount=14
+2026-11-20T09:00:05.800Z INFO  service=media-app component=Http traceId=b-0017 event=request_completed message="Запрос обработан" status=200
+2026-11-20T09:00:05.900Z INFO  service=media-app component=Http traceId=b-0018 event=request_started message="Получен запрос" method="GET" path="/media"
+2026-11-20T09:00:06.000Z INFO  service=media-app component=MediaRepository traceId=b-0018 event=query_completed message="Список файлов получен" durationMs=44 itemCount=20
+2026-11-20T09:00:06.100Z INFO  service=media-app component=Http traceId=b-0018 event=request_completed message="Запрос обработан" status=200
+2026-11-20T09:00:06.200Z INFO  service=media-app component=Http traceId=b-0019 event=request_started message="Получен запрос" method="GET" path="/media"
+2026-11-20T09:00:06.300Z INFO  service=media-app component=MediaRepository traceId=b-0019 event=query_completed message="Список файлов получен" durationMs=5 itemCount=10
+2026-11-20T09:00:06.400Z INFO  service=media-app component=Http traceId=b-0019 event=request_completed message="Запрос обработан" status=200
+2026-11-20T09:00:06.500Z INFO  service=media-app component=Http traceId=b-0020 event=request_started message="Получен запрос" method="GET" path="/media"
+2026-11-20T09:00:06.600Z INFO  service=media-app component=MediaRepository traceId=b-0020 event=query_completed message="Список файлов получен" durationMs=19 itemCount=16
+2026-11-20T09:00:06.700Z INFO  service=media-app component=Http traceId=b-0020 event=request_completed message="Запрос обработан" status=200
+2026-11-20T09:00:06.800Z INFO  service=media-app component=Http traceId=b-0021 event=request_started message="Получен запрос" method="GET" path="/media"
+2026-11-20T09:00:06.900Z INFO  service=media-app component=MediaRepository traceId=b-0021 event=query_completed message="Список файлов получен" durationMs=37 itemCount=15
+2026-11-20T09:00:07.000Z INFO  service=media-app component=Http traceId=b-0021 event=request_completed message="Запрос обработан" status=200
+2026-11-20T09:00:07.100Z INFO  service=media-app component=Http traceId=b-0022 event=request_started message="Получен запрос" method="GET" path="/media"
+2026-11-20T09:00:07.200Z INFO  service=media-app component=MediaRepository traceId=b-0022 event=query_completed message="Список файлов получен" durationMs=29 itemCount=16
+2026-11-20T09:00:07.300Z INFO  service=media-app component=Http traceId=b-0022 event=request_completed message="Запрос обработан" status=200
+2026-11-20T09:00:07.400Z INFO  service=media-app component=Http traceId=b-0023 event=request_started message="Получен запрос" method="GET" path="/media"
+2026-11-20T09:00:07.500Z INFO  service=media-app component=MediaRepository traceId=b-0023 event=query_completed message="Список файлов получен" durationMs=28 itemCount=9
+2026-11-20T09:00:07.600Z INFO  service=media-app component=Http traceId=b-0023 event=request_completed message="Запрос обработан" status=200
+2026-11-20T09:00:07.700Z INFO  service=media-app component=Http traceId=b-0024 event=request_started message="Получен запрос" method="GET" path="/media"
+2026-11-20T09:00:07.800Z INFO  service=media-app component=MediaRepository traceId=b-0024 event=query_completed message="Список файлов получен" durationMs=57 itemCount=3
+2026-11-20T09:00:07.900Z INFO  service=media-app component=Http traceId=b-0024 event=request_completed message="Запрос обработан" status=200
+2026-11-20T09:00:08.000Z INFO  service=media-app component=Http traceId=b-0025 event=request_started message="Получен запрос" method="GET" path="/media"
+2026-11-20T09:00:08.100Z INFO  service=media-app component=MediaRepository traceId=b-0025 event=query_completed message="Список файлов получен" durationMs=31 itemCount=9
+2026-11-20T09:00:08.200Z INFO  service=media-app component=Http traceId=b-0025 event=request_completed message="Запрос обработан" status=200
+2026-11-20T09:00:08.300Z INFO  service=media-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=8200
+2026-11-20T09:00:08.400Z INFO  service=media-app component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=125
+2026-11-20T09:00:08.500Z INFO  service=media-store component=ThumbnailWorker traceId=- event=batch_saved message="Сохранены временные миниатюры" files=120 createdInodes=120 bytes=491520
+2026-11-20T09:00:08.600Z WARN  service=media-store component=StorageMonitor traceId=- event=storage_state message="Свободные индексные дескрипторы исчерпаны" volume="/var/demo/media" freeBytes=8589443072 freeInodes=0 totalInodes=50000
+2026-11-20T09:00:08.700Z INFO  service=media-app component=Http traceId=b-0026 event=request_started message="Получен запрос загрузки" path="/media/upload" method="POST"
+2026-11-20T09:00:08.800Z INFO  service=media-store component=FileWriter traceId=b-0026 event=write_started message="Начато создание нового файла" requestedBytes=65536 freeBytes=8589443072 freeInodes=0
+2026-11-20T09:00:08.900Z ERROR service=media-store component=FileWriter traceId=b-0026 event=file_create_failed message="No space left on device" code="ENOSPC" operation="create" volume="/var/demo/media"
+2026-11-20T09:00:09.000Z ERROR service=media-app component=StorageClient traceId=b-0026 event=storage_request_failed message="Хранилище не создало файл" dependencyStatus=507
+2026-11-20T09:00:09.100Z ERROR service=media-app component=Http traceId=b-0026 event=request_completed message="Загрузка файла завершилась ошибкой" status=500
+2026-11-20T09:00:09.200Z INFO  service=media-app component=Http traceId=b-0027 event=request_started message="Получен запрос загрузки" path="/media/upload" method="POST"
+2026-11-20T09:00:09.300Z INFO  service=media-store component=FileWriter traceId=b-0027 event=write_started message="Начато создание нового файла" requestedBytes=65536 freeBytes=8589443072 freeInodes=0
+2026-11-20T09:00:09.400Z ERROR service=media-store component=FileWriter traceId=b-0027 event=file_create_failed message="No space left on device" code="ENOSPC" operation="create" volume="/var/demo/media"
+2026-11-20T09:00:09.500Z ERROR service=media-app component=StorageClient traceId=b-0027 event=storage_request_failed message="Хранилище не создало файл" dependencyStatus=507
+2026-11-20T09:00:09.600Z ERROR service=media-app component=Http traceId=b-0027 event=request_completed message="Загрузка файла завершилась ошибкой" status=500
+2026-11-20T09:00:09.700Z INFO  service=media-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=3
+2026-11-20T09:00:09.800Z INFO  service=media-app component=Http traceId=b-0028 event=request_started message="Получен запрос" method="GET" path="/media"
+2026-11-20T09:00:09.900Z INFO  service=media-app component=MediaRepository traceId=b-0028 event=query_completed message="Список файлов получен" durationMs=68 itemCount=16
+2026-11-20T09:00:10.000Z INFO  service=media-app component=Http traceId=b-0028 event=request_completed message="Запрос обработан" status=200

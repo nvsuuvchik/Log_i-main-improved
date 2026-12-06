@@ -1,0 +1,24 @@
+2026-11-19T09:00:00.100Z INFO  service=notify-app component=Startup traceId=- event=application_started message="Сервис уведомлений запущен"
+2026-11-19T09:00:00.200Z INFO  service=notify-app component=BrokerClient traceId=- event=broker_connected message="Соединение с брокером установлено" host="mq.demo.example"
+2026-11-19T09:00:00.300Z INFO  service=notify-app component=Http traceId=h-001 event=request_started message="Получен запрос" method="POST" path="/notifications"
+2026-11-19T09:00:00.350Z INFO  service=message-broker component=Queue traceId=h-001 event=message_enqueued message="Сообщение принято" queue="mail" depth=12
+2026-11-19T09:00:00.370Z INFO  service=notify-app component=Http traceId=h-001 event=request_completed message="Уведомление поставлено в очередь" status=202
+2026-11-19T09:00:00.500Z INFO  service=message-broker component=MemoryMonitor traceId=- event=memory_state message="Использование памяти брокером" usedBytes=471859200 limitBytes=536870912
+2026-11-19T09:00:00.650Z WARN  service=notify-app component=TemplateCache traceId=- event=cache_miss message="Шаблон не найден в кеше"
+2026-11-19T09:00:00.680Z INFO  service=notify-app component=TemplateCache traceId=- event=template_loaded message="Шаблон загружен из ресурсов"
+2026-11-19T09:00:00.800Z INFO  service=message-broker component=QueueMonitor traceId=- event=queue_state message="Состояние очереди" queue="mail" depth=1840 consumers=2
+2026-11-19T09:00:00.900Z INFO  service=message-broker component=MemoryMonitor traceId=- event=memory_state message="Использование памяти брокером" usedBytes=548405248 limitBytes=536870912
+2026-11-19T09:00:00.920Z WARN  service=message-broker component=FlowControl traceId=- event=publisher_blocked message="Приём публикаций приостановлен по порогу памяти" reason="memory_alarm"
+2026-11-19T09:00:01.000Z INFO  service=notify-app component=Http traceId=h-002 event=request_started message="Получен запрос" method="POST" path="/notifications"
+2026-11-19T09:00:01.050Z INFO  service=notify-app component=BrokerClient traceId=h-002 event=publish_started message="Начата публикация" timeoutMs=1000
+2026-11-19T09:00:01.200Z INFO  service=notify-app component=Http traceId=h-003 event=request_started message="Получен запрос" method="POST" path="/notifications"
+2026-11-19T09:00:01.250Z INFO  service=notify-app component=BrokerClient traceId=h-003 event=publish_started message="Начата публикация" timeoutMs=1000
+2026-11-19T09:00:01.500Z INFO  service=notify-app component=BrokerClient traceId=- event=heartbeat_received message="Соединение с брокером активно"
+2026-11-19T09:00:02.050Z ERROR service=notify-app component=BrokerClient traceId=h-002 event=publish_timeout message="Подтверждение публикации не получено" timeoutMs=1000
+2026-11-19T09:00:02.060Z ERROR service=notify-app component=NotificationService traceId=h-002 event=notification_enqueue_failed message="Не удалось поставить уведомление в очередь"
+2026-11-19T09:00:02.080Z ERROR service=notify-app component=Http traceId=h-002 event=request_completed message="Ошибка обработки запроса" status=503
+2026-11-19T09:00:02.250Z ERROR service=notify-app component=BrokerClient traceId=h-003 event=publish_timeout message="Подтверждение публикации не получено" timeoutMs=1000
+2026-11-19T09:00:02.260Z ERROR service=notify-app component=NotificationService traceId=h-003 event=notification_enqueue_failed message="Не удалось поставить уведомление в очередь"
+2026-11-19T09:00:02.280Z ERROR service=notify-app component=Http traceId=h-003 event=request_completed message="Ошибка обработки запроса" status=503
+2026-11-19T09:00:02.400Z WARN  service=message-broker component=FlowControl traceId=- event=publisher_blocked message="Ограничение публикаций остаётся активным" reason="memory_alarm"
+2026-11-19T09:00:02.500Z INFO  service=notify-app component=Http traceId=h-004 event=request_completed message="Проверка жизни сервиса" path="/health" status=200

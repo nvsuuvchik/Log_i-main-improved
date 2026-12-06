@@ -1,0 +1,1000 @@
+2026-11-20T14:00:00.100Z INFO  service=account-app component=Startup traceId=- event=application_started message="Приложение запущено" version="2.3"
+2026-11-20T14:00:00.200Z INFO  service=account-app component=DbRouter traceId=- event=route_loaded message="Маршруты к базе загружены" writeHost="accounts-primary.demo.example" readHost="accounts-replica.demo.example"
+2026-11-20T14:00:00.300Z INFO  service=account-app component=Http traceId=g-0001 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:00.400Z INFO  service=account-app component=AccountRepository traceId=g-0001 event=query_completed message="Список счетов прочитан" durationMs=4 itemCount=20
+2026-11-20T14:00:00.500Z INFO  service=account-app component=Http traceId=g-0001 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:00.600Z INFO  service=account-app component=Http traceId=g-0002 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:00.700Z INFO  service=account-app component=AccountRepository traceId=g-0002 event=query_completed message="Список счетов прочитан" durationMs=29 itemCount=20
+2026-11-20T14:00:00.800Z INFO  service=account-app component=Http traceId=g-0002 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:00.900Z INFO  service=account-app component=Http traceId=g-0003 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:01.000Z INFO  service=account-app component=AccountRepository traceId=g-0003 event=query_completed message="Список счетов прочитан" durationMs=51 itemCount=13
+2026-11-20T14:00:01.100Z INFO  service=account-app component=Http traceId=g-0003 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:01.200Z INFO  service=account-app component=Http traceId=g-0004 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T14:00:01.300Z INFO  service=account-app component=Http traceId=g-0005 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:01.400Z INFO  service=account-app component=AccountRepository traceId=g-0005 event=query_completed message="Список счетов прочитан" durationMs=63 itemCount=11
+2026-11-20T14:00:01.500Z INFO  service=account-app component=Http traceId=g-0005 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:01.600Z INFO  service=account-app component=Http traceId=g-0006 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:01.700Z INFO  service=account-app component=AccountRepository traceId=g-0006 event=query_completed message="Список счетов прочитан" durationMs=60 itemCount=18
+2026-11-20T14:00:01.800Z INFO  service=account-app component=Http traceId=g-0006 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:01.900Z INFO  service=account-app component=Http traceId=g-0007 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:02.000Z INFO  service=account-app component=AccountRepository traceId=g-0007 event=query_completed message="Список счетов прочитан" durationMs=59 itemCount=15
+2026-11-20T14:00:02.100Z INFO  service=account-app component=Http traceId=g-0007 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:02.200Z INFO  service=account-app component=Http traceId=g-0008 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:02.300Z INFO  service=account-app component=AccountRepository traceId=g-0008 event=query_completed message="Список счетов прочитан" durationMs=54 itemCount=16
+2026-11-20T14:00:02.400Z INFO  service=account-app component=Http traceId=g-0008 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:02.500Z INFO  service=account-app component=Http traceId=g-0009 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:02.600Z INFO  service=account-app component=AccountRepository traceId=g-0009 event=query_completed message="Список счетов прочитан" durationMs=31 itemCount=9
+2026-11-20T14:00:02.700Z INFO  service=account-app component=Http traceId=g-0009 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:02.800Z INFO  service=account-app component=Http traceId=g-0010 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:02.900Z INFO  service=account-app component=AccountRepository traceId=g-0010 event=query_completed message="Список счетов прочитан" durationMs=57 itemCount=6
+2026-11-20T14:00:03.000Z INFO  service=account-app component=Http traceId=g-0010 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:03.100Z INFO  service=account-app component=Http traceId=g-0011 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:03.200Z INFO  service=account-app component=AccountRepository traceId=g-0011 event=query_completed message="Список счетов прочитан" durationMs=39 itemCount=13
+2026-11-20T14:00:03.300Z INFO  service=account-app component=Http traceId=g-0011 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:03.400Z INFO  service=account-app component=Http traceId=g-0012 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:03.500Z INFO  service=account-app component=AccountRepository traceId=g-0012 event=query_completed message="Список счетов прочитан" durationMs=10 itemCount=3
+2026-11-20T14:00:03.600Z INFO  service=account-app component=Http traceId=g-0012 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:03.700Z INFO  service=account-app component=Http traceId=g-0013 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:03.800Z INFO  service=account-app component=AccountRepository traceId=g-0013 event=query_completed message="Список счетов прочитан" durationMs=69 itemCount=15
+2026-11-20T14:00:03.900Z INFO  service=account-app component=Http traceId=g-0013 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:04.000Z INFO  service=account-app component=Http traceId=g-0014 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:04.100Z INFO  service=account-app component=AccountRepository traceId=g-0014 event=query_completed message="Список счетов прочитан" durationMs=46 itemCount=15
+2026-11-20T14:00:04.200Z INFO  service=account-app component=Http traceId=g-0014 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:04.300Z INFO  service=account-app component=Http traceId=g-0015 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:04.400Z INFO  service=account-app component=AccountRepository traceId=g-0015 event=query_completed message="Список счетов прочитан" durationMs=10 itemCount=17
+2026-11-20T14:00:04.500Z INFO  service=account-app component=Http traceId=g-0015 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:04.600Z INFO  service=account-app component=Http traceId=g-0016 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:04.700Z INFO  service=account-app component=AccountRepository traceId=g-0016 event=query_completed message="Список счетов прочитан" durationMs=60 itemCount=10
+2026-11-20T14:00:04.800Z INFO  service=account-app component=Http traceId=g-0016 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:04.900Z INFO  service=account-app component=Http traceId=g-0017 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:05.000Z INFO  service=account-app component=AccountRepository traceId=g-0017 event=query_completed message="Список счетов прочитан" durationMs=33 itemCount=7
+2026-11-20T14:00:05.100Z INFO  service=account-app component=Http traceId=g-0017 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:05.200Z INFO  service=account-app component=Http traceId=g-0018 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:05.300Z INFO  service=account-app component=AccountRepository traceId=g-0018 event=query_completed message="Список счетов прочитан" durationMs=54 itemCount=19
+2026-11-20T14:00:05.400Z INFO  service=account-app component=Http traceId=g-0018 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:05.500Z INFO  service=account-app component=Http traceId=g-0019 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:05.600Z INFO  service=account-app component=AccountRepository traceId=g-0019 event=query_completed message="Список счетов прочитан" durationMs=48 itemCount=7
+2026-11-20T14:00:05.700Z INFO  service=account-app component=Http traceId=g-0019 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:05.800Z INFO  service=account-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=9
+2026-11-20T14:00:05.900Z INFO  service=account-app component=Http traceId=g-0020 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:06.000Z INFO  service=account-app component=AccountRepository traceId=g-0020 event=query_completed message="Список счетов прочитан" durationMs=41 itemCount=3
+2026-11-20T14:00:06.100Z INFO  service=account-app component=Http traceId=g-0020 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:06.200Z INFO  service=account-app component=Http traceId=g-0021 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:06.300Z INFO  service=account-app component=AccountRepository traceId=g-0021 event=query_completed message="Список счетов прочитан" durationMs=29 itemCount=7
+2026-11-20T14:00:06.400Z INFO  service=account-app component=Http traceId=g-0021 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:06.500Z INFO  service=account-app component=Http traceId=g-0022 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:06.600Z INFO  service=account-app component=AccountRepository traceId=g-0022 event=query_completed message="Список счетов прочитан" durationMs=27 itemCount=16
+2026-11-20T14:00:06.700Z INFO  service=account-app component=Http traceId=g-0022 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:06.800Z INFO  service=account-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=6700
+2026-11-20T14:00:06.900Z INFO  service=account-app component=Http traceId=g-0023 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:07.000Z INFO  service=account-app component=AccountRepository traceId=g-0023 event=query_completed message="Список счетов прочитан" durationMs=17 itemCount=5
+2026-11-20T14:00:07.100Z INFO  service=account-app component=Http traceId=g-0023 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:07.200Z INFO  service=account-app component=Http traceId=g-0024 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:07.300Z INFO  service=account-app component=AccountRepository traceId=g-0024 event=query_completed message="Список счетов прочитан" durationMs=28 itemCount=10
+2026-11-20T14:00:07.400Z INFO  service=account-app component=Http traceId=g-0024 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:07.500Z INFO  service=account-app component=Http traceId=g-0025 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:07.600Z INFO  service=account-app component=AccountRepository traceId=g-0025 event=query_completed message="Список счетов прочитан" durationMs=39 itemCount=18
+2026-11-20T14:00:07.700Z INFO  service=account-app component=Http traceId=g-0025 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:07.800Z INFO  service=account-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=19
+2026-11-20T14:00:07.900Z INFO  service=account-app component=Http traceId=g-0026 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:08.000Z INFO  service=account-app component=AccountRepository traceId=g-0026 event=query_completed message="Список счетов прочитан" durationMs=33 itemCount=10
+2026-11-20T14:00:08.100Z INFO  service=account-app component=Http traceId=g-0026 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:08.200Z INFO  service=account-app component=Http traceId=g-0027 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:08.300Z INFO  service=account-app component=AccountRepository traceId=g-0027 event=query_completed message="Список счетов прочитан" durationMs=63 itemCount=18
+2026-11-20T14:00:08.400Z INFO  service=account-app component=Http traceId=g-0027 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:08.500Z INFO  service=account-app component=Http traceId=g-0028 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:08.600Z INFO  service=account-app component=AccountRepository traceId=g-0028 event=query_completed message="Список счетов прочитан" durationMs=65 itemCount=13
+2026-11-20T14:00:08.700Z INFO  service=account-app component=Http traceId=g-0028 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:08.800Z INFO  service=account-app component=Http traceId=g-0029 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T14:00:08.900Z INFO  service=account-app component=Http traceId=g-0030 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:09.000Z INFO  service=account-app component=AccountRepository traceId=g-0030 event=query_completed message="Список счетов прочитан" durationMs=63 itemCount=17
+2026-11-20T14:00:09.100Z INFO  service=account-app component=Http traceId=g-0030 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:09.200Z INFO  service=account-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=12
+2026-11-20T14:00:09.300Z INFO  service=account-app component=Http traceId=g-0031 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:09.400Z INFO  service=account-app component=AccountRepository traceId=g-0031 event=query_completed message="Список счетов прочитан" durationMs=30 itemCount=8
+2026-11-20T14:00:09.500Z INFO  service=account-app component=Http traceId=g-0031 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:09.600Z INFO  service=account-app component=Http traceId=g-0032 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:09.700Z INFO  service=account-app component=AccountRepository traceId=g-0032 event=query_completed message="Список счетов прочитан" durationMs=53 itemCount=9
+2026-11-20T14:00:09.800Z INFO  service=account-app component=Http traceId=g-0032 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:09.900Z INFO  service=account-app component=Http traceId=g-0033 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:10.000Z INFO  service=account-app component=AccountRepository traceId=g-0033 event=query_completed message="Список счетов прочитан" durationMs=33 itemCount=2
+2026-11-20T14:00:10.100Z INFO  service=account-app component=Http traceId=g-0033 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:10.200Z INFO  service=account-app component=Http traceId=g-0034 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:10.300Z INFO  service=account-app component=AccountRepository traceId=g-0034 event=query_completed message="Список счетов прочитан" durationMs=68 itemCount=18
+2026-11-20T14:00:10.400Z INFO  service=account-app component=Http traceId=g-0034 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:10.500Z INFO  service=account-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=10400
+2026-11-20T14:00:10.600Z INFO  service=account-app component=Http traceId=g-0035 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:10.700Z INFO  service=account-app component=AccountRepository traceId=g-0035 event=query_completed message="Список счетов прочитан" durationMs=9 itemCount=17
+2026-11-20T14:00:10.800Z INFO  service=account-app component=Http traceId=g-0035 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:10.900Z INFO  service=account-app component=Http traceId=g-0036 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:11.000Z INFO  service=account-app component=AccountRepository traceId=g-0036 event=query_completed message="Список счетов прочитан" durationMs=11 itemCount=9
+2026-11-20T14:00:11.100Z INFO  service=account-app component=Http traceId=g-0036 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:11.200Z INFO  service=account-app component=Http traceId=g-0037 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:11.300Z INFO  service=account-app component=AccountRepository traceId=g-0037 event=query_completed message="Список счетов прочитан" durationMs=11 itemCount=5
+2026-11-20T14:00:11.400Z INFO  service=account-app component=Http traceId=g-0037 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:11.500Z INFO  service=account-app component=Http traceId=g-0038 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:11.600Z INFO  service=account-app component=AccountRepository traceId=g-0038 event=query_completed message="Список счетов прочитан" durationMs=53 itemCount=9
+2026-11-20T14:00:11.700Z INFO  service=account-app component=Http traceId=g-0038 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:11.800Z INFO  service=account-app component=Http traceId=g-0039 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:11.900Z INFO  service=account-app component=AccountRepository traceId=g-0039 event=query_completed message="Список счетов прочитан" durationMs=58 itemCount=9
+2026-11-20T14:00:12.000Z INFO  service=account-app component=Http traceId=g-0039 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:12.100Z INFO  service=account-app component=Http traceId=g-0040 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:12.200Z INFO  service=account-app component=AccountRepository traceId=g-0040 event=query_completed message="Список счетов прочитан" durationMs=19 itemCount=20
+2026-11-20T14:00:12.300Z INFO  service=account-app component=Http traceId=g-0040 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:12.400Z INFO  service=account-app component=Http traceId=g-0041 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:12.500Z INFO  service=account-app component=AccountRepository traceId=g-0041 event=query_completed message="Список счетов прочитан" durationMs=57 itemCount=1
+2026-11-20T14:00:12.600Z INFO  service=account-app component=Http traceId=g-0041 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:12.700Z INFO  service=account-app component=Http traceId=g-0042 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:12.800Z INFO  service=account-app component=AccountRepository traceId=g-0042 event=query_completed message="Список счетов прочитан" durationMs=5 itemCount=16
+2026-11-20T14:00:12.900Z INFO  service=account-app component=Http traceId=g-0042 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:13.000Z INFO  service=account-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=51
+2026-11-20T14:00:13.100Z INFO  service=account-app component=Http traceId=g-0043 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:13.200Z INFO  service=account-app component=AccountRepository traceId=g-0043 event=query_completed message="Список счетов прочитан" durationMs=19 itemCount=8
+2026-11-20T14:00:13.300Z INFO  service=account-app component=Http traceId=g-0043 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:13.400Z INFO  service=account-app component=Http traceId=g-0044 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:13.500Z INFO  service=account-app component=AccountRepository traceId=g-0044 event=query_completed message="Список счетов прочитан" durationMs=11 itemCount=20
+2026-11-20T14:00:13.600Z INFO  service=account-app component=Http traceId=g-0044 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:13.700Z INFO  service=account-app component=Http traceId=g-0045 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:13.800Z INFO  service=account-app component=AccountRepository traceId=g-0045 event=query_completed message="Список счетов прочитан" durationMs=59 itemCount=9
+2026-11-20T14:00:13.900Z INFO  service=account-app component=Http traceId=g-0045 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:14.000Z INFO  service=account-app component=Http traceId=g-0046 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:14.100Z INFO  service=account-app component=AccountRepository traceId=g-0046 event=query_completed message="Список счетов прочитан" durationMs=34 itemCount=1
+2026-11-20T14:00:14.200Z INFO  service=account-app component=Http traceId=g-0046 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:14.300Z INFO  service=account-app component=Http traceId=g-0047 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:14.400Z INFO  service=account-app component=AccountRepository traceId=g-0047 event=query_completed message="Список счетов прочитан" durationMs=14 itemCount=4
+2026-11-20T14:00:14.500Z INFO  service=account-app component=Http traceId=g-0047 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:14.600Z INFO  service=account-app component=Http traceId=g-0048 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:14.700Z INFO  service=account-app component=AccountRepository traceId=g-0048 event=query_completed message="Список счетов прочитан" durationMs=8 itemCount=13
+2026-11-20T14:00:14.800Z INFO  service=account-app component=Http traceId=g-0048 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:14.900Z INFO  service=account-app component=Http traceId=g-0049 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:15.000Z INFO  service=account-app component=AccountRepository traceId=g-0049 event=query_completed message="Список счетов прочитан" durationMs=7 itemCount=16
+2026-11-20T14:00:15.100Z INFO  service=account-app component=Http traceId=g-0049 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:15.200Z INFO  service=account-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=15100
+2026-11-20T14:00:15.300Z INFO  service=account-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=15200
+2026-11-20T14:00:15.400Z INFO  service=account-app component=Http traceId=g-0050 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:15.500Z INFO  service=account-app component=AccountRepository traceId=g-0050 event=query_completed message="Список счетов прочитан" durationMs=54 itemCount=4
+2026-11-20T14:00:15.600Z INFO  service=account-app component=Http traceId=g-0050 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:15.700Z INFO  service=account-app component=Http traceId=g-0051 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:15.800Z INFO  service=account-app component=AccountRepository traceId=g-0051 event=query_completed message="Список счетов прочитан" durationMs=41 itemCount=11
+2026-11-20T14:00:15.900Z INFO  service=account-app component=Http traceId=g-0051 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:16.000Z INFO  service=account-app component=Http traceId=g-0052 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:16.100Z INFO  service=account-app component=AccountRepository traceId=g-0052 event=query_completed message="Список счетов прочитан" durationMs=8 itemCount=1
+2026-11-20T14:00:16.200Z INFO  service=account-app component=Http traceId=g-0052 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:16.300Z INFO  service=account-app component=Http traceId=g-0053 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:16.400Z INFO  service=account-app component=AccountRepository traceId=g-0053 event=query_completed message="Список счетов прочитан" durationMs=39 itemCount=14
+2026-11-20T14:00:16.500Z INFO  service=account-app component=Http traceId=g-0053 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:16.600Z INFO  service=account-app component=Http traceId=g-0054 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:16.700Z INFO  service=account-app component=AccountRepository traceId=g-0054 event=query_completed message="Список счетов прочитан" durationMs=30 itemCount=3
+2026-11-20T14:00:16.800Z INFO  service=account-app component=Http traceId=g-0054 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:16.900Z INFO  service=account-app component=Http traceId=g-0055 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:17.000Z INFO  service=account-app component=AccountRepository traceId=g-0055 event=query_completed message="Список счетов прочитан" durationMs=18 itemCount=1
+2026-11-20T14:00:17.100Z INFO  service=account-app component=Http traceId=g-0055 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:17.200Z INFO  service=account-app component=Http traceId=g-0056 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:17.300Z INFO  service=account-app component=AccountRepository traceId=g-0056 event=query_completed message="Список счетов прочитан" durationMs=48 itemCount=7
+2026-11-20T14:00:17.400Z INFO  service=account-app component=Http traceId=g-0056 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:17.500Z INFO  service=account-app component=Http traceId=g-0057 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:17.600Z INFO  service=account-app component=AccountRepository traceId=g-0057 event=query_completed message="Список счетов прочитан" durationMs=39 itemCount=17
+2026-11-20T14:00:17.700Z INFO  service=account-app component=Http traceId=g-0057 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:17.800Z INFO  service=account-app component=Http traceId=g-0058 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:17.900Z INFO  service=account-app component=AccountRepository traceId=g-0058 event=query_completed message="Список счетов прочитан" durationMs=66 itemCount=18
+2026-11-20T14:00:18.000Z INFO  service=account-app component=Http traceId=g-0058 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:18.100Z INFO  service=account-app component=Http traceId=g-0059 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:18.200Z INFO  service=account-app component=AccountRepository traceId=g-0059 event=query_completed message="Список счетов прочитан" durationMs=43 itemCount=19
+2026-11-20T14:00:18.300Z INFO  service=account-app component=Http traceId=g-0059 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:18.400Z INFO  service=account-app component=Http traceId=g-0060 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:18.500Z INFO  service=account-app component=AccountRepository traceId=g-0060 event=query_completed message="Список счетов прочитан" durationMs=33 itemCount=7
+2026-11-20T14:00:18.600Z INFO  service=account-app component=Http traceId=g-0060 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:18.700Z INFO  service=account-app component=Http traceId=g-0061 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T14:00:18.800Z INFO  service=account-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=2
+2026-11-20T14:00:18.900Z INFO  service=account-app component=Http traceId=g-0062 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:19.000Z INFO  service=account-app component=AccountRepository traceId=g-0062 event=query_completed message="Список счетов прочитан" durationMs=42 itemCount=10
+2026-11-20T14:00:19.100Z INFO  service=account-app component=Http traceId=g-0062 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:19.200Z INFO  service=account-app component=Http traceId=g-0063 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:19.300Z INFO  service=account-app component=AccountRepository traceId=g-0063 event=query_completed message="Список счетов прочитан" durationMs=12 itemCount=11
+2026-11-20T14:00:19.400Z INFO  service=account-app component=Http traceId=g-0063 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:19.500Z INFO  service=account-app component=Http traceId=g-0064 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:19.600Z INFO  service=account-app component=AccountRepository traceId=g-0064 event=query_completed message="Список счетов прочитан" durationMs=16 itemCount=15
+2026-11-20T14:00:19.700Z INFO  service=account-app component=Http traceId=g-0064 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:19.800Z INFO  service=account-app component=Http traceId=g-0065 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:19.900Z INFO  service=account-app component=AccountRepository traceId=g-0065 event=query_completed message="Список счетов прочитан" durationMs=34 itemCount=14
+2026-11-20T14:00:20.000Z INFO  service=account-app component=Http traceId=g-0065 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:20.100Z INFO  service=account-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=20
+2026-11-20T14:00:20.200Z INFO  service=account-app component=Http traceId=g-0066 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:20.300Z INFO  service=account-app component=AccountRepository traceId=g-0066 event=query_completed message="Список счетов прочитан" durationMs=16 itemCount=9
+2026-11-20T14:00:20.400Z INFO  service=account-app component=Http traceId=g-0066 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:20.500Z INFO  service=account-app component=Http traceId=g-0067 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:20.600Z INFO  service=account-app component=AccountRepository traceId=g-0067 event=query_completed message="Список счетов прочитан" durationMs=65 itemCount=3
+2026-11-20T14:00:20.700Z INFO  service=account-app component=Http traceId=g-0067 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:20.800Z INFO  service=account-app component=Http traceId=g-0068 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:20.900Z INFO  service=account-app component=AccountRepository traceId=g-0068 event=query_completed message="Список счетов прочитан" durationMs=26 itemCount=17
+2026-11-20T14:00:21.000Z INFO  service=account-app component=Http traceId=g-0068 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:21.100Z INFO  service=account-app component=Http traceId=g-0069 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:21.200Z INFO  service=account-app component=AccountRepository traceId=g-0069 event=query_completed message="Список счетов прочитан" durationMs=70 itemCount=10
+2026-11-20T14:00:21.300Z INFO  service=account-app component=Http traceId=g-0069 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:21.400Z INFO  service=account-app component=Http traceId=g-0070 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:21.500Z INFO  service=account-app component=AccountRepository traceId=g-0070 event=query_completed message="Список счетов прочитан" durationMs=40 itemCount=18
+2026-11-20T14:00:21.600Z INFO  service=account-app component=Http traceId=g-0070 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:21.700Z INFO  service=account-app component=Http traceId=g-0071 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:21.800Z INFO  service=account-app component=AccountRepository traceId=g-0071 event=query_completed message="Список счетов прочитан" durationMs=12 itemCount=19
+2026-11-20T14:00:21.900Z INFO  service=account-app component=Http traceId=g-0071 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:22.000Z INFO  service=account-app component=Http traceId=g-0072 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:22.100Z INFO  service=account-app component=AccountRepository traceId=g-0072 event=query_completed message="Список счетов прочитан" durationMs=61 itemCount=5
+2026-11-20T14:00:22.200Z INFO  service=account-app component=Http traceId=g-0072 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:22.300Z INFO  service=account-app component=Http traceId=g-0073 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:22.400Z INFO  service=account-app component=AccountRepository traceId=g-0073 event=query_completed message="Список счетов прочитан" durationMs=54 itemCount=12
+2026-11-20T14:00:22.500Z INFO  service=account-app component=Http traceId=g-0073 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:22.600Z INFO  service=account-app component=Http traceId=g-0074 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:22.700Z INFO  service=account-app component=AccountRepository traceId=g-0074 event=query_completed message="Список счетов прочитан" durationMs=48 itemCount=13
+2026-11-20T14:00:22.800Z INFO  service=account-app component=Http traceId=g-0074 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:22.900Z INFO  service=account-app component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=100
+2026-11-20T14:00:23.000Z INFO  service=account-app component=Http traceId=g-0075 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:23.100Z INFO  service=account-app component=AccountRepository traceId=g-0075 event=query_completed message="Список счетов прочитан" durationMs=43 itemCount=9
+2026-11-20T14:00:23.200Z INFO  service=account-app component=Http traceId=g-0075 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:23.300Z INFO  service=account-app component=Http traceId=g-0076 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T14:00:23.400Z INFO  service=account-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=23300
+2026-11-20T14:00:23.500Z INFO  service=account-app component=Http traceId=g-0077 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:23.600Z INFO  service=account-app component=AccountRepository traceId=g-0077 event=query_completed message="Список счетов прочитан" durationMs=51 itemCount=10
+2026-11-20T14:00:23.700Z INFO  service=account-app component=Http traceId=g-0077 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:23.800Z INFO  service=account-app component=Http traceId=g-0078 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:23.900Z INFO  service=account-app component=AccountRepository traceId=g-0078 event=query_completed message="Список счетов прочитан" durationMs=58 itemCount=5
+2026-11-20T14:00:24.000Z INFO  service=account-app component=Http traceId=g-0078 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:24.100Z INFO  service=account-app component=Http traceId=g-0079 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:24.200Z INFO  service=account-app component=AccountRepository traceId=g-0079 event=query_completed message="Список счетов прочитан" durationMs=43 itemCount=14
+2026-11-20T14:00:24.300Z INFO  service=account-app component=Http traceId=g-0079 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:24.400Z INFO  service=account-app component=Http traceId=g-0080 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:24.500Z INFO  service=account-app component=AccountRepository traceId=g-0080 event=query_completed message="Список счетов прочитан" durationMs=24 itemCount=1
+2026-11-20T14:00:24.600Z INFO  service=account-app component=Http traceId=g-0080 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:24.700Z INFO  service=account-app component=Http traceId=g-0081 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:24.800Z INFO  service=account-app component=AccountRepository traceId=g-0081 event=query_completed message="Список счетов прочитан" durationMs=26 itemCount=5
+2026-11-20T14:00:24.900Z INFO  service=account-app component=Http traceId=g-0081 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:25.000Z INFO  service=account-app component=Http traceId=g-0082 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:25.100Z INFO  service=account-app component=AccountRepository traceId=g-0082 event=query_completed message="Список счетов прочитан" durationMs=67 itemCount=11
+2026-11-20T14:00:25.200Z INFO  service=account-app component=Http traceId=g-0082 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:25.300Z INFO  service=account-app component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=172
+2026-11-20T14:00:25.400Z INFO  service=account-app component=Http traceId=g-0083 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:25.500Z INFO  service=account-app component=AccountRepository traceId=g-0083 event=query_completed message="Список счетов прочитан" durationMs=57 itemCount=16
+2026-11-20T14:00:25.600Z INFO  service=account-app component=Http traceId=g-0083 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:25.700Z INFO  service=account-app component=Http traceId=g-0084 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:25.800Z INFO  service=account-app component=AccountRepository traceId=g-0084 event=query_completed message="Список счетов прочитан" durationMs=51 itemCount=1
+2026-11-20T14:00:25.900Z INFO  service=account-app component=Http traceId=g-0084 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:26.000Z INFO  service=account-app component=Http traceId=g-0085 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:26.100Z INFO  service=account-app component=AccountRepository traceId=g-0085 event=query_completed message="Список счетов прочитан" durationMs=19 itemCount=10
+2026-11-20T14:00:26.200Z INFO  service=account-app component=Http traceId=g-0085 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:26.300Z INFO  service=account-app component=Http traceId=g-0086 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:26.400Z INFO  service=account-app component=AccountRepository traceId=g-0086 event=query_completed message="Список счетов прочитан" durationMs=50 itemCount=4
+2026-11-20T14:00:26.500Z INFO  service=account-app component=Http traceId=g-0086 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:26.600Z INFO  service=account-app component=Http traceId=g-0087 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:26.700Z INFO  service=account-app component=AccountRepository traceId=g-0087 event=query_completed message="Список счетов прочитан" durationMs=55 itemCount=2
+2026-11-20T14:00:26.800Z INFO  service=account-app component=Http traceId=g-0087 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:26.900Z INFO  service=account-app component=Http traceId=g-0088 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:27.000Z INFO  service=account-app component=AccountRepository traceId=g-0088 event=query_completed message="Список счетов прочитан" durationMs=28 itemCount=8
+2026-11-20T14:00:27.100Z INFO  service=account-app component=Http traceId=g-0088 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:27.200Z INFO  service=account-app component=Http traceId=g-0089 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:27.300Z INFO  service=account-app component=AccountRepository traceId=g-0089 event=query_completed message="Список счетов прочитан" durationMs=22 itemCount=18
+2026-11-20T14:00:27.400Z INFO  service=account-app component=Http traceId=g-0089 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:27.500Z INFO  service=account-app component=Http traceId=g-0090 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:27.600Z INFO  service=account-app component=AccountRepository traceId=g-0090 event=query_completed message="Список счетов прочитан" durationMs=32 itemCount=15
+2026-11-20T14:00:27.700Z INFO  service=account-app component=Http traceId=g-0090 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:27.800Z INFO  service=account-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=36
+2026-11-20T14:00:27.900Z INFO  service=account-app component=Http traceId=g-0091 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:28.000Z INFO  service=account-app component=AccountRepository traceId=g-0091 event=query_completed message="Список счетов прочитан" durationMs=33 itemCount=5
+2026-11-20T14:00:28.100Z INFO  service=account-app component=Http traceId=g-0091 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:28.200Z INFO  service=account-app component=Http traceId=g-0092 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:28.300Z INFO  service=account-app component=AccountRepository traceId=g-0092 event=query_completed message="Список счетов прочитан" durationMs=68 itemCount=13
+2026-11-20T14:00:28.400Z INFO  service=account-app component=Http traceId=g-0092 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:28.500Z INFO  service=account-app component=Http traceId=g-0093 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:28.600Z INFO  service=account-app component=AccountRepository traceId=g-0093 event=query_completed message="Список счетов прочитан" durationMs=37 itemCount=19
+2026-11-20T14:00:28.700Z INFO  service=account-app component=Http traceId=g-0093 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:28.800Z INFO  service=account-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=4
+2026-11-20T14:00:28.900Z INFO  service=account-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=17
+2026-11-20T14:00:29.000Z INFO  service=account-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=16
+2026-11-20T14:00:29.100Z INFO  service=account-app component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=49
+2026-11-20T14:00:29.200Z INFO  service=account-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=12
+2026-11-20T14:00:29.300Z INFO  service=account-app component=Http traceId=g-0094 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:29.400Z INFO  service=account-app component=AccountRepository traceId=g-0094 event=query_completed message="Список счетов прочитан" durationMs=18 itemCount=1
+2026-11-20T14:00:29.500Z INFO  service=account-app component=Http traceId=g-0094 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:29.600Z INFO  service=account-app component=Http traceId=g-0095 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:29.700Z INFO  service=account-app component=AccountRepository traceId=g-0095 event=query_completed message="Список счетов прочитан" durationMs=4 itemCount=6
+2026-11-20T14:00:29.800Z INFO  service=account-app component=Http traceId=g-0095 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:29.900Z INFO  service=account-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=3
+2026-11-20T14:00:30.000Z INFO  service=account-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=6
+2026-11-20T14:00:30.100Z WARN  service=account-app component=Metrics traceId=- event=metrics_delivery_delayed message="Внешний сборщик метрик временно недоступен" dependency="metrics-collector"
+2026-11-20T14:00:30.200Z ERROR service=account-app component=Metrics traceId=- event=metrics_push_failed message="Не удалось отправить необязательные метрики" exception="SocketTimeoutException" affectsRequests=false
+2026-11-20T14:00:30.300Z INFO  service=account-app component=Metrics traceId=- event=metrics_push_completed message="Повторная отправка метрик завершена"
+2026-11-20T14:00:30.400Z INFO  service=account-app component=Http traceId=g-0096 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:30.500Z INFO  service=account-app component=AccountRepository traceId=g-0096 event=query_completed message="Список счетов прочитан" durationMs=60 itemCount=13
+2026-11-20T14:00:30.600Z INFO  service=account-app component=Http traceId=g-0096 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:30.700Z INFO  service=account-app component=Http traceId=g-0097 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:30.800Z INFO  service=account-app component=AccountRepository traceId=g-0097 event=query_completed message="Список счетов прочитан" durationMs=9 itemCount=3
+2026-11-20T14:00:30.900Z INFO  service=account-app component=Http traceId=g-0097 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:31.000Z INFO  service=account-app component=Http traceId=g-0098 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:31.100Z INFO  service=account-app component=AccountRepository traceId=g-0098 event=query_completed message="Список счетов прочитан" durationMs=21 itemCount=7
+2026-11-20T14:00:31.200Z INFO  service=account-app component=Http traceId=g-0098 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:31.300Z INFO  service=account-app component=Http traceId=g-0099 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:31.400Z INFO  service=account-app component=AccountRepository traceId=g-0099 event=query_completed message="Список счетов прочитан" durationMs=33 itemCount=17
+2026-11-20T14:00:31.500Z INFO  service=account-app component=Http traceId=g-0099 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:31.600Z INFO  service=account-app component=Http traceId=g-0100 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:31.700Z INFO  service=account-app component=AccountRepository traceId=g-0100 event=query_completed message="Список счетов прочитан" durationMs=42 itemCount=15
+2026-11-20T14:00:31.800Z INFO  service=account-app component=Http traceId=g-0100 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:31.900Z INFO  service=account-app component=Http traceId=g-0101 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:32.000Z INFO  service=account-app component=AccountRepository traceId=g-0101 event=query_completed message="Список счетов прочитан" durationMs=34 itemCount=7
+2026-11-20T14:00:32.100Z INFO  service=account-app component=Http traceId=g-0101 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:32.200Z INFO  service=account-app component=Http traceId=g-0102 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:32.300Z INFO  service=account-app component=AccountRepository traceId=g-0102 event=query_completed message="Список счетов прочитан" durationMs=36 itemCount=18
+2026-11-20T14:00:32.400Z INFO  service=account-app component=Http traceId=g-0102 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:32.500Z INFO  service=account-app component=Http traceId=g-0103 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:32.600Z INFO  service=account-app component=AccountRepository traceId=g-0103 event=query_completed message="Список счетов прочитан" durationMs=50 itemCount=13
+2026-11-20T14:00:32.700Z INFO  service=account-app component=Http traceId=g-0103 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:32.800Z INFO  service=account-app component=Http traceId=g-0104 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T14:00:32.900Z INFO  service=account-app component=Http traceId=g-0105 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:33.000Z INFO  service=account-app component=AccountRepository traceId=g-0105 event=query_completed message="Список счетов прочитан" durationMs=15 itemCount=14
+2026-11-20T14:00:33.100Z INFO  service=account-app component=Http traceId=g-0105 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:33.200Z INFO  service=account-app component=Http traceId=g-0106 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:33.300Z INFO  service=account-app component=AccountRepository traceId=g-0106 event=query_completed message="Список счетов прочитан" durationMs=19 itemCount=12
+2026-11-20T14:00:33.400Z INFO  service=account-app component=Http traceId=g-0106 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:33.500Z INFO  service=account-app component=Http traceId=g-0107 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:33.600Z INFO  service=account-app component=AccountRepository traceId=g-0107 event=query_completed message="Список счетов прочитан" durationMs=9 itemCount=20
+2026-11-20T14:00:33.700Z INFO  service=account-app component=Http traceId=g-0107 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:33.800Z INFO  service=account-app component=Http traceId=g-0108 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:33.900Z INFO  service=account-app component=AccountRepository traceId=g-0108 event=query_completed message="Список счетов прочитан" durationMs=49 itemCount=9
+2026-11-20T14:00:34.000Z INFO  service=account-app component=Http traceId=g-0108 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:34.100Z INFO  service=account-app component=Http traceId=g-0109 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:34.200Z INFO  service=account-app component=AccountRepository traceId=g-0109 event=query_completed message="Список счетов прочитан" durationMs=41 itemCount=3
+2026-11-20T14:00:34.300Z INFO  service=account-app component=Http traceId=g-0109 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:34.400Z INFO  service=account-app component=Http traceId=g-0110 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:34.500Z INFO  service=account-app component=AccountRepository traceId=g-0110 event=query_completed message="Список счетов прочитан" durationMs=11 itemCount=3
+2026-11-20T14:00:34.600Z INFO  service=account-app component=Http traceId=g-0110 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:34.700Z INFO  service=account-app component=Http traceId=g-0111 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:34.800Z INFO  service=account-app component=AccountRepository traceId=g-0111 event=query_completed message="Список счетов прочитан" durationMs=57 itemCount=17
+2026-11-20T14:00:34.900Z INFO  service=account-app component=Http traceId=g-0111 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:35.000Z INFO  service=account-app component=Http traceId=g-0112 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:35.100Z INFO  service=account-app component=AccountRepository traceId=g-0112 event=query_completed message="Список счетов прочитан" durationMs=27 itemCount=9
+2026-11-20T14:00:35.200Z INFO  service=account-app component=Http traceId=g-0112 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:35.300Z INFO  service=account-app component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=92
+2026-11-20T14:00:35.400Z INFO  service=account-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=44
+2026-11-20T14:00:35.500Z INFO  service=account-app component=Http traceId=g-0113 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:35.600Z INFO  service=account-app component=AccountRepository traceId=g-0113 event=query_completed message="Список счетов прочитан" durationMs=17 itemCount=18
+2026-11-20T14:00:35.700Z INFO  service=account-app component=Http traceId=g-0113 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:35.800Z INFO  service=account-app component=Http traceId=g-0114 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:35.900Z INFO  service=account-app component=AccountRepository traceId=g-0114 event=query_completed message="Список счетов прочитан" durationMs=38 itemCount=6
+2026-11-20T14:00:36.000Z INFO  service=account-app component=Http traceId=g-0114 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:36.100Z INFO  service=account-app component=Http traceId=g-0115 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:36.200Z INFO  service=account-app component=AccountRepository traceId=g-0115 event=query_completed message="Список счетов прочитан" durationMs=15 itemCount=13
+2026-11-20T14:00:36.300Z INFO  service=account-app component=Http traceId=g-0115 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:36.400Z INFO  service=account-app component=Http traceId=g-0116 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:36.500Z INFO  service=account-app component=AccountRepository traceId=g-0116 event=query_completed message="Список счетов прочитан" durationMs=68 itemCount=19
+2026-11-20T14:00:36.600Z INFO  service=account-app component=Http traceId=g-0116 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:36.700Z INFO  service=account-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=19
+2026-11-20T14:00:36.800Z INFO  service=account-app component=Http traceId=g-0117 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:36.900Z INFO  service=account-app component=AccountRepository traceId=g-0117 event=query_completed message="Список счетов прочитан" durationMs=66 itemCount=9
+2026-11-20T14:00:37.000Z INFO  service=account-app component=Http traceId=g-0117 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:37.100Z INFO  service=account-app component=Http traceId=g-0118 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:37.200Z INFO  service=account-app component=AccountRepository traceId=g-0118 event=query_completed message="Список счетов прочитан" durationMs=66 itemCount=12
+2026-11-20T14:00:37.300Z INFO  service=account-app component=Http traceId=g-0118 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:37.400Z INFO  service=account-app component=Http traceId=g-0119 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:37.500Z INFO  service=account-app component=AccountRepository traceId=g-0119 event=query_completed message="Список счетов прочитан" durationMs=14 itemCount=7
+2026-11-20T14:00:37.600Z INFO  service=account-app component=Http traceId=g-0119 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:37.700Z INFO  service=account-app component=Http traceId=g-0120 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:37.800Z INFO  service=account-app component=AccountRepository traceId=g-0120 event=query_completed message="Список счетов прочитан" durationMs=22 itemCount=2
+2026-11-20T14:00:37.900Z INFO  service=account-app component=Http traceId=g-0120 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:38.000Z INFO  service=account-app component=Http traceId=g-0121 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:38.100Z INFO  service=account-app component=AccountRepository traceId=g-0121 event=query_completed message="Список счетов прочитан" durationMs=69 itemCount=15
+2026-11-20T14:00:38.200Z INFO  service=account-app component=Http traceId=g-0121 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:38.300Z INFO  service=account-app component=Http traceId=g-0122 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T14:00:38.400Z INFO  service=account-app component=Http traceId=g-0123 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:38.500Z INFO  service=account-app component=AccountRepository traceId=g-0123 event=query_completed message="Список счетов прочитан" durationMs=32 itemCount=10
+2026-11-20T14:00:38.600Z INFO  service=account-app component=Http traceId=g-0123 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:38.700Z INFO  service=account-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=4
+2026-11-20T14:00:38.800Z INFO  service=account-app component=Http traceId=g-0124 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:38.900Z INFO  service=account-app component=AccountRepository traceId=g-0124 event=query_completed message="Список счетов прочитан" durationMs=14 itemCount=13
+2026-11-20T14:00:39.000Z INFO  service=account-app component=Http traceId=g-0124 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:39.100Z INFO  service=account-app component=Http traceId=g-0125 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:39.200Z INFO  service=account-app component=AccountRepository traceId=g-0125 event=query_completed message="Список счетов прочитан" durationMs=33 itemCount=10
+2026-11-20T14:00:39.300Z INFO  service=account-app component=Http traceId=g-0125 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:39.400Z INFO  service=account-app component=Http traceId=g-0126 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T14:00:39.500Z INFO  service=account-app component=Http traceId=g-0127 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:39.600Z INFO  service=account-app component=AccountRepository traceId=g-0127 event=query_completed message="Список счетов прочитан" durationMs=47 itemCount=15
+2026-11-20T14:00:39.700Z INFO  service=account-app component=Http traceId=g-0127 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:39.800Z INFO  service=account-app component=Http traceId=g-0128 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:39.900Z INFO  service=account-app component=AccountRepository traceId=g-0128 event=query_completed message="Список счетов прочитан" durationMs=11 itemCount=13
+2026-11-20T14:00:40.000Z INFO  service=account-app component=Http traceId=g-0128 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:40.100Z INFO  service=account-app component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=165
+2026-11-20T14:00:40.200Z INFO  service=account-app component=Http traceId=g-0129 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:40.300Z INFO  service=account-app component=AccountRepository traceId=g-0129 event=query_completed message="Список счетов прочитан" durationMs=56 itemCount=13
+2026-11-20T14:00:40.400Z INFO  service=account-app component=Http traceId=g-0129 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:40.500Z INFO  service=account-app component=Http traceId=g-0130 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:40.600Z INFO  service=account-app component=AccountRepository traceId=g-0130 event=query_completed message="Список счетов прочитан" durationMs=31 itemCount=13
+2026-11-20T14:00:40.700Z INFO  service=account-app component=Http traceId=g-0130 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:40.800Z INFO  service=account-app component=Http traceId=g-0131 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T14:00:40.900Z INFO  service=account-app component=Http traceId=g-0132 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:41.000Z INFO  service=account-app component=AccountRepository traceId=g-0132 event=query_completed message="Список счетов прочитан" durationMs=23 itemCount=19
+2026-11-20T14:00:41.100Z INFO  service=account-app component=Http traceId=g-0132 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:41.200Z INFO  service=account-app component=Http traceId=g-0133 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:41.300Z INFO  service=account-app component=AccountRepository traceId=g-0133 event=query_completed message="Список счетов прочитан" durationMs=52 itemCount=18
+2026-11-20T14:00:41.400Z INFO  service=account-app component=Http traceId=g-0133 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:41.500Z INFO  service=account-app component=Http traceId=g-0134 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:41.600Z INFO  service=account-app component=AccountRepository traceId=g-0134 event=query_completed message="Список счетов прочитан" durationMs=63 itemCount=20
+2026-11-20T14:00:41.700Z INFO  service=account-app component=Http traceId=g-0134 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:41.800Z INFO  service=account-app component=Http traceId=g-0135 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:41.900Z INFO  service=account-app component=AccountRepository traceId=g-0135 event=query_completed message="Список счетов прочитан" durationMs=38 itemCount=12
+2026-11-20T14:00:42.000Z INFO  service=account-app component=Http traceId=g-0135 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:42.100Z INFO  service=account-app component=Http traceId=g-0136 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:42.200Z INFO  service=account-app component=AccountRepository traceId=g-0136 event=query_completed message="Список счетов прочитан" durationMs=4 itemCount=13
+2026-11-20T14:00:42.300Z INFO  service=account-app component=Http traceId=g-0136 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:42.400Z INFO  service=account-app component=Http traceId=g-0137 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:42.500Z INFO  service=account-app component=AccountRepository traceId=g-0137 event=query_completed message="Список счетов прочитан" durationMs=24 itemCount=4
+2026-11-20T14:00:42.600Z INFO  service=account-app component=Http traceId=g-0137 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:42.700Z INFO  service=account-app component=Http traceId=g-0138 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:42.800Z INFO  service=account-app component=AccountRepository traceId=g-0138 event=query_completed message="Список счетов прочитан" durationMs=35 itemCount=1
+2026-11-20T14:00:42.900Z INFO  service=account-app component=Http traceId=g-0138 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:43.000Z INFO  service=account-app component=Http traceId=g-0139 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:43.100Z INFO  service=account-app component=AccountRepository traceId=g-0139 event=query_completed message="Список счетов прочитан" durationMs=26 itemCount=12
+2026-11-20T14:00:43.200Z INFO  service=account-app component=Http traceId=g-0139 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:43.300Z INFO  service=account-app component=Http traceId=g-0140 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:43.400Z INFO  service=account-app component=AccountRepository traceId=g-0140 event=query_completed message="Список счетов прочитан" durationMs=69 itemCount=2
+2026-11-20T14:00:43.500Z INFO  service=account-app component=Http traceId=g-0140 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:43.600Z INFO  service=account-app component=Http traceId=g-0141 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:43.700Z INFO  service=account-app component=AccountRepository traceId=g-0141 event=query_completed message="Список счетов прочитан" durationMs=8 itemCount=14
+2026-11-20T14:00:43.800Z INFO  service=account-app component=Http traceId=g-0141 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:43.900Z INFO  service=account-app component=Http traceId=g-0142 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:44.000Z INFO  service=account-app component=AccountRepository traceId=g-0142 event=query_completed message="Список счетов прочитан" durationMs=6 itemCount=11
+2026-11-20T14:00:44.100Z INFO  service=account-app component=Http traceId=g-0142 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:44.200Z INFO  service=account-app component=Http traceId=g-0143 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:44.300Z INFO  service=account-app component=AccountRepository traceId=g-0143 event=query_completed message="Список счетов прочитан" durationMs=43 itemCount=16
+2026-11-20T14:00:44.400Z INFO  service=account-app component=Http traceId=g-0143 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:44.500Z INFO  service=account-app component=Http traceId=g-0144 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:44.600Z INFO  service=account-app component=AccountRepository traceId=g-0144 event=query_completed message="Список счетов прочитан" durationMs=40 itemCount=4
+2026-11-20T14:00:44.700Z INFO  service=account-app component=Http traceId=g-0144 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:44.800Z INFO  service=account-app component=Http traceId=g-0145 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:44.900Z INFO  service=account-app component=AccountRepository traceId=g-0145 event=query_completed message="Список счетов прочитан" durationMs=26 itemCount=8
+2026-11-20T14:00:45.000Z INFO  service=account-app component=Http traceId=g-0145 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:45.100Z INFO  service=account-app component=Http traceId=g-0146 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:45.200Z INFO  service=account-app component=AccountRepository traceId=g-0146 event=query_completed message="Список счетов прочитан" durationMs=59 itemCount=15
+2026-11-20T14:00:45.300Z INFO  service=account-app component=Http traceId=g-0146 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:45.400Z INFO  service=account-app component=Http traceId=g-0147 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:45.500Z INFO  service=account-app component=AccountRepository traceId=g-0147 event=query_completed message="Список счетов прочитан" durationMs=26 itemCount=13
+2026-11-20T14:00:45.600Z INFO  service=account-app component=Http traceId=g-0147 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:45.700Z INFO  service=account-app component=Http traceId=g-0148 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T14:00:45.800Z INFO  service=account-app component=Http traceId=g-0149 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:45.900Z INFO  service=account-app component=AccountRepository traceId=g-0149 event=query_completed message="Список счетов прочитан" durationMs=17 itemCount=6
+2026-11-20T14:00:46.000Z INFO  service=account-app component=Http traceId=g-0149 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:46.100Z INFO  service=account-app component=Http traceId=g-0150 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:46.200Z INFO  service=account-app component=AccountRepository traceId=g-0150 event=query_completed message="Список счетов прочитан" durationMs=23 itemCount=2
+2026-11-20T14:00:46.300Z INFO  service=account-app component=Http traceId=g-0150 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:46.400Z INFO  service=account-app component=Http traceId=g-0151 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:46.500Z INFO  service=account-app component=AccountRepository traceId=g-0151 event=query_completed message="Список счетов прочитан" durationMs=47 itemCount=18
+2026-11-20T14:00:46.600Z INFO  service=account-app component=Http traceId=g-0151 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:46.700Z INFO  service=account-app component=Http traceId=g-0152 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:46.800Z INFO  service=account-app component=AccountRepository traceId=g-0152 event=query_completed message="Список счетов прочитан" durationMs=18 itemCount=7
+2026-11-20T14:00:46.900Z INFO  service=account-app component=Http traceId=g-0152 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:47.000Z INFO  service=account-app component=Http traceId=g-0153 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:47.100Z INFO  service=account-app component=AccountRepository traceId=g-0153 event=query_completed message="Список счетов прочитан" durationMs=42 itemCount=8
+2026-11-20T14:00:47.200Z INFO  service=account-app component=Http traceId=g-0153 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:47.300Z INFO  service=account-app component=Http traceId=g-0154 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:47.400Z INFO  service=account-app component=AccountRepository traceId=g-0154 event=query_completed message="Список счетов прочитан" durationMs=27 itemCount=16
+2026-11-20T14:00:47.500Z INFO  service=account-app component=Http traceId=g-0154 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:47.600Z INFO  service=account-app component=Http traceId=g-0155 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:47.700Z INFO  service=account-app component=AccountRepository traceId=g-0155 event=query_completed message="Список счетов прочитан" durationMs=54 itemCount=16
+2026-11-20T14:00:47.800Z INFO  service=account-app component=Http traceId=g-0155 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:47.900Z INFO  service=account-app component=Http traceId=g-0156 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:48.000Z INFO  service=account-app component=AccountRepository traceId=g-0156 event=query_completed message="Список счетов прочитан" durationMs=30 itemCount=4
+2026-11-20T14:00:48.100Z INFO  service=account-app component=Http traceId=g-0156 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:48.200Z INFO  service=account-app component=Http traceId=g-0157 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:48.300Z INFO  service=account-app component=AccountRepository traceId=g-0157 event=query_completed message="Список счетов прочитан" durationMs=56 itemCount=14
+2026-11-20T14:00:48.400Z INFO  service=account-app component=Http traceId=g-0157 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:48.500Z INFO  service=account-app component=Http traceId=g-0158 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:48.600Z INFO  service=account-app component=AccountRepository traceId=g-0158 event=query_completed message="Список счетов прочитан" durationMs=21 itemCount=6
+2026-11-20T14:00:48.700Z INFO  service=account-app component=Http traceId=g-0158 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:48.800Z INFO  service=account-app component=Http traceId=g-0159 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:48.900Z INFO  service=account-app component=AccountRepository traceId=g-0159 event=query_completed message="Список счетов прочитан" durationMs=16 itemCount=9
+2026-11-20T14:00:49.000Z INFO  service=account-app component=Http traceId=g-0159 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:49.100Z INFO  service=account-app component=Http traceId=g-0160 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:49.200Z INFO  service=account-app component=AccountRepository traceId=g-0160 event=query_completed message="Список счетов прочитан" durationMs=46 itemCount=4
+2026-11-20T14:00:49.300Z INFO  service=account-app component=Http traceId=g-0160 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:49.400Z INFO  service=account-app component=Http traceId=g-0161 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:49.500Z INFO  service=account-app component=AccountRepository traceId=g-0161 event=query_completed message="Список счетов прочитан" durationMs=14 itemCount=17
+2026-11-20T14:00:49.600Z INFO  service=account-app component=Http traceId=g-0161 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:49.700Z INFO  service=account-app component=Http traceId=g-0162 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:49.800Z INFO  service=account-app component=AccountRepository traceId=g-0162 event=query_completed message="Список счетов прочитан" durationMs=11 itemCount=11
+2026-11-20T14:00:49.900Z INFO  service=account-app component=Http traceId=g-0162 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:50.000Z INFO  service=account-app component=Http traceId=g-0163 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:50.100Z INFO  service=account-app component=AccountRepository traceId=g-0163 event=query_completed message="Список счетов прочитан" durationMs=35 itemCount=14
+2026-11-20T14:00:50.200Z INFO  service=account-app component=Http traceId=g-0163 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:50.300Z INFO  service=account-app component=Http traceId=g-0164 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:50.400Z INFO  service=account-app component=AccountRepository traceId=g-0164 event=query_completed message="Список счетов прочитан" durationMs=59 itemCount=10
+2026-11-20T14:00:50.500Z INFO  service=account-app component=Http traceId=g-0164 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:50.600Z INFO  service=account-app component=Http traceId=g-0165 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:50.700Z INFO  service=account-app component=AccountRepository traceId=g-0165 event=query_completed message="Список счетов прочитан" durationMs=36 itemCount=20
+2026-11-20T14:00:50.800Z INFO  service=account-app component=Http traceId=g-0165 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:50.900Z INFO  service=account-app component=Http traceId=g-0166 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:51.000Z INFO  service=account-app component=AccountRepository traceId=g-0166 event=query_completed message="Список счетов прочитан" durationMs=32 itemCount=15
+2026-11-20T14:00:51.100Z INFO  service=account-app component=Http traceId=g-0166 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:51.200Z INFO  service=account-app component=Http traceId=g-0167 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:51.300Z INFO  service=account-app component=AccountRepository traceId=g-0167 event=query_completed message="Список счетов прочитан" durationMs=58 itemCount=3
+2026-11-20T14:00:51.400Z INFO  service=account-app component=Http traceId=g-0167 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:51.500Z INFO  service=account-app component=Http traceId=g-0168 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:51.600Z INFO  service=account-app component=AccountRepository traceId=g-0168 event=query_completed message="Список счетов прочитан" durationMs=12 itemCount=3
+2026-11-20T14:00:51.700Z INFO  service=account-app component=Http traceId=g-0168 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:51.800Z INFO  service=account-app component=Http traceId=g-0169 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T14:00:51.900Z INFO  service=account-app component=Http traceId=g-0170 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:52.000Z INFO  service=account-app component=AccountRepository traceId=g-0170 event=query_completed message="Список счетов прочитан" durationMs=37 itemCount=16
+2026-11-20T14:00:52.100Z INFO  service=account-app component=Http traceId=g-0170 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:52.200Z INFO  service=account-app component=Http traceId=g-0171 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:52.300Z INFO  service=account-app component=AccountRepository traceId=g-0171 event=query_completed message="Список счетов прочитан" durationMs=30 itemCount=11
+2026-11-20T14:00:52.400Z INFO  service=account-app component=Http traceId=g-0171 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:52.500Z INFO  service=account-app component=Http traceId=g-0172 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:52.600Z INFO  service=account-app component=AccountRepository traceId=g-0172 event=query_completed message="Список счетов прочитан" durationMs=6 itemCount=9
+2026-11-20T14:00:52.700Z INFO  service=account-app component=Http traceId=g-0172 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:52.800Z INFO  service=account-app component=Http traceId=g-0173 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:52.900Z INFO  service=account-app component=AccountRepository traceId=g-0173 event=query_completed message="Список счетов прочитан" durationMs=14 itemCount=4
+2026-11-20T14:00:53.000Z INFO  service=account-app component=Http traceId=g-0173 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:53.100Z INFO  service=account-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=53000
+2026-11-20T14:00:53.200Z INFO  service=account-app component=Http traceId=g-0174 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:53.300Z INFO  service=account-app component=AccountRepository traceId=g-0174 event=query_completed message="Список счетов прочитан" durationMs=34 itemCount=12
+2026-11-20T14:00:53.400Z INFO  service=account-app component=Http traceId=g-0174 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:53.500Z INFO  service=account-app component=Http traceId=g-0175 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:53.600Z INFO  service=account-app component=AccountRepository traceId=g-0175 event=query_completed message="Список счетов прочитан" durationMs=54 itemCount=10
+2026-11-20T14:00:53.700Z INFO  service=account-app component=Http traceId=g-0175 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:53.800Z INFO  service=account-app component=Http traceId=g-0176 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:53.900Z INFO  service=account-app component=AccountRepository traceId=g-0176 event=query_completed message="Список счетов прочитан" durationMs=21 itemCount=2
+2026-11-20T14:00:54.000Z INFO  service=account-app component=Http traceId=g-0176 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:54.100Z INFO  service=account-app component=Http traceId=g-0177 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:54.200Z INFO  service=account-app component=AccountRepository traceId=g-0177 event=query_completed message="Список счетов прочитан" durationMs=19 itemCount=20
+2026-11-20T14:00:54.300Z INFO  service=account-app component=Http traceId=g-0177 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:54.400Z INFO  service=account-app component=Http traceId=g-0178 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:54.500Z INFO  service=account-app component=AccountRepository traceId=g-0178 event=query_completed message="Список счетов прочитан" durationMs=32 itemCount=5
+2026-11-20T14:00:54.600Z INFO  service=account-app component=Http traceId=g-0178 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:54.700Z INFO  service=account-app component=Http traceId=g-0179 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:54.800Z INFO  service=account-app component=AccountRepository traceId=g-0179 event=query_completed message="Список счетов прочитан" durationMs=53 itemCount=14
+2026-11-20T14:00:54.900Z INFO  service=account-app component=Http traceId=g-0179 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:55.000Z INFO  service=account-app component=Http traceId=g-0180 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:55.100Z INFO  service=account-app component=AccountRepository traceId=g-0180 event=query_completed message="Список счетов прочитан" durationMs=36 itemCount=4
+2026-11-20T14:00:55.200Z INFO  service=account-app component=Http traceId=g-0180 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:55.300Z INFO  service=account-app component=Http traceId=g-0181 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:55.400Z INFO  service=account-app component=AccountRepository traceId=g-0181 event=query_completed message="Список счетов прочитан" durationMs=4 itemCount=16
+2026-11-20T14:00:55.500Z INFO  service=account-app component=Http traceId=g-0181 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:55.600Z INFO  service=account-app component=Http traceId=g-0182 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:55.700Z INFO  service=account-app component=AccountRepository traceId=g-0182 event=query_completed message="Список счетов прочитан" durationMs=36 itemCount=4
+2026-11-20T14:00:55.800Z INFO  service=account-app component=Http traceId=g-0182 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:55.900Z INFO  service=account-app component=Http traceId=g-0183 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:56.000Z INFO  service=account-app component=AccountRepository traceId=g-0183 event=query_completed message="Список счетов прочитан" durationMs=36 itemCount=15
+2026-11-20T14:00:56.100Z INFO  service=account-app component=Http traceId=g-0183 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:56.200Z INFO  service=account-app component=Http traceId=g-0184 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:56.300Z INFO  service=account-app component=AccountRepository traceId=g-0184 event=query_completed message="Список счетов прочитан" durationMs=58 itemCount=4
+2026-11-20T14:00:56.400Z INFO  service=account-app component=Http traceId=g-0184 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:56.500Z INFO  service=account-app component=Http traceId=g-0185 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:56.600Z INFO  service=account-app component=AccountRepository traceId=g-0185 event=query_completed message="Список счетов прочитан" durationMs=21 itemCount=8
+2026-11-20T14:00:56.700Z INFO  service=account-app component=Http traceId=g-0185 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:56.800Z INFO  service=account-app component=Http traceId=g-0186 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:56.900Z INFO  service=account-app component=AccountRepository traceId=g-0186 event=query_completed message="Список счетов прочитан" durationMs=24 itemCount=6
+2026-11-20T14:00:57.000Z INFO  service=account-app component=Http traceId=g-0186 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:57.100Z INFO  service=account-app component=Http traceId=g-0187 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:57.200Z INFO  service=account-app component=AccountRepository traceId=g-0187 event=query_completed message="Список счетов прочитан" durationMs=26 itemCount=5
+2026-11-20T14:00:57.300Z INFO  service=account-app component=Http traceId=g-0187 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:57.400Z INFO  service=account-app component=Http traceId=g-0188 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:57.500Z INFO  service=account-app component=AccountRepository traceId=g-0188 event=query_completed message="Список счетов прочитан" durationMs=52 itemCount=12
+2026-11-20T14:00:57.600Z INFO  service=account-app component=Http traceId=g-0188 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:57.700Z INFO  service=account-app component=Http traceId=g-0189 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:57.800Z INFO  service=account-app component=AccountRepository traceId=g-0189 event=query_completed message="Список счетов прочитан" durationMs=65 itemCount=11
+2026-11-20T14:00:57.900Z INFO  service=account-app component=Http traceId=g-0189 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:58.000Z INFO  service=account-app component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=105
+2026-11-20T14:00:58.100Z INFO  service=account-app component=Http traceId=g-0190 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:58.200Z INFO  service=account-app component=AccountRepository traceId=g-0190 event=query_completed message="Список счетов прочитан" durationMs=13 itemCount=4
+2026-11-20T14:00:58.300Z INFO  service=account-app component=Http traceId=g-0190 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:58.400Z INFO  service=account-app component=Http traceId=g-0191 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:58.500Z INFO  service=account-app component=AccountRepository traceId=g-0191 event=query_completed message="Список счетов прочитан" durationMs=45 itemCount=13
+2026-11-20T14:00:58.600Z INFO  service=account-app component=Http traceId=g-0191 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:58.700Z INFO  service=account-app component=Http traceId=g-0192 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:58.800Z INFO  service=account-app component=AccountRepository traceId=g-0192 event=query_completed message="Список счетов прочитан" durationMs=46 itemCount=4
+2026-11-20T14:00:58.900Z INFO  service=account-app component=Http traceId=g-0192 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:59.000Z INFO  service=account-app component=Http traceId=g-0193 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:59.100Z INFO  service=account-app component=AccountRepository traceId=g-0193 event=query_completed message="Список счетов прочитан" durationMs=56 itemCount=6
+2026-11-20T14:00:59.200Z INFO  service=account-app component=Http traceId=g-0193 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:59.300Z INFO  service=account-app component=Http traceId=g-0194 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:59.400Z INFO  service=account-app component=AccountRepository traceId=g-0194 event=query_completed message="Список счетов прочитан" durationMs=20 itemCount=20
+2026-11-20T14:00:59.500Z INFO  service=account-app component=Http traceId=g-0194 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:59.600Z INFO  service=account-app component=Http traceId=g-0195 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:00:59.700Z INFO  service=account-app component=AccountRepository traceId=g-0195 event=query_completed message="Список счетов прочитан" durationMs=66 itemCount=8
+2026-11-20T14:00:59.800Z INFO  service=account-app component=Http traceId=g-0195 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:00:59.900Z INFO  service=account-app component=Http traceId=g-0196 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:00.000Z INFO  service=account-app component=AccountRepository traceId=g-0196 event=query_completed message="Список счетов прочитан" durationMs=14 itemCount=9
+2026-11-20T14:01:00.100Z INFO  service=account-app component=Http traceId=g-0196 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:00.200Z INFO  service=account-app component=Http traceId=g-0197 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:00.300Z INFO  service=account-app component=AccountRepository traceId=g-0197 event=query_completed message="Список счетов прочитан" durationMs=4 itemCount=16
+2026-11-20T14:01:00.400Z INFO  service=account-app component=Http traceId=g-0197 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:00.500Z INFO  service=account-app component=Http traceId=g-0198 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:00.600Z INFO  service=account-app component=AccountRepository traceId=g-0198 event=query_completed message="Список счетов прочитан" durationMs=11 itemCount=6
+2026-11-20T14:01:00.700Z INFO  service=account-app component=Http traceId=g-0198 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:00.800Z INFO  service=account-app component=Http traceId=g-0199 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:00.900Z INFO  service=account-app component=AccountRepository traceId=g-0199 event=query_completed message="Список счетов прочитан" durationMs=32 itemCount=10
+2026-11-20T14:01:01.000Z INFO  service=account-app component=Http traceId=g-0199 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:01.100Z INFO  service=account-app component=Http traceId=g-0200 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:01.200Z INFO  service=account-app component=AccountRepository traceId=g-0200 event=query_completed message="Список счетов прочитан" durationMs=4 itemCount=6
+2026-11-20T14:01:01.300Z INFO  service=account-app component=Http traceId=g-0200 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:01.400Z INFO  service=account-app component=Http traceId=g-0201 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:01.500Z INFO  service=account-app component=AccountRepository traceId=g-0201 event=query_completed message="Список счетов прочитан" durationMs=48 itemCount=13
+2026-11-20T14:01:01.600Z INFO  service=account-app component=Http traceId=g-0201 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:01.700Z INFO  service=account-app component=Http traceId=g-0202 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:01.800Z INFO  service=account-app component=AccountRepository traceId=g-0202 event=query_completed message="Список счетов прочитан" durationMs=13 itemCount=6
+2026-11-20T14:01:01.900Z INFO  service=account-app component=Http traceId=g-0202 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:02.000Z INFO  service=account-app component=Http traceId=g-0203 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:02.100Z INFO  service=account-app component=AccountRepository traceId=g-0203 event=query_completed message="Список счетов прочитан" durationMs=9 itemCount=8
+2026-11-20T14:01:02.200Z INFO  service=account-app component=Http traceId=g-0203 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:02.300Z INFO  service=account-app component=Http traceId=g-0204 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:02.400Z INFO  service=account-app component=AccountRepository traceId=g-0204 event=query_completed message="Список счетов прочитан" durationMs=15 itemCount=12
+2026-11-20T14:01:02.500Z INFO  service=account-app component=Http traceId=g-0204 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:02.600Z INFO  service=account-app component=Http traceId=g-0205 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:02.700Z INFO  service=account-app component=AccountRepository traceId=g-0205 event=query_completed message="Список счетов прочитан" durationMs=29 itemCount=5
+2026-11-20T14:01:02.800Z INFO  service=account-app component=Http traceId=g-0205 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:02.900Z INFO  service=account-app component=Http traceId=g-0206 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:03.000Z INFO  service=account-app component=AccountRepository traceId=g-0206 event=query_completed message="Список счетов прочитан" durationMs=38 itemCount=13
+2026-11-20T14:01:03.100Z INFO  service=account-app component=Http traceId=g-0206 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:03.200Z INFO  service=account-app component=Http traceId=g-0207 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:03.300Z INFO  service=account-app component=AccountRepository traceId=g-0207 event=query_completed message="Список счетов прочитан" durationMs=17 itemCount=10
+2026-11-20T14:01:03.400Z INFO  service=account-app component=Http traceId=g-0207 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:03.500Z INFO  service=account-app component=Http traceId=g-0208 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:03.600Z INFO  service=account-app component=AccountRepository traceId=g-0208 event=query_completed message="Список счетов прочитан" durationMs=5 itemCount=10
+2026-11-20T14:01:03.700Z INFO  service=account-app component=Http traceId=g-0208 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:03.800Z INFO  service=account-app component=Http traceId=g-0209 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:03.900Z INFO  service=account-app component=AccountRepository traceId=g-0209 event=query_completed message="Список счетов прочитан" durationMs=41 itemCount=2
+2026-11-20T14:01:04.000Z INFO  service=account-app component=Http traceId=g-0209 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:04.100Z INFO  service=account-app component=Http traceId=g-0210 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:04.200Z INFO  service=account-app component=AccountRepository traceId=g-0210 event=query_completed message="Список счетов прочитан" durationMs=68 itemCount=5
+2026-11-20T14:01:04.300Z INFO  service=account-app component=Http traceId=g-0210 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:04.400Z INFO  service=account-app component=Http traceId=g-0211 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:04.500Z INFO  service=account-app component=AccountRepository traceId=g-0211 event=query_completed message="Список счетов прочитан" durationMs=59 itemCount=14
+2026-11-20T14:01:04.600Z INFO  service=account-app component=Http traceId=g-0211 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:04.700Z INFO  service=account-app component=Http traceId=g-0212 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:04.800Z INFO  service=account-app component=AccountRepository traceId=g-0212 event=query_completed message="Список счетов прочитан" durationMs=36 itemCount=12
+2026-11-20T14:01:04.900Z INFO  service=account-app component=Http traceId=g-0212 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:05.000Z INFO  service=account-app component=Http traceId=g-0213 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:05.100Z INFO  service=account-app component=AccountRepository traceId=g-0213 event=query_completed message="Список счетов прочитан" durationMs=14 itemCount=11
+2026-11-20T14:01:05.200Z INFO  service=account-app component=Http traceId=g-0213 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:05.300Z INFO  service=account-app component=Http traceId=g-0214 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T14:01:05.400Z INFO  service=account-app component=Http traceId=g-0215 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:05.500Z INFO  service=account-app component=AccountRepository traceId=g-0215 event=query_completed message="Список счетов прочитан" durationMs=41 itemCount=1
+2026-11-20T14:01:05.600Z INFO  service=account-app component=Http traceId=g-0215 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:05.700Z INFO  service=account-app component=Http traceId=g-0216 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:05.800Z INFO  service=account-app component=AccountRepository traceId=g-0216 event=query_completed message="Список счетов прочитан" durationMs=15 itemCount=14
+2026-11-20T14:01:05.900Z INFO  service=account-app component=Http traceId=g-0216 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:06.000Z INFO  service=account-app component=Http traceId=g-0217 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:06.100Z INFO  service=account-app component=AccountRepository traceId=g-0217 event=query_completed message="Список счетов прочитан" durationMs=69 itemCount=7
+2026-11-20T14:01:06.200Z INFO  service=account-app component=Http traceId=g-0217 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:06.300Z INFO  service=account-app component=Http traceId=g-0218 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:06.400Z INFO  service=account-app component=AccountRepository traceId=g-0218 event=query_completed message="Список счетов прочитан" durationMs=24 itemCount=19
+2026-11-20T14:01:06.500Z INFO  service=account-app component=Http traceId=g-0218 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:06.600Z INFO  service=account-app component=Http traceId=g-0219 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:06.700Z INFO  service=account-app component=AccountRepository traceId=g-0219 event=query_completed message="Список счетов прочитан" durationMs=40 itemCount=2
+2026-11-20T14:01:06.800Z INFO  service=account-app component=Http traceId=g-0219 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:06.900Z INFO  service=account-app component=Http traceId=g-0220 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:07.000Z INFO  service=account-app component=AccountRepository traceId=g-0220 event=query_completed message="Список счетов прочитан" durationMs=18 itemCount=10
+2026-11-20T14:01:07.100Z INFO  service=account-app component=Http traceId=g-0220 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:07.200Z INFO  service=account-app component=Http traceId=g-0221 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:07.300Z INFO  service=account-app component=AccountRepository traceId=g-0221 event=query_completed message="Список счетов прочитан" durationMs=15 itemCount=16
+2026-11-20T14:01:07.400Z INFO  service=account-app component=Http traceId=g-0221 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:07.500Z INFO  service=account-app component=Http traceId=g-0222 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:07.600Z INFO  service=account-app component=AccountRepository traceId=g-0222 event=query_completed message="Список счетов прочитан" durationMs=66 itemCount=3
+2026-11-20T14:01:07.700Z INFO  service=account-app component=Http traceId=g-0222 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:07.800Z INFO  service=account-app component=Http traceId=g-0223 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:07.900Z INFO  service=account-app component=AccountRepository traceId=g-0223 event=query_completed message="Список счетов прочитан" durationMs=55 itemCount=17
+2026-11-20T14:01:08.000Z INFO  service=account-app component=Http traceId=g-0223 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:08.100Z INFO  service=account-app component=Http traceId=g-0224 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:08.200Z INFO  service=account-app component=AccountRepository traceId=g-0224 event=query_completed message="Список счетов прочитан" durationMs=61 itemCount=19
+2026-11-20T14:01:08.300Z INFO  service=account-app component=Http traceId=g-0224 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:08.400Z INFO  service=account-app component=Http traceId=g-0225 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:08.500Z INFO  service=account-app component=AccountRepository traceId=g-0225 event=query_completed message="Список счетов прочитан" durationMs=59 itemCount=10
+2026-11-20T14:01:08.600Z INFO  service=account-app component=Http traceId=g-0225 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:08.700Z INFO  service=account-app component=Http traceId=g-0226 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:08.800Z INFO  service=account-app component=AccountRepository traceId=g-0226 event=query_completed message="Список счетов прочитан" durationMs=34 itemCount=20
+2026-11-20T14:01:08.900Z INFO  service=account-app component=Http traceId=g-0226 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:09.000Z INFO  service=account-app component=Http traceId=g-0227 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:09.100Z INFO  service=account-app component=AccountRepository traceId=g-0227 event=query_completed message="Список счетов прочитан" durationMs=59 itemCount=3
+2026-11-20T14:01:09.200Z INFO  service=account-app component=Http traceId=g-0227 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:09.300Z INFO  service=account-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=41
+2026-11-20T14:01:09.400Z INFO  service=account-app component=Http traceId=g-0228 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:09.500Z INFO  service=account-app component=AccountRepository traceId=g-0228 event=query_completed message="Список счетов прочитан" durationMs=14 itemCount=16
+2026-11-20T14:01:09.600Z INFO  service=account-app component=Http traceId=g-0228 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:09.700Z INFO  service=account-app component=Http traceId=g-0229 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:09.800Z INFO  service=account-app component=AccountRepository traceId=g-0229 event=query_completed message="Список счетов прочитан" durationMs=11 itemCount=17
+2026-11-20T14:01:09.900Z INFO  service=account-app component=Http traceId=g-0229 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:10.000Z INFO  service=account-app component=Http traceId=g-0230 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:10.100Z INFO  service=account-app component=AccountRepository traceId=g-0230 event=query_completed message="Список счетов прочитан" durationMs=15 itemCount=7
+2026-11-20T14:01:10.200Z INFO  service=account-app component=Http traceId=g-0230 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:10.300Z INFO  service=account-app component=Http traceId=g-0231 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:10.400Z INFO  service=account-app component=AccountRepository traceId=g-0231 event=query_completed message="Список счетов прочитан" durationMs=52 itemCount=14
+2026-11-20T14:01:10.500Z INFO  service=account-app component=Http traceId=g-0231 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:10.600Z INFO  service=account-app component=Http traceId=g-0232 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:10.700Z INFO  service=account-app component=AccountRepository traceId=g-0232 event=query_completed message="Список счетов прочитан" durationMs=67 itemCount=4
+2026-11-20T14:01:10.800Z INFO  service=account-app component=Http traceId=g-0232 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:10.900Z INFO  service=account-app component=Http traceId=g-0233 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:11.000Z INFO  service=account-app component=AccountRepository traceId=g-0233 event=query_completed message="Список счетов прочитан" durationMs=59 itemCount=9
+2026-11-20T14:01:11.100Z INFO  service=account-app component=Http traceId=g-0233 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:11.200Z INFO  service=account-app component=Http traceId=g-0234 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:11.300Z INFO  service=account-app component=AccountRepository traceId=g-0234 event=query_completed message="Список счетов прочитан" durationMs=6 itemCount=11
+2026-11-20T14:01:11.400Z INFO  service=account-app component=Http traceId=g-0234 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:11.500Z INFO  service=account-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=47
+2026-11-20T14:01:11.600Z INFO  service=account-app component=Http traceId=g-0235 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:11.700Z INFO  service=account-app component=AccountRepository traceId=g-0235 event=query_completed message="Список счетов прочитан" durationMs=40 itemCount=2
+2026-11-20T14:01:11.800Z INFO  service=account-app component=Http traceId=g-0235 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:11.900Z INFO  service=account-app component=Http traceId=g-0236 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:12.000Z INFO  service=account-app component=AccountRepository traceId=g-0236 event=query_completed message="Список счетов прочитан" durationMs=58 itemCount=3
+2026-11-20T14:01:12.100Z INFO  service=account-app component=Http traceId=g-0236 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:12.200Z INFO  service=account-app component=Http traceId=g-0237 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:12.300Z INFO  service=account-app component=AccountRepository traceId=g-0237 event=query_completed message="Список счетов прочитан" durationMs=19 itemCount=17
+2026-11-20T14:01:12.400Z INFO  service=account-app component=Http traceId=g-0237 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:12.500Z INFO  service=account-app component=Http traceId=g-0238 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:12.600Z INFO  service=account-app component=AccountRepository traceId=g-0238 event=query_completed message="Список счетов прочитан" durationMs=8 itemCount=4
+2026-11-20T14:01:12.700Z INFO  service=account-app component=Http traceId=g-0238 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:12.800Z INFO  service=account-app component=Http traceId=g-0239 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:12.900Z INFO  service=account-app component=AccountRepository traceId=g-0239 event=query_completed message="Список счетов прочитан" durationMs=8 itemCount=9
+2026-11-20T14:01:13.000Z INFO  service=account-app component=Http traceId=g-0239 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:13.100Z INFO  service=account-app component=Http traceId=g-0240 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:13.200Z INFO  service=account-app component=AccountRepository traceId=g-0240 event=query_completed message="Список счетов прочитан" durationMs=41 itemCount=14
+2026-11-20T14:01:13.300Z INFO  service=account-app component=Http traceId=g-0240 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:13.400Z INFO  service=account-app component=Http traceId=g-0241 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:13.500Z INFO  service=account-app component=AccountRepository traceId=g-0241 event=query_completed message="Список счетов прочитан" durationMs=22 itemCount=17
+2026-11-20T14:01:13.600Z INFO  service=account-app component=Http traceId=g-0241 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:13.700Z INFO  service=account-app component=Http traceId=g-0242 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:13.800Z INFO  service=account-app component=AccountRepository traceId=g-0242 event=query_completed message="Список счетов прочитан" durationMs=47 itemCount=1
+2026-11-20T14:01:13.900Z INFO  service=account-app component=Http traceId=g-0242 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:14.000Z INFO  service=account-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=5
+2026-11-20T14:01:14.100Z INFO  service=account-app component=Http traceId=g-0243 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:14.200Z INFO  service=account-app component=AccountRepository traceId=g-0243 event=query_completed message="Список счетов прочитан" durationMs=36 itemCount=19
+2026-11-20T14:01:14.300Z INFO  service=account-app component=Http traceId=g-0243 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:14.400Z INFO  service=account-app component=Http traceId=g-0244 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:14.500Z INFO  service=account-app component=AccountRepository traceId=g-0244 event=query_completed message="Список счетов прочитан" durationMs=65 itemCount=17
+2026-11-20T14:01:14.600Z INFO  service=account-app component=Http traceId=g-0244 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:14.700Z INFO  service=account-app component=Http traceId=g-0245 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:14.800Z INFO  service=account-app component=AccountRepository traceId=g-0245 event=query_completed message="Список счетов прочитан" durationMs=28 itemCount=12
+2026-11-20T14:01:14.900Z INFO  service=account-app component=Http traceId=g-0245 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:15.000Z INFO  service=account-app component=Http traceId=g-0246 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:15.100Z INFO  service=account-app component=AccountRepository traceId=g-0246 event=query_completed message="Список счетов прочитан" durationMs=10 itemCount=20
+2026-11-20T14:01:15.200Z INFO  service=account-app component=Http traceId=g-0246 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:15.300Z INFO  service=account-app component=Http traceId=g-0247 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:15.400Z INFO  service=account-app component=AccountRepository traceId=g-0247 event=query_completed message="Список счетов прочитан" durationMs=50 itemCount=17
+2026-11-20T14:01:15.500Z INFO  service=account-app component=Http traceId=g-0247 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:15.600Z INFO  service=account-app component=Http traceId=g-0248 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:15.700Z INFO  service=account-app component=AccountRepository traceId=g-0248 event=query_completed message="Список счетов прочитан" durationMs=42 itemCount=3
+2026-11-20T14:01:15.800Z INFO  service=account-app component=Http traceId=g-0248 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:15.900Z INFO  service=account-app component=Http traceId=g-0249 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:16.000Z INFO  service=account-app component=AccountRepository traceId=g-0249 event=query_completed message="Список счетов прочитан" durationMs=20 itemCount=13
+2026-11-20T14:01:16.100Z INFO  service=account-app component=Http traceId=g-0249 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:16.200Z INFO  service=account-app component=Http traceId=g-0250 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:16.300Z INFO  service=account-app component=AccountRepository traceId=g-0250 event=query_completed message="Список счетов прочитан" durationMs=30 itemCount=10
+2026-11-20T14:01:16.400Z INFO  service=account-app component=Http traceId=g-0250 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:16.500Z INFO  service=account-app component=Http traceId=g-0251 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:16.600Z INFO  service=account-app component=AccountRepository traceId=g-0251 event=query_completed message="Список счетов прочитан" durationMs=45 itemCount=14
+2026-11-20T14:01:16.700Z INFO  service=account-app component=Http traceId=g-0251 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:16.800Z INFO  service=account-app component=Http traceId=g-0252 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:16.900Z INFO  service=account-app component=AccountRepository traceId=g-0252 event=query_completed message="Список счетов прочитан" durationMs=44 itemCount=18
+2026-11-20T14:01:17.000Z INFO  service=account-app component=Http traceId=g-0252 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:17.100Z INFO  service=account-app component=Http traceId=g-0253 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:17.200Z INFO  service=account-app component=AccountRepository traceId=g-0253 event=query_completed message="Список счетов прочитан" durationMs=20 itemCount=18
+2026-11-20T14:01:17.300Z INFO  service=account-app component=Http traceId=g-0253 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:17.400Z INFO  service=account-app component=Http traceId=g-0254 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:17.500Z INFO  service=account-app component=AccountRepository traceId=g-0254 event=query_completed message="Список счетов прочитан" durationMs=16 itemCount=18
+2026-11-20T14:01:17.600Z INFO  service=account-app component=Http traceId=g-0254 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:17.700Z INFO  service=account-app component=Http traceId=g-0255 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T14:01:17.800Z INFO  service=account-app component=Http traceId=g-0256 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:17.900Z INFO  service=account-app component=AccountRepository traceId=g-0256 event=query_completed message="Список счетов прочитан" durationMs=15 itemCount=2
+2026-11-20T14:01:18.000Z INFO  service=account-app component=Http traceId=g-0256 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:18.100Z INFO  service=account-app component=Http traceId=g-0257 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:18.200Z INFO  service=account-app component=AccountRepository traceId=g-0257 event=query_completed message="Список счетов прочитан" durationMs=54 itemCount=12
+2026-11-20T14:01:18.300Z INFO  service=account-app component=Http traceId=g-0257 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:18.400Z INFO  service=account-app component=Http traceId=g-0258 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:18.500Z INFO  service=account-app component=AccountRepository traceId=g-0258 event=query_completed message="Список счетов прочитан" durationMs=11 itemCount=15
+2026-11-20T14:01:18.600Z INFO  service=account-app component=Http traceId=g-0258 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:18.700Z INFO  service=account-app component=Http traceId=g-0259 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:18.800Z INFO  service=account-app component=AccountRepository traceId=g-0259 event=query_completed message="Список счетов прочитан" durationMs=5 itemCount=8
+2026-11-20T14:01:18.900Z INFO  service=account-app component=Http traceId=g-0259 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:19.000Z INFO  service=account-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=78900
+2026-11-20T14:01:19.100Z INFO  service=account-app component=Http traceId=g-0260 event=request_started message="Получен запрос создания счёта" method="POST" path="/accounts"
+2026-11-20T14:01:19.200Z INFO  service=account-db component=SqlEngine traceId=g-0260 event=insert_completed message="Запись сохранена" host="accounts-primary.demo.example" role="primary"
+2026-11-20T14:01:19.300Z INFO  service=account-app component=Http traceId=g-0260 event=request_completed message="Счёт создан" status=201
+2026-11-20T14:01:19.400Z INFO  service=account-app component=Http traceId=g-0261 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:19.500Z INFO  service=account-app component=AccountRepository traceId=g-0261 event=query_completed message="Список счетов прочитан" durationMs=43 itemCount=8
+2026-11-20T14:01:19.600Z INFO  service=account-app component=Http traceId=g-0261 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:19.700Z INFO  service=account-app component=Http traceId=g-0262 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:19.800Z INFO  service=account-app component=AccountRepository traceId=g-0262 event=query_completed message="Список счетов прочитан" durationMs=36 itemCount=5
+2026-11-20T14:01:19.900Z INFO  service=account-app component=Http traceId=g-0262 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:20.000Z INFO  service=account-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=13
+2026-11-20T14:01:20.100Z INFO  service=account-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=80000
+2026-11-20T14:01:20.200Z INFO  service=account-app component=Http traceId=g-0263 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:20.300Z INFO  service=account-app component=AccountRepository traceId=g-0263 event=query_completed message="Список счетов прочитан" durationMs=6 itemCount=3
+2026-11-20T14:01:20.400Z INFO  service=account-app component=Http traceId=g-0263 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:20.500Z INFO  service=account-app component=Http traceId=g-0264 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:20.600Z INFO  service=account-app component=AccountRepository traceId=g-0264 event=query_completed message="Список счетов прочитан" durationMs=62 itemCount=10
+2026-11-20T14:01:20.700Z INFO  service=account-app component=Http traceId=g-0264 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:20.800Z INFO  service=account-app component=Http traceId=g-0265 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:20.900Z INFO  service=account-app component=AccountRepository traceId=g-0265 event=query_completed message="Список счетов прочитан" durationMs=20 itemCount=14
+2026-11-20T14:01:21.000Z INFO  service=account-app component=Http traceId=g-0265 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:21.100Z INFO  service=account-app component=Http traceId=g-0266 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:21.200Z INFO  service=account-app component=AccountRepository traceId=g-0266 event=query_completed message="Список счетов прочитан" durationMs=68 itemCount=7
+2026-11-20T14:01:21.300Z INFO  service=account-app component=Http traceId=g-0266 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:21.400Z INFO  service=account-app component=Http traceId=g-0267 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:21.500Z INFO  service=account-app component=AccountRepository traceId=g-0267 event=query_completed message="Список счетов прочитан" durationMs=53 itemCount=9
+2026-11-20T14:01:21.600Z INFO  service=account-app component=Http traceId=g-0267 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:21.700Z INFO  service=account-app component=Http traceId=g-0268 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:21.800Z INFO  service=account-app component=AccountRepository traceId=g-0268 event=query_completed message="Список счетов прочитан" durationMs=5 itemCount=10
+2026-11-20T14:01:21.900Z INFO  service=account-app component=Http traceId=g-0268 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:22.000Z INFO  service=account-app component=Http traceId=g-0269 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T14:01:22.100Z INFO  service=account-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=12
+2026-11-20T14:01:22.200Z INFO  service=account-app component=Http traceId=g-0270 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:22.300Z INFO  service=account-app component=AccountRepository traceId=g-0270 event=query_completed message="Список счетов прочитан" durationMs=33 itemCount=7
+2026-11-20T14:01:22.400Z INFO  service=account-app component=Http traceId=g-0270 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:22.500Z INFO  service=account-app component=Http traceId=g-0271 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:22.600Z INFO  service=account-app component=AccountRepository traceId=g-0271 event=query_completed message="Список счетов прочитан" durationMs=33 itemCount=12
+2026-11-20T14:01:22.700Z INFO  service=account-app component=Http traceId=g-0271 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:22.800Z INFO  service=account-app component=Http traceId=g-0272 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:22.900Z INFO  service=account-app component=AccountRepository traceId=g-0272 event=query_completed message="Список счетов прочитан" durationMs=54 itemCount=12
+2026-11-20T14:01:23.000Z INFO  service=account-app component=Http traceId=g-0272 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:23.100Z INFO  service=account-app component=Http traceId=g-0273 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:23.200Z INFO  service=account-app component=AccountRepository traceId=g-0273 event=query_completed message="Список счетов прочитан" durationMs=18 itemCount=12
+2026-11-20T14:01:23.300Z INFO  service=account-app component=Http traceId=g-0273 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:23.400Z INFO  service=account-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=7
+2026-11-20T14:01:23.500Z INFO  service=account-app component=Http traceId=g-0274 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:23.600Z INFO  service=account-app component=AccountRepository traceId=g-0274 event=query_completed message="Список счетов прочитан" durationMs=25 itemCount=7
+2026-11-20T14:01:23.700Z INFO  service=account-app component=Http traceId=g-0274 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:23.800Z INFO  service=account-app component=Http traceId=g-0275 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:23.900Z INFO  service=account-app component=AccountRepository traceId=g-0275 event=query_completed message="Список счетов прочитан" durationMs=54 itemCount=11
+2026-11-20T14:01:24.000Z INFO  service=account-app component=Http traceId=g-0275 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:24.100Z INFO  service=account-app component=Http traceId=g-0276 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T14:01:24.200Z INFO  service=account-app component=Http traceId=g-0277 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:24.300Z INFO  service=account-app component=AccountRepository traceId=g-0277 event=query_completed message="Список счетов прочитан" durationMs=15 itemCount=19
+2026-11-20T14:01:24.400Z INFO  service=account-app component=Http traceId=g-0277 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:24.500Z INFO  service=account-app component=Http traceId=g-0278 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:24.600Z INFO  service=account-app component=AccountRepository traceId=g-0278 event=query_completed message="Список счетов прочитан" durationMs=60 itemCount=9
+2026-11-20T14:01:24.700Z INFO  service=account-app component=Http traceId=g-0278 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:24.800Z INFO  service=account-app component=Http traceId=g-0279 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:24.900Z INFO  service=account-app component=AccountRepository traceId=g-0279 event=query_completed message="Список счетов прочитан" durationMs=55 itemCount=19
+2026-11-20T14:01:25.000Z INFO  service=account-app component=Http traceId=g-0279 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:25.100Z INFO  service=account-app component=Http traceId=g-0280 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:25.200Z INFO  service=account-app component=AccountRepository traceId=g-0280 event=query_completed message="Список счетов прочитан" durationMs=13 itemCount=20
+2026-11-20T14:01:25.300Z INFO  service=account-app component=Http traceId=g-0280 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:25.400Z INFO  service=account-app component=Http traceId=g-0281 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:25.500Z INFO  service=account-app component=AccountRepository traceId=g-0281 event=query_completed message="Список счетов прочитан" durationMs=41 itemCount=3
+2026-11-20T14:01:25.600Z INFO  service=account-app component=Http traceId=g-0281 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:25.700Z INFO  service=account-app component=Http traceId=g-0282 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:25.800Z INFO  service=account-app component=AccountRepository traceId=g-0282 event=query_completed message="Список счетов прочитан" durationMs=12 itemCount=2
+2026-11-20T14:01:25.900Z INFO  service=account-app component=Http traceId=g-0282 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:26.000Z INFO  service=account-app component=Http traceId=g-0283 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:26.100Z INFO  service=account-app component=AccountRepository traceId=g-0283 event=query_completed message="Список счетов прочитан" durationMs=70 itemCount=7
+2026-11-20T14:01:26.200Z INFO  service=account-app component=Http traceId=g-0283 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:26.300Z INFO  service=account-app component=Http traceId=g-0284 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:26.400Z INFO  service=account-app component=AccountRepository traceId=g-0284 event=query_completed message="Список счетов прочитан" durationMs=51 itemCount=7
+2026-11-20T14:01:26.500Z INFO  service=account-app component=Http traceId=g-0284 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:26.600Z INFO  service=account-app component=Http traceId=g-0285 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T14:01:26.700Z INFO  service=account-app component=Http traceId=g-0286 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:26.800Z INFO  service=account-app component=AccountRepository traceId=g-0286 event=query_completed message="Список счетов прочитан" durationMs=63 itemCount=3
+2026-11-20T14:01:26.900Z INFO  service=account-app component=Http traceId=g-0286 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:27.000Z INFO  service=account-app component=Http traceId=g-0287 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:27.100Z INFO  service=account-app component=AccountRepository traceId=g-0287 event=query_completed message="Список счетов прочитан" durationMs=47 itemCount=12
+2026-11-20T14:01:27.200Z INFO  service=account-app component=Http traceId=g-0287 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:27.300Z INFO  service=account-app component=Http traceId=g-0288 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:27.400Z INFO  service=account-app component=AccountRepository traceId=g-0288 event=query_completed message="Список счетов прочитан" durationMs=44 itemCount=4
+2026-11-20T14:01:27.500Z INFO  service=account-app component=Http traceId=g-0288 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:27.600Z INFO  service=account-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=87500
+2026-11-20T14:01:27.700Z INFO  service=account-app component=Http traceId=g-0289 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:27.800Z INFO  service=account-app component=AccountRepository traceId=g-0289 event=query_completed message="Список счетов прочитан" durationMs=24 itemCount=19
+2026-11-20T14:01:27.900Z INFO  service=account-app component=Http traceId=g-0289 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:28.000Z INFO  service=account-app component=Http traceId=g-0290 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:28.100Z INFO  service=account-app component=AccountRepository traceId=g-0290 event=query_completed message="Список счетов прочитан" durationMs=70 itemCount=7
+2026-11-20T14:01:28.200Z INFO  service=account-app component=Http traceId=g-0290 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:28.300Z INFO  service=account-app component=Http traceId=g-0291 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T14:01:28.400Z INFO  service=account-app component=Http traceId=g-0292 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:28.500Z INFO  service=account-app component=AccountRepository traceId=g-0292 event=query_completed message="Список счетов прочитан" durationMs=42 itemCount=10
+2026-11-20T14:01:28.600Z INFO  service=account-app component=Http traceId=g-0292 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:28.700Z INFO  service=account-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=16
+2026-11-20T14:01:28.800Z INFO  service=account-app component=Http traceId=g-0293 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:28.900Z INFO  service=account-app component=AccountRepository traceId=g-0293 event=query_completed message="Список счетов прочитан" durationMs=49 itemCount=11
+2026-11-20T14:01:29.000Z INFO  service=account-app component=Http traceId=g-0293 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:29.100Z INFO  service=account-app component=Http traceId=g-0294 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:29.200Z INFO  service=account-app component=AccountRepository traceId=g-0294 event=query_completed message="Список счетов прочитан" durationMs=29 itemCount=7
+2026-11-20T14:01:29.300Z INFO  service=account-app component=Http traceId=g-0294 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:29.400Z INFO  service=account-app component=Http traceId=g-0295 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:29.500Z INFO  service=account-app component=AccountRepository traceId=g-0295 event=query_completed message="Список счетов прочитан" durationMs=52 itemCount=14
+2026-11-20T14:01:29.600Z INFO  service=account-app component=Http traceId=g-0295 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:29.700Z INFO  service=account-app component=Http traceId=g-0296 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:29.800Z INFO  service=account-app component=AccountRepository traceId=g-0296 event=query_completed message="Список счетов прочитан" durationMs=29 itemCount=13
+2026-11-20T14:01:29.900Z INFO  service=account-app component=Http traceId=g-0296 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:30.000Z INFO  service=account-app component=Http traceId=g-0297 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:30.100Z INFO  service=account-app component=AccountRepository traceId=g-0297 event=query_completed message="Список счетов прочитан" durationMs=8 itemCount=11
+2026-11-20T14:01:30.200Z INFO  service=account-app component=Http traceId=g-0297 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:30.300Z INFO  service=account-app component=Http traceId=g-0298 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:30.400Z INFO  service=account-app component=AccountRepository traceId=g-0298 event=query_completed message="Список счетов прочитан" durationMs=51 itemCount=6
+2026-11-20T14:01:30.500Z INFO  service=account-app component=Http traceId=g-0298 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:30.600Z INFO  service=account-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=4
+2026-11-20T14:01:30.700Z INFO  service=account-app component=Http traceId=g-0299 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:30.800Z INFO  service=account-app component=AccountRepository traceId=g-0299 event=query_completed message="Список счетов прочитан" durationMs=15 itemCount=1
+2026-11-20T14:01:30.900Z INFO  service=account-app component=Http traceId=g-0299 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:31.000Z INFO  service=account-app component=Http traceId=g-0300 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:31.100Z INFO  service=account-app component=AccountRepository traceId=g-0300 event=query_completed message="Список счетов прочитан" durationMs=20 itemCount=9
+2026-11-20T14:01:31.200Z INFO  service=account-app component=Http traceId=g-0300 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:31.300Z INFO  service=account-app component=Http traceId=g-0301 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:31.400Z INFO  service=account-app component=AccountRepository traceId=g-0301 event=query_completed message="Список счетов прочитан" durationMs=60 itemCount=6
+2026-11-20T14:01:31.500Z INFO  service=account-app component=Http traceId=g-0301 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:31.600Z INFO  service=account-app component=Http traceId=g-0302 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:31.700Z INFO  service=account-app component=AccountRepository traceId=g-0302 event=query_completed message="Список счетов прочитан" durationMs=16 itemCount=7
+2026-11-20T14:01:31.800Z INFO  service=account-app component=Http traceId=g-0302 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:31.900Z INFO  service=account-app component=Http traceId=g-0303 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:32.000Z INFO  service=account-app component=AccountRepository traceId=g-0303 event=query_completed message="Список счетов прочитан" durationMs=58 itemCount=15
+2026-11-20T14:01:32.100Z INFO  service=account-app component=Http traceId=g-0303 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:32.200Z INFO  service=account-app component=Http traceId=g-0304 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:32.300Z INFO  service=account-app component=AccountRepository traceId=g-0304 event=query_completed message="Список счетов прочитан" durationMs=43 itemCount=2
+2026-11-20T14:01:32.400Z INFO  service=account-app component=Http traceId=g-0304 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:32.500Z INFO  service=account-app component=Http traceId=g-0305 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:32.600Z INFO  service=account-app component=AccountRepository traceId=g-0305 event=query_completed message="Список счетов прочитан" durationMs=43 itemCount=16
+2026-11-20T14:01:32.700Z INFO  service=account-app component=Http traceId=g-0305 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:32.800Z INFO  service=account-app component=Http traceId=g-0306 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:32.900Z INFO  service=account-app component=AccountRepository traceId=g-0306 event=query_completed message="Список счетов прочитан" durationMs=22 itemCount=19
+2026-11-20T14:01:33.000Z INFO  service=account-app component=Http traceId=g-0306 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:33.100Z INFO  service=account-app component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=130
+2026-11-20T14:01:33.200Z INFO  service=account-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=11
+2026-11-20T14:01:33.300Z INFO  service=account-app component=Http traceId=g-0307 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:33.400Z INFO  service=account-app component=AccountRepository traceId=g-0307 event=query_completed message="Список счетов прочитан" durationMs=31 itemCount=11
+2026-11-20T14:01:33.500Z INFO  service=account-app component=Http traceId=g-0307 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:33.600Z INFO  service=account-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=93500
+2026-11-20T14:01:33.700Z INFO  service=account-app component=Http traceId=g-0308 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:33.800Z INFO  service=account-app component=AccountRepository traceId=g-0308 event=query_completed message="Список счетов прочитан" durationMs=40 itemCount=8
+2026-11-20T14:01:33.900Z INFO  service=account-app component=Http traceId=g-0308 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:34.000Z INFO  service=account-app component=Http traceId=g-0309 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:34.100Z INFO  service=account-app component=AccountRepository traceId=g-0309 event=query_completed message="Список счетов прочитан" durationMs=60 itemCount=15
+2026-11-20T14:01:34.200Z INFO  service=account-app component=Http traceId=g-0309 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:34.300Z INFO  service=account-app component=Http traceId=g-0310 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:34.400Z INFO  service=account-app component=AccountRepository traceId=g-0310 event=query_completed message="Список счетов прочитан" durationMs=65 itemCount=4
+2026-11-20T14:01:34.500Z INFO  service=account-app component=Http traceId=g-0310 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:34.600Z INFO  service=account-app component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=61
+2026-11-20T14:01:34.700Z INFO  service=account-app component=Http traceId=g-0311 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T14:01:34.800Z INFO  service=account-app component=Http traceId=g-0312 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:34.900Z INFO  service=account-app component=AccountRepository traceId=g-0312 event=query_completed message="Список счетов прочитан" durationMs=30 itemCount=2
+2026-11-20T14:01:35.000Z INFO  service=account-app component=Http traceId=g-0312 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:35.100Z INFO  service=account-app component=Http traceId=g-0313 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:35.200Z INFO  service=account-app component=AccountRepository traceId=g-0313 event=query_completed message="Список счетов прочитан" durationMs=4 itemCount=12
+2026-11-20T14:01:35.300Z INFO  service=account-app component=Http traceId=g-0313 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:35.400Z INFO  service=account-app component=Http traceId=g-0314 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:35.500Z INFO  service=account-app component=AccountRepository traceId=g-0314 event=query_completed message="Список счетов прочитан" durationMs=66 itemCount=7
+2026-11-20T14:01:35.600Z INFO  service=account-app component=Http traceId=g-0314 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:35.700Z INFO  service=account-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=2
+2026-11-20T14:01:35.800Z INFO  service=account-app component=Http traceId=g-0315 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T14:01:35.900Z INFO  service=account-app component=Http traceId=g-0316 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:36.000Z INFO  service=account-app component=AccountRepository traceId=g-0316 event=query_completed message="Список счетов прочитан" durationMs=19 itemCount=9
+2026-11-20T14:01:36.100Z INFO  service=account-app component=Http traceId=g-0316 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:36.200Z INFO  service=account-app component=Http traceId=g-0317 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:36.300Z INFO  service=account-app component=AccountRepository traceId=g-0317 event=query_completed message="Список счетов прочитан" durationMs=9 itemCount=5
+2026-11-20T14:01:36.400Z INFO  service=account-app component=Http traceId=g-0317 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:36.500Z INFO  service=account-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=27
+2026-11-20T14:01:36.600Z INFO  service=account-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=96500
+2026-11-20T14:01:36.700Z INFO  service=account-app component=Config traceId=- event=config_reload_started message="Начато обновление маршрутов БД"
+2026-11-20T14:01:36.800Z INFO  service=account-app component=DbRouter traceId=- event=route_applied message="Маршрут записи изменён" oldWriteHost="accounts-primary.demo.example" newWriteHost="accounts-replica.demo.example"
+2026-11-20T14:01:36.900Z INFO  service=account-db component=ReplicationMonitor traceId=- event=replica_state message="Реплика доступна в режиме чтения" host="accounts-replica.demo.example" readOnly=true
+2026-11-20T14:01:37.000Z INFO  service=account-app component=Http traceId=g-0318 event=request_started message="Получен запрос создания счёта" method="POST" path="/accounts"
+2026-11-20T14:01:37.100Z INFO  service=account-app component=DbRouter traceId=g-0318 event=connection_selected message="Выбрано подключение для записи" host="accounts-replica.demo.example"
+2026-11-20T14:01:37.200Z ERROR service=account-db component=SqlEngine traceId=g-0318 event=insert_failed message="cannot execute INSERT in a read-only transaction" sqlState="25006" host="accounts-replica.demo.example"
+2026-11-20T14:01:37.300Z ERROR service=account-app component=AccountRepository traceId=g-0318 event=save_failed message="Не удалось создать счёт"
+2026-11-20T14:01:37.400Z ERROR service=account-app component=Http traceId=g-0318 event=request_completed message="Ошибка создания счёта" status=500
+2026-11-20T14:01:37.500Z INFO  service=account-app component=Http traceId=g-0319 event=request_started message="Получен запрос создания счёта" method="POST" path="/accounts"
+2026-11-20T14:01:37.600Z INFO  service=account-app component=DbRouter traceId=g-0319 event=connection_selected message="Выбрано подключение для записи" host="accounts-replica.demo.example"
+2026-11-20T14:01:37.700Z ERROR service=account-db component=SqlEngine traceId=g-0319 event=insert_failed message="cannot execute INSERT in a read-only transaction" sqlState="25006" host="accounts-replica.demo.example"
+2026-11-20T14:01:37.800Z ERROR service=account-app component=AccountRepository traceId=g-0319 event=save_failed message="Не удалось создать счёт"
+2026-11-20T14:01:37.900Z ERROR service=account-app component=Http traceId=g-0319 event=request_completed message="Ошибка создания счёта" status=500
+2026-11-20T14:01:38.000Z INFO  service=account-app component=Http traceId=g-0320 event=request_started message="Получен запрос создания счёта" method="POST" path="/accounts"
+2026-11-20T14:01:38.100Z INFO  service=account-app component=DbRouter traceId=g-0320 event=connection_selected message="Выбрано подключение для записи" host="accounts-replica.demo.example"
+2026-11-20T14:01:38.200Z ERROR service=account-db component=SqlEngine traceId=g-0320 event=insert_failed message="cannot execute INSERT in a read-only transaction" sqlState="25006" host="accounts-replica.demo.example"
+2026-11-20T14:01:38.300Z ERROR service=account-app component=AccountRepository traceId=g-0320 event=save_failed message="Не удалось создать счёт"
+2026-11-20T14:01:38.400Z ERROR service=account-app component=Http traceId=g-0320 event=request_completed message="Ошибка создания счёта" status=500
+2026-11-20T14:01:38.500Z INFO  service=account-db component=ReplicationMonitor traceId=- event=primary_state message="Основной сервер доступен для записи" host="accounts-primary.demo.example" readOnly=false
+2026-11-20T14:01:38.600Z INFO  service=account-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=13
+2026-11-20T14:01:38.700Z INFO  service=account-app component=Http traceId=g-0321 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:38.800Z INFO  service=account-app component=AccountRepository traceId=g-0321 event=query_completed message="Список счетов прочитан" durationMs=25 itemCount=16
+2026-11-20T14:01:38.900Z INFO  service=account-app component=Http traceId=g-0321 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:39.000Z INFO  service=account-app component=Http traceId=g-0322 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:39.100Z INFO  service=account-app component=AccountRepository traceId=g-0322 event=query_completed message="Список счетов прочитан" durationMs=62 itemCount=7
+2026-11-20T14:01:39.200Z INFO  service=account-app component=Http traceId=g-0322 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:39.300Z INFO  service=account-app component=Http traceId=g-0323 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:39.400Z INFO  service=account-app component=AccountRepository traceId=g-0323 event=query_completed message="Список счетов прочитан" durationMs=59 itemCount=2
+2026-11-20T14:01:39.500Z INFO  service=account-app component=Http traceId=g-0323 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:39.600Z INFO  service=account-app component=Http traceId=g-0324 event=request_started message="Получен запрос" method="GET" path="/accounts"
+2026-11-20T14:01:39.700Z INFO  service=account-app component=AccountRepository traceId=g-0324 event=query_completed message="Список счетов прочитан" durationMs=40 itemCount=14
+2026-11-20T14:01:39.800Z INFO  service=account-app component=Http traceId=g-0324 event=request_completed message="Запрос обработан" status=200
+2026-11-20T14:01:39.900Z INFO  service=account-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=8
+2026-11-20T14:01:40.000Z INFO  service=account-app component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=87

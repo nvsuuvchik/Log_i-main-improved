@@ -1,0 +1,352 @@
+currencyservice | 2024-11-18T05:17:27Z conversion request successful
+currencyservice | 2024-11-18T05:17:27Z conversion request successful
+currencyservice | 2024-11-18T05:17:27Z conversion request successful
+adservice | 2024-11-18T05:17:27Z received ad request (context_words=[accessories])
+currencyservice | 2024-11-18T05:17:27Z conversion request successful
+currencyservice | 2024-11-18T05:17:27Z conversion request successful
+frontend | 2024-11-18T05:17:27Z request complete
+frontend | 2024-11-18T05:17:27Z request complete
+currencyservice | 2024-11-18T05:17:27Z conversion request successful
+currencyservice | 2024-11-18T05:17:27Z conversion request successful
+currencyservice | 2024-11-18T05:17:27Z conversion request successful
+currencyservice | 2024-11-18T05:17:27Z conversion request successful
+frontend | 2024-11-18T05:17:27Z ENV_PLATFORM is: aws
+adservice | 2024-11-18T05:17:27Z received ad request (context_words=[])
+frontend | 2024-11-18T05:17:27Z request complete
+frontend | 2024-11-18T05:17:28Z request started
+adservice | 2024-11-18T05:17:28Z received ad request (context_words=[hair, beauty])
+recommendationservice | 2024-11-18T05:17:29Z [Recv ListRecommendations] product_ids=['9SIQT8TOJO', '66VCHSJNUP', 'LS4PSXUNUM', 'OLJCESPC7Z', '2ZYFJ3GM2N']
+adservice | 2024-11-18T05:17:29Z received ad request (context_words=[kitchen])
+shippingservice | 2024-11-18T05:17:29Z [GetQuote] completed request
+recommendationservice | 2024-11-18T05:17:29Z [Recv ListRecommendations] product_ids=['L9ECAV7KIM', '6E92ZMYYFZ', '2ZYFJ3GM2N', 'OLJCESPC7Z', 'LS4PSXUNUM']
+adservice | 2024-11-18T05:17:29Z received ad request (context_words=[decor, home])
+adservice | 2024-11-18T05:17:29Z received ad request (context_words=[accessories])
+frontend | 2024-11-18T05:17:29Z view user cart
+cartservice | 2024-11-18T05:17:30Z GetCartAsync called with userId=49eac425-0b6d-4e41-b8ac-4be1a27aeb58
+currencyservice | 2024-11-18T05:17:30Z conversion request successful
+adservice | 2024-11-18T05:17:30Z received ad request (context_words=[hair, beauty])
+adservice | 2024-11-18T05:17:31Z received ad request (context_words=[footwear])
+frontend | 2024-11-18T05:17:31Z request started
+currencyservice | 2024-11-18T05:17:31Z conversion request successful
+adservice | 2024-11-18T05:17:31Z received ad request (context_words=[])
+currencyservice | 2024-11-18T05:17:31Z conversion request successful
+adservice | 2024-11-18T05:17:31Z received ad request (context_words=[])
+cartservice | 2024-11-18T05:17:31Z GetCartAsync called with userId=acc735c5-72d0-48e6-b237-46a63eac4c4d
+cartservice | 2024-11-18T05:17:32Z GetCartAsync called with userId=fd2169a6-17e7-4d0e-9b57-1a8b67c1ae1a
+currencyservice | 2024-11-18T05:17:32Z conversion request successful
+adservice | 2024-11-18T05:17:32Z received ad request (context_words=[])
+adservice | 2024-11-18T05:17:32Z received ad request (context_words=[clothing, tops])
+recommendationservice | 2024-11-18T05:17:32Z [Recv ListRecommendations] product_ids=['1YMWWN1N4O', '9SIQT8TOJO', 'L9ECAV7KIM', 'LS4PSXUNUM', '6E92ZMYYFZ']
+adservice | 2024-11-18T05:17:32Z received ad request (context_words=[decor, home])
+adservice | 2024-11-18T05:17:32Z received ad request (context_words=[accessories])
+cartservice | 2024-11-18T05:17:33Z GetCartAsync called with userId=c216dec4-2181-4773-8cc5-aa587ee59fcc
+adservice | 2024-11-18T05:17:33Z received ad request (context_words=[kitchen])
+currencyservice | 2024-11-18T05:17:33Z conversion request successful
+adservice | 2024-11-18T05:17:33Z received ad request (context_words=[kitchen])
+cartservice | 2024-11-18T05:17:33Z GetCartAsync called with userId=adf41e5f-12f6-4c40-88a0-a1bcf421e416
+adservice | 2024-11-18T05:17:33Z received ad request (context_words=[kitchen])
+recommendationservice | 2024-11-18T05:17:33Z [Recv ListRecommendations] product_ids=['9SIQT8TOJO', 'LS4PSXUNUM', '2ZYFJ3GM2N', 'OLJCESPC7Z', '66VCHSJNUP']
+currencyservice | 2024-11-18T05:17:34Z conversion request successful
+adservice | 2024-11-18T05:17:34Z received ad request (context_words=[footwear])
+adservice | 2024-11-18T05:17:34Z received ad request (context_words=[hair, beauty])
+currencyservice | 2024-11-18T05:17:34Z Getting supported currencies...
+adservice | 2024-11-18T05:17:34Z received ad request (context_words=[accessories])
+adservice | 2024-11-18T05:17:34Z received ad request (context_words=[decor, home])
+frontend | 2024-11-18T05:17:34Z request started
+adservice | 2024-11-18T05:17:34Z received ad request (context_words=[kitchen])
+shippingservice | 2024-11-18T05:17:34Z [GetQuote] received request
+cartservice | 2024-11-18T05:17:34Z GetCartAsync called with userId=f3509d43-91d9-45a0-a174-70f597a55fb4
+recommendationservice | 2024-11-18T05:17:35Z [Recv ListRecommendations] product_ids=['66VCHSJNUP', '1YMWWN1N4O', '6E92ZMYYFZ', '2ZYFJ3GM2N', '0PUK6V6EV0']
+adservice | 2024-11-18T05:17:35Z received ad request (context_words=[footwear])
+adservice | 2024-11-18T05:17:35Z received ad request (context_words=[hair, beauty])
+cartservice | 2024-11-18T05:17:35Z GetCartAsync called with userId=0727db9d-83b9-44b7-acab-68a4f8f289c0
+adservice | 2024-11-18T05:17:35Z received ad request (context_words=[hair, beauty])
+adservice | 2024-11-18T05:17:36Z received ad request (context_words=[kitchen])
+frontend | 2024-11-18T05:17:36Z serving product page
+adservice | 2024-11-18T05:17:36Z received ad request (context_words=[accessories])
+shippingservice | 2024-11-18T05:17:37Z [GetQuote] completed request
+recommendationservice | 2024-11-18T05:17:37Z [Recv ListRecommendations] product_ids=['OLJCESPC7Z', '9SIQT8TOJO', 'L9ECAV7KIM', '0PUK6V6EV0', '1YMWWN1N4O']
+adservice | 2024-11-18T05:17:37Z received ad request (context_words=[hair, beauty])
+cartservice | 2024-11-18T05:17:37Z GetCartAsync called with userId=65f4eef7-6576-4be2-805b-c27cafa8ee53
+adservice | 2024-11-18T05:17:37Z received ad request (context_words=[hair, beauty])
+adservice | 2024-11-18T05:17:37Z received ad request (context_words=[footwear])
+frontend | 2024-11-18T05:17:37Z serving product page
+adservice | 2024-11-18T05:17:37Z received ad request (context_words=[clothing, tops])
+currencyservice | 2024-11-18T05:17:37Z Getting supported currencies...
+frontend | 2024-11-18T05:17:38Z serving product page
+adservice | 2024-11-18T05:17:38Z received ad request (context_words=[accessories])
+adservice | 2024-11-18T05:17:38Z received ad request (context_words=[hair, beauty])
+frontend | 2024-11-18T05:17:38Z request complete
+adservice | 2024-11-18T05:17:38Z received ad request (context_words=[clothing, tops])
+currencyservice | 2024-11-18T05:17:39Z conversion request successful
+adservice | 2024-11-18T05:17:39Z received ad request (context_words=[clothing, tops])
+adservice | 2024-11-18T05:17:39Z received ad request (context_words=[kitchen])
+cartservice | 2024-11-18T05:17:39Z AddItemAsync called with userId=e68474c6-7c27-4a5d-9e2c-d5e430b87e55, productId=9SIQT8TOJO, quantity=9
+cartservice | 2024-11-18T05:17:39Z GetCartAsync called with userId=5e004f2d-a61a-45b2-840d-6bfd47a2be43
+currencyservice | 2024-11-18T05:17:39Z conversion request successful
+adservice | 2024-11-18T05:17:39Z received ad request (context_words=[])
+frontend | 2024-11-18T05:17:39Z view user cart
+currencyservice | 2024-11-18T05:17:40Z Getting supported currencies...
+cartservice | 2024-11-18T05:17:40Z GetCartAsync called with userId=cc66be0e-8e02-45b2-add1-49cd8f1b4b03
+adservice | 2024-11-18T05:17:40Z received ad request (context_words=[])
+adservice | 2024-11-18T05:17:40Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T05:17:40Z *** shutting down gRPC ads server since JVM is shutting down
+adservice | 2024-11-18T05:17:40Z *** server shut down
+currencyservice | 2024-11-18T05:17:40Z conversion request successful
+frontend | 2024-11-18T05:17:40Z failed to retrieve ads
+currencyservice | 2024-11-18T05:17:41Z conversion request successful
+frontend | 2024-11-18T05:17:41Z failed to retrieve ads
+shippingservice | 2024-11-18T05:17:42Z [GetQuote] completed request
+frontend | 2024-11-18T05:17:42Z view user cart
+currencyservice | 2024-11-18T05:17:42Z conversion request successful
+frontend | 2024-11-18T05:17:42Z failed to retrieve ads
+frontend | 2024-11-18T05:17:42Z failed to retrieve ads
+shippingservice | 2024-11-18T05:17:42Z [GetQuote] received request
+currencyservice | 2024-11-18T05:17:42Z conversion request successful
+recommendationservice | 2024-11-18T05:17:43Z [Recv ListRecommendations] product_ids=['9SIQT8TOJO', '6E92ZMYYFZ', '66VCHSJNUP', '0PUK6V6EV0', '1YMWWN1N4O']
+frontend | 2024-11-18T05:17:43Z failed to retrieve ads
+frontend | 2024-11-18T05:17:43Z view user cart
+cartservice | 2024-11-18T05:17:43Z GetCartAsync called with userId=e68474c6-7c27-4a5d-9e2c-d5e430b87e55
+frontend | 2024-11-18T05:17:43Z failed to retrieve ads
+frontend | 2024-11-18T05:17:44Z failed to retrieve ads
+adservice | 2024-11-18T05:17:44Z AdService starting.
+adservice | 2024-11-18T05:17:44Z Stats enabled, but temporarily unavailable
+adservice | 2024-11-18T05:17:44Z Tracing enabled but temporarily unavailable
+adservice | 2024-11-18T05:17:44Z See https://github.com/GoogleCloudPlatform/microservices-demo/issues/422 for more info.
+adservice | 2024-11-18T05:17:44Z Tracing enabled - Stackdriver exporter initialized.
+frontend | 2024-11-18T05:17:44Z serving product page
+frontend | 2024-11-18T05:17:44Z failed to retrieve ads
+frontend | 2024-11-18T05:17:45Z failed to retrieve ads
+frontend | 2024-11-18T05:17:45Z request complete
+currencyservice | 2024-11-18T05:17:45Z conversion request successful
+frontend | 2024-11-18T05:17:45Z failed to retrieve ads
+shippingservice | 2024-11-18T05:17:45Z [GetQuote] received request
+cartservice | 2024-11-18T05:17:45Z GetCartAsync called with userId=736a09b5-665e-4823-8520-b8602b0bdbff
+currencyservice | 2024-11-18T05:17:45Z conversion request successful
+frontend | 2024-11-18T05:17:45Z failed to retrieve ads
+adservice | 2024-11-18T05:17:45Z Exception in thread "main" java.io.IOException: Failed to bind to address 0.0.0.0/0.0.0.0:15000
+  	at io.grpc.netty.NettyServer.start(NettyServer.java:333)
+  	at io.grpc.internal.ServerImpl.start(ServerImpl.java:185)
+  	at io.grpc.internal.ServerImpl.start(ServerImpl.java:94)
+  	at hipstershop.AdService.start(AdService.java:63)
+  	at hipstershop.AdService.main(AdService.java:236)
+adservice | 2024-11-18T05:17:45Z Caused by: java.net.BindException: Address in use
+  	at java.base/sun.nio.ch.Net.bind0(Native Method)
+  	at java.base/sun.nio.ch.Net.bind(Unknown Source)
+  	at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(Unknown Source)
+  	at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(Unknown Source)
+  	at io.netty.channel.socket.nio.NioServerSocketChannel.doBind(NioServerSocketChannel.java:141)
+  	at io.netty.channel.AbstractChannel$AbstractUnsafe.bind(AbstractChannel.java:562)
+  	at io.netty.channel.DefaultChannelPipeline$HeadContext.bind(DefaultChannelPipeline.java:1334)
+  	at io.netty.channel.AbstractChannelHandlerContext.invokeBind(AbstractChannelHandlerContext.java:600)
+  	at io.netty.channel.AbstractChannelHandlerContext.bind(AbstractChannelHandlerContext.java:579)
+  	at io.netty.channel.DefaultChannelPipeline.bind(DefaultChannelPipeline.java:973)
+  	at io.netty.channel.AbstractChannel.bind(AbstractChannel.java:260)
+  	at io.netty.bootstrap.AbstractBootstrap$2.run(AbstractBootstrap.java:356)
+  	at io.netty.util.concurrent.AbstractEventExecutor.runTask(AbstractEventExecutor.java:173)
+  	at io.netty.util.concurrent.AbstractEventExecutor.safeExecute(AbstractEventExecutor.java:166)
+  	at io.netty.util.concurrent.SingleThreadEventExecutor.runAllTasks(SingleThreadEventExecutor.java:470)
+  	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:569)
+  	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+  	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+  	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T05:17:46Z request complete
+frontend | 2024-11-18T05:17:46Z failed to retrieve ads
+currencyservice | 2024-11-18T05:17:46Z conversion request successful
+recommendationservice | 2024-11-18T05:17:46Z [Recv ListRecommendations] product_ids=['0PUK6V6EV0', '66VCHSJNUP', 'LS4PSXUNUM', 'L9ECAV7KIM', '1YMWWN1N4O']
+frontend | 2024-11-18T05:17:46Z failed to retrieve ads
+cartservice | 2024-11-18T05:17:46Z GetCartAsync called with userId=5e004f2d-a61a-45b2-840d-6bfd47a2be43
+frontend | 2024-11-18T05:17:46Z failed to retrieve ads
+currencyservice | 2024-11-18T05:17:47Z conversion request successful
+frontend | 2024-11-18T05:17:47Z failed to retrieve ads
+shippingservice | 2024-11-18T05:17:47Z [GetQuote] received request
+frontend | 2024-11-18T05:17:47Z view user cart
+currencyservice | 2024-11-18T05:17:48Z conversion request successful
+frontend | 2024-11-18T05:17:48Z failed to retrieve ads
+frontend | 2024-11-18T05:17:48Z failed to retrieve ads
+currencyservice | 2024-11-18T05:17:48Z Getting supported currencies...
+frontend | 2024-11-18T05:17:48Z failed to retrieve ads
+currencyservice | 2024-11-18T05:17:48Z conversion request successful
+frontend | 2024-11-18T05:17:49Z serving product page
+frontend | 2024-11-18T05:17:49Z failed to retrieve ads
+frontend | 2024-11-18T05:17:49Z failed to retrieve ads
+frontend | 2024-11-18T05:17:49Z request complete
+currencyservice | 2024-11-18T05:17:50Z conversion request successful
+currencyservice | 2024-11-18T05:17:50Z conversion request successful
+frontend | 2024-11-18T05:17:50Z request complete
+recommendationservice | 2024-11-18T05:17:50Z [Recv ListRecommendations] product_ids=['66VCHSJNUP', '0PUK6V6EV0', 'OLJCESPC7Z', 'L9ECAV7KIM', '9SIQT8TOJO']
+frontend | 2024-11-18T05:17:50Z failed to retrieve ads
+frontend | 2024-11-18T05:17:50Z failed to retrieve ads
+frontend | 2024-11-18T05:17:51Z failed to retrieve ads
+currencyservice | 2024-11-18T05:17:51Z Getting supported currencies...
+frontend | 2024-11-18T05:17:51Z failed to retrieve ads
+frontend | 2024-11-18T05:17:51Z failed to retrieve ads
+frontend | 2024-11-18T05:17:51Z request started
+currencyservice | 2024-11-18T05:17:51Z conversion request successful
+currencyservice | 2024-11-18T05:17:51Z conversion request successful
+cartservice | 2024-11-18T05:17:52Z GetCartAsync called with userId=d4e28c38-1561-4a66-b120-02013f892c20
+frontend | 2024-11-18T05:17:52Z failed to retrieve ads
+recommendationservice | 2024-11-18T05:17:52Z [Recv ListRecommendations] product_ids=['66VCHSJNUP', '6E92ZMYYFZ', '2ZYFJ3GM2N', 'L9ECAV7KIM', 'OLJCESPC7Z']
+frontend | 2024-11-18T05:17:52Z failed to retrieve ads
+recommendationservice | 2024-11-18T05:17:52Z [Recv ListRecommendations] product_ids=['6E92ZMYYFZ', '9SIQT8TOJO', '2ZYFJ3GM2N', '0PUK6V6EV0', 'L9ECAV7KIM']
+frontend | 2024-11-18T05:17:52Z home
+frontend | 2024-11-18T05:17:52Z ENV_PLATFORM is: aws
+frontend | 2024-11-18T05:17:52Z failed to retrieve ads
+shippingservice | 2024-11-18T05:17:52Z [GetQuote] received request
+frontend | 2024-11-18T05:17:53Z failed to retrieve ads
+currencyservice | 2024-11-18T05:17:53Z Getting supported currencies...
+recommendationservice | 2024-11-18T05:17:53Z [Recv ListRecommendations] product_ids=['LS4PSXUNUM', '2ZYFJ3GM2N']
+frontend | 2024-11-18T05:17:53Z request started
+currencyservice | 2024-11-18T05:17:53Z conversion request successful
+frontend | 2024-11-18T05:17:53Z failed to retrieve ads
+adservice | 2024-11-18T05:17:54Z Stats enabled, but temporarily unavailable
+adservice | 2024-11-18T05:17:54Z AdService starting.
+adservice | 2024-11-18T05:17:54Z Tracing enabled but temporarily unavailable
+adservice | 2024-11-18T05:17:54Z See https://github.com/GoogleCloudPlatform/microservices-demo/issues/422 for more info.
+adservice | 2024-11-18T05:17:54Z Tracing enabled - Stackdriver exporter initialized.
+shippingservice | 2024-11-18T05:17:54Z [GetQuote] completed request
+currencyservice | 2024-11-18T05:17:54Z conversion request successful
+cartservice | 2024-11-18T05:17:54Z GetCartAsync called with userId=0ae6d9b6-4e7f-4d38-a0eb-042389dcac30
+frontend | 2024-11-18T05:17:54Z serving product page
+frontend | 2024-11-18T05:17:55Z failed to retrieve ads
+frontend | 2024-11-18T05:17:55Z failed to retrieve ads
+recommendationservice | 2024-11-18T05:17:55Z [Recv ListRecommendations] product_ids=['L9ECAV7KIM', '9SIQT8TOJO', '6E92ZMYYFZ', '66VCHSJNUP', '1YMWWN1N4O']
+adservice | 2024-11-18T05:17:55Z Exception in thread "main" java.io.IOException: Failed to bind to address 0.0.0.0/0.0.0.0:15000
+  	at io.grpc.netty.NettyServer.start(NettyServer.java:333)
+  	at io.grpc.internal.ServerImpl.start(ServerImpl.java:185)
+  	at io.grpc.internal.ServerImpl.start(ServerImpl.java:94)
+  	at hipstershop.AdService.start(AdService.java:63)
+  	at hipstershop.AdService.main(AdService.java:236)
+adservice | 2024-11-18T05:17:55Z Caused by: java.net.BindException: Address in use
+  	at java.base/sun.nio.ch.Net.bind0(Native Method)
+  	at java.base/sun.nio.ch.Net.bind(Unknown Source)
+  	at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(Unknown Source)
+  	at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(Unknown Source)
+  	at io.netty.channel.socket.nio.NioServerSocketChannel.doBind(NioServerSocketChannel.java:141)
+  	at io.netty.channel.AbstractChannel$AbstractUnsafe.bind(AbstractChannel.java:562)
+  	at io.netty.channel.DefaultChannelPipeline$HeadContext.bind(DefaultChannelPipeline.java:1334)
+  	at io.netty.channel.AbstractChannelHandlerContext.invokeBind(AbstractChannelHandlerContext.java:600)
+  	at io.netty.channel.AbstractChannelHandlerContext.bind(AbstractChannelHandlerContext.java:579)
+  	at io.netty.channel.DefaultChannelPipeline.bind(DefaultChannelPipeline.java:973)
+  	at io.netty.channel.AbstractChannel.bind(AbstractChannel.java:260)
+  	at io.netty.bootstrap.AbstractBootstrap$2.run(AbstractBootstrap.java:356)
+  	at io.netty.util.concurrent.AbstractEventExecutor.runTask(AbstractEventExecutor.java:173)
+  	at io.netty.util.concurrent.AbstractEventExecutor.safeExecute(AbstractEventExecutor.java:166)
+  	at io.netty.util.concurrent.SingleThreadEventExecutor.runAllTasks(SingleThreadEventExecutor.java:470)
+  	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:569)
+  	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+  	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+  	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T05:17:55Z failed to retrieve ads
+shippingservice | 2024-11-18T05:17:55Z [GetQuote] completed request
+shippingservice | 2024-11-18T05:17:55Z [GetQuote] completed request
+currencyservice | 2024-11-18T05:17:55Z Getting supported currencies...
+currencyservice | 2024-11-18T05:17:56Z conversion request successful
+frontend | 2024-11-18T05:17:56Z failed to retrieve ads
+frontend | 2024-11-18T05:17:56Z view user cart
+frontend | 2024-11-18T05:17:56Z failed to retrieve ads
+frontend | 2024-11-18T05:17:56Z request started
+frontend | 2024-11-18T05:17:56Z failed to retrieve ads
+frontend | 2024-11-18T05:17:56Z failed to retrieve ads
+frontend | 2024-11-18T05:17:57Z request started
+frontend | 2024-11-18T05:17:57Z failed to retrieve ads
+recommendationservice | 2024-11-18T05:17:58Z [Recv ListRecommendations] product_ids=['OLJCESPC7Z', 'L9ECAV7KIM', '2ZYFJ3GM2N', '9SIQT8TOJO', 'LS4PSXUNUM']
+frontend | 2024-11-18T05:17:58Z failed to retrieve ads
+shippingservice | 2024-11-18T05:17:58Z [GetQuote] completed request
+currencyservice | 2024-11-18T05:17:59Z conversion request successful
+frontend | 2024-11-18T05:17:59Z failed to retrieve ads
+recommendationservice | 2024-11-18T05:17:59Z [Recv ListRecommendations] product_ids=['2ZYFJ3GM2N', '66VCHSJNUP', 'OLJCESPC7Z', 'LS4PSXUNUM', 'L9ECAV7KIM']
+frontend | 2024-11-18T05:17:59Z home
+currencyservice | 2024-11-18T05:17:59Z conversion request successful
+frontend | 2024-11-18T05:17:59Z failed to retrieve ads
+frontend | 2024-11-18T05:17:59Z failed to retrieve ads
+cartservice | 2024-11-18T05:17:59Z GetCartAsync called with userId=cc66be0e-8e02-45b2-add1-49cd8f1b4b03
+frontend | 2024-11-18T05:17:59Z failed to retrieve ads
+currencyservice | 2024-11-18T05:18:00Z conversion request successful
+frontend | 2024-11-18T05:18:00Z failed to retrieve ads
+frontend | 2024-11-18T05:18:00Z serving product page
+frontend | 2024-11-18T05:18:00Z failed to retrieve ads
+frontend | 2024-11-18T05:18:00Z failed to retrieve ads
+frontend | 2024-11-18T05:18:00Z request complete
+frontend | 2024-11-18T05:18:01Z failed to retrieve ads
+currencyservice | 2024-11-18T05:18:02Z conversion request successful
+frontend | 2024-11-18T05:18:02Z failed to retrieve ads
+frontend | 2024-11-18T05:18:02Z failed to retrieve ads
+currencyservice | 2024-11-18T05:18:02Z Getting supported currencies...
+frontend | 2024-11-18T05:18:02Z failed to retrieve ads
+frontend | 2024-11-18T05:18:02Z request complete
+frontend | 2024-11-18T05:18:02Z failed to retrieve ads
+frontend | 2024-11-18T05:18:02Z request started
+frontend | 2024-11-18T05:18:02Z placing order
+paymentservice | 2024-11-18T05:18:02Z PaymentService#Charge invoked with request {"amount":{"currency_code":"TRY","units":"725","nanos":428863340},"credit_card":{"credit_card_number":"4771661032502385","credit_card_cvv":284,"credit_card_expiration_year":2049,"credit_card_expiration_month":6}}
+cartservice | 2024-11-18T05:18:02Z EmptyCartAsync called with userId=f3509d43-91d9-45a0-a174-70f597a55fb4
+recommendationservice | 2024-11-18T05:18:03Z [Recv ListRecommendations] product_ids=['1YMWWN1N4O', '9SIQT8TOJO', 'OLJCESPC7Z', '6E92ZMYYFZ', '0PUK6V6EV0']
+frontend | 2024-11-18T05:18:03Z failed to retrieve ads
+frontend | 2024-11-18T05:18:03Z failed to retrieve ads
+cartservice | 2024-11-18T05:18:03Z GetCartAsync called with userId=fd2169a6-17e7-4d0e-9b57-1a8b67c1ae1a
+frontend | 2024-11-18T05:18:03Z failed to retrieve ads
+frontend | 2024-11-18T05:18:03Z failed to retrieve ads
+frontend | 2024-11-18T05:18:03Z serving product page
+frontend | 2024-11-18T05:18:03Z failed to retrieve ads
+cartservice | 2024-11-18T05:18:03Z GetCartAsync called with userId=adf41e5f-12f6-4c40-88a0-a1bcf421e416
+frontend | 2024-11-18T05:18:03Z failed to retrieve ads
+frontend | 2024-11-18T05:18:04Z request started
+frontend | 2024-11-18T05:18:04Z failed to retrieve ads
+currencyservice | 2024-11-18T05:18:04Z conversion request successful
+frontend | 2024-11-18T05:18:04Z failed to retrieve ads
+currencyservice | 2024-11-18T05:18:04Z Getting supported currencies...
+frontend | 2024-11-18T05:18:04Z failed to retrieve ads
+frontend | 2024-11-18T05:18:04Z failed to retrieve ads
+frontend | 2024-11-18T05:18:04Z request started
+frontend | 2024-11-18T05:18:04Z failed to retrieve ads
+shippingservice | 2024-11-18T05:18:04Z [GetQuote] received request
+recommendationservice | 2024-11-18T05:18:05Z [Recv ListRecommendations] product_ids=['LS4PSXUNUM', '66VCHSJNUP', '9SIQT8TOJO', '1YMWWN1N4O', 'L9ECAV7KIM']
+frontend | 2024-11-18T05:18:05Z failed to retrieve ads
+currencyservice | 2024-11-18T05:18:05Z conversion request successful
+frontend | 2024-11-18T05:18:05Z failed to retrieve ads
+currencyservice | 2024-11-18T05:18:06Z Getting supported currencies...
+frontend | 2024-11-18T05:18:06Z failed to retrieve ads
+currencyservice | 2024-11-18T05:18:07Z conversion request successful
+frontend | 2024-11-18T05:18:07Z failed to retrieve ads
+frontend | 2024-11-18T05:18:07Z request started
+frontend | 2024-11-18T05:18:07Z request complete
+recommendationservice | 2024-11-18T05:18:07Z [Recv ListRecommendations] product_ids=['1YMWWN1N4O', '2ZYFJ3GM2N', '66VCHSJNUP', '0PUK6V6EV0', 'L9ECAV7KIM']
+frontend | 2024-11-18T05:18:07Z failed to retrieve ads
+frontend | 2024-11-18T05:18:07Z failed to retrieve ads
+frontend | 2024-11-18T05:18:08Z serving product page
+frontend | 2024-11-18T05:18:08Z failed to retrieve ads
+currencyservice | 2024-11-18T05:18:08Z conversion request successful
+frontend | 2024-11-18T05:18:08Z failed to retrieve ads
+cartservice | 2024-11-18T05:18:08Z GetCartAsync called with userId=c216dec4-2181-4773-8cc5-aa587ee59fcc
+frontend | 2024-11-18T05:18:08Z failed to retrieve ads
+frontend | 2024-11-18T05:18:08Z request started
+currencyservice | 2024-11-18T05:18:08Z conversion request successful
+currencyservice | 2024-11-18T05:18:09Z conversion request successful
+frontend | 2024-11-18T05:18:09Z failed to retrieve ads
+shippingservice | 2024-11-18T05:18:09Z [GetQuote] received request
+frontend | 2024-11-18T05:18:10Z failed to retrieve ads
+frontend | 2024-11-18T05:18:10Z serving product page
+frontend | 2024-11-18T05:18:10Z failed to retrieve ads
+frontend | 2024-11-18T05:18:10Z failed to retrieve ads
+frontend | 2024-11-18T05:18:10Z request complete
+frontend | 2024-11-18T05:18:10Z home
+frontend | 2024-11-18T05:18:10Z ENV_PLATFORM is: aws
+frontend | 2024-11-18T05:18:10Z failed to retrieve ads
+frontend | 2024-11-18T05:18:10Z failed to retrieve ads
+currencyservice | 2024-11-18T05:18:10Z Getting supported currencies...
+currencyservice | 2024-11-18T05:18:10Z conversion request successful
+currencyservice | 2024-11-18T05:18:10Z conversion request successful
+frontend | 2024-11-18T05:18:10Z failed to retrieve ads
+shippingservice | 2024-11-18T05:18:11Z [GetQuote] received request
+currencyservice | 2024-11-18T05:18:12Z conversion request successful
+frontend | 2024-11-18T05:18:12Z failed to retrieve ads
+frontend | 2024-11-18T05:18:12Z failed to retrieve ads
+cartservice | 2024-11-18T05:18:12Z AddItemAsync called with userId=33421b66-55b6-413b-9ba9-3230c85c58dc, productId=2ZYFJ3GM2N, quantity=9
+frontend | 2024-11-18T05:18:13Z request complete
+frontend | 2024-11-18T05:18:13Z failed to retrieve ads
+currencyservice | 2024-11-18T05:18:13Z conversion request successful
+frontend | 2024-11-18T05:18:13Z failed to retrieve ads
+frontend | 2024-11-18T05:18:13Z home
+frontend | 2024-11-18T05:18:13Z ENV_PLATFORM is: aws

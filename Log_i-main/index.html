@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Локальное расследование сбоев по журналам приложений">
+  <title>LogPulse RCA — расследование сбоев</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/analytical.css">
+  <script defer src="js/parser.js"></script>
+  <script defer src="js/patterns.js"></script>
+  <script defer src="js/analyzer.js"></script>
+  <script defer src="js/samples.js"></script>
+  <script defer src="js/benchmark.js"></script>
+  <script defer src="js/graph.js"></script>
+  <script defer src="js/scene.js"></script>
+  <script defer src="js/journal.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <div class="environment" aria-hidden="true"><canvas id="flow"></canvas></div>
+  <a class="skip" href="#main">К содержимому</a>
+  <header class="mast">
+    <div class="frame bar">
+      <a class="brand" href="#main" data-home aria-label="LogPulse RCA, на главную">
+        <svg viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M5 17h6l3-7 4 12 3-5h6" fill="none" stroke="var(--paper)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>LogPulse <small>RCA</small></span>
+      </a>
+      <nav id="dots" class="chapter-nav" aria-label="Этапы расследования" hidden>
+        <a href="#result">Вывод</a><a href="#chain">Цепочка</a><a href="#logs">Журнал</a><a href="#recommendations">Рекомендации</a>
+      </nav>
+      <div class="toolbar">
+        <button id="new-file" class="button subtle" hidden>Новый файл</button>
+        <button id="resume" class="button subtle" hidden>К расследованию</button>
+        <details id="export" class="dropdown" hidden>
+          <summary class="button">Экспорт</summary>
+          <div class="popover"><button data-export="json">Отчёт JSON</button><button data-export="md">Отчёт Markdown</button><button data-export="light">Граф SVG · светлый</button><button data-export="dark">Граф SVG · тёмный</button></div>
+        </details>
+        <details id="menu" class="dropdown">
+          <summary class="button">Меню <span class="menu-icon" aria-hidden="true"></span></summary>
+          <div class="popover menu">
+            <div id="menu-links">
+              <a href="#main" data-home>Загрузка</a><a href="#metrics" data-home>Метрики качества</a><a href="#about" data-home>О проекте</a>
+              <button id="open-settings">Настройки</button>
+            </div>
+            <form id="settings" hidden>
+              <button id="back-settings" type="button">Назад в меню</button>
+              <fieldset class="mode-setting">
+                <legend>Режим</legend>
+                <div class="mode-options">
+                  <label><input type="radio" name="mode" value="immersive" checked><span>Погружение</span></label>
+                  <label><input type="radio" name="mode" value="analytical"><span>Аналитика</span></label>
+                </div>
+              </fieldset>
+              <label class="theme-setting" for="theme">
+                <span>Тема: <output id="theme-value" for="theme" aria-hidden="true">Светлая</output></span>
+                <span class="theme-switch">
+                  <input id="theme" name="theme" type="checkbox" role="switch" aria-label="Тёмная тема">
+                  <span class="theme-track" aria-hidden="true"><span class="theme-orb"></span><span class="theme-clouds"></span><span class="theme-stars"></span></span>
+                </span>
+              </label>
+              <label class="setting-check">Анимации
+                <span class="setting-check-control"><input name="motion" type="checkbox"><svg viewBox="-4 -4 72 72" aria-hidden="true"><path d="M0 16V56A8 8 90 0 0 8 64H56A8 8 90 0 0 64 56V8A8 8 90 0 0 56 0H8A8 8 90 0 0 0 8V16L32 48 64 16V8A8 8 90 0 0 56 0H8A8 8 90 0 0 0 8V56A8 8 90 0 0 8 64H56A8 8 90 0 0 64 56V16" pathLength="575.0541381835938"/></svg></span>
+              </label>
+              <label class="range" id="intensity-setting">Интенсивность движения <output id="intensity-value">72%</output>
+                <span class="setting-level"><input name="intensity" type="range" min="0" max="100"></span>
+              </label>
+              <label class="setting-check">Реакция на курсор
+                <span class="setting-check-control"><input name="pointer" type="checkbox"><svg viewBox="-4 -4 72 72" aria-hidden="true"><path d="M0 16V56A8 8 90 0 0 8 64H56A8 8 90 0 0 64 56V8A8 8 90 0 0 56 0H8A8 8 90 0 0 0 8V16L32 48 64 16V8A8 8 90 0 0 56 0H8A8 8 90 0 0 0 8V56A8 8 90 0 0 8 64H56A8 8 90 0 0 64 56V16" pathLength="575.0541381835938"/></svg></span>
+              </label>
+              <label class="setting-check">Поток данных
+                <span class="setting-check-control"><input name="flow" type="checkbox"><svg viewBox="-4 -4 72 72" aria-hidden="true"><path d="M0 16V56A8 8 90 0 0 8 64H56A8 8 90 0 0 64 56V8A8 8 90 0 0 56 0H8A8 8 90 0 0 0 8V16L32 48 64 16V8A8 8 90 0 0 56 0H8A8 8 90 0 0 0 8V56A8 8 90 0 0 8 64H56A8 8 90 0 0 64 56V16" pathLength="575.0541381835938"/></svg></span>
+              </label>
+              <label class="setting-check">Навигация по этапам
+                <span class="setting-check-control"><input name="navigation" type="checkbox"><svg viewBox="-4 -4 72 72" aria-hidden="true"><path d="M0 16V56A8 8 90 0 0 8 64H56A8 8 90 0 0 64 56V8A8 8 90 0 0 56 0H8A8 8 90 0 0 0 8V16L32 48 64 16V8A8 8 90 0 0 56 0H8A8 8 90 0 0 0 8V56A8 8 90 0 0 8 64H56A8 8 90 0 0 64 56V16" pathLength="575.0541381835938"/></svg></span>
+              </label>
+              <label class="range">Порог уверенности <output id="threshold-value">70%</output>
+                <span class="setting-level"><input name="threshold" type="range" min="0" max="100"></span>
+              </label>
+              <label class="range">Шрифт журнала <output id="font-value">13 px</output>
+                <span class="setting-level"><input name="font" type="range" min="10" max="22"></span>
+              </label>
+              <pre class="font-preview">INFO  [api] ready
+WARN  [db-pool] slow query</pre>
+              <label class="setting-check">Номера строк
+                <span class="setting-check-control"><input name="numbers" type="checkbox"><svg viewBox="-4 -4 72 72" aria-hidden="true"><path d="M0 16V56A8 8 90 0 0 8 64H56A8 8 90 0 0 64 56V8A8 8 90 0 0 56 0H8A8 8 90 0 0 0 8V16L32 48 64 16V8A8 8 90 0 0 56 0H8A8 8 90 0 0 0 8V56A8 8 90 0 0 8 64H56A8 8 90 0 0 64 56V16" pathLength="575.0541381835938"/></svg></span>
+              </label>
+              <label class="setting-check">Перенос строк
+                <span class="setting-check-control"><input name="wrap" type="checkbox"><svg viewBox="-4 -4 72 72" aria-hidden="true"><path d="M0 16V56A8 8 90 0 0 8 64H56A8 8 90 0 0 64 56V8A8 8 90 0 0 56 0H8A8 8 90 0 0 0 8V16L32 48 64 16V8A8 8 90 0 0 56 0H8A8 8 90 0 0 0 8V56A8 8 90 0 0 8 64H56A8 8 90 0 0 64 56V16" pathLength="575.0541381835938"/></svg></span>
+              </label>
+              <button type="reset">Сбросить настройки</button>
+            </form>
+          </div>
+        </details>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <div id="home">
+    <section class="hero scene" id="upload" tabindex="-1" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <div>
+          <h1 id="hero-title">У каждого<br>сбоя <em>есть</em><br>причина.</h1>
+          <p class="intro">От первой аномалии до последней ошибки. Восстановите ход событий по журналу приложения.</p>
+        </div>
+        <div class="upload-area">
+          <div class="upload" id="drop">
+            <button type="button" class="upload-trigger" id="upload-trigger" aria-controls="upload-actions" aria-expanded="false">
+              <span id="drop-title">Начать расследование</span>
+            </button>
+            <div class="upload-actions" id="upload-actions" inert>
+              <button type="button" id="toggle-paste" aria-controls="paste" aria-expanded="false"><span>Вставить текст</span></button>
+              <button type="button" id="choose"><span>Выбрать файл</span></button>
+            </div>
+            <span class="drop-prompt" aria-hidden="true">Отпустите файл</span>
+          </div>
+          <input type="file" id="file" accept=".log,.txt" hidden>
+          <form id="paste" hidden>
+            <label for="source">Текст журнала</label>
+            <textarea id="source" rows="5" spellcheck="false"></textarea>
+            <div class="paste-actions"><button class="button primary">Анализировать</button><button class="button subtle" type="reset">Очистить</button></div>
+          </form>
+          <p id="upload-feedback" class="feedback" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="hero-foot"><a class="scene-link icon-only" href="#about" data-scene-link aria-label="О проекте"><span class="scene-arrow" aria-hidden="true"></span></a><button type="button" class="demo-link" id="hero-demo">Открыть пример <span aria-hidden="true">↗</span></button></div>
+    </section>
+    <section class="about scene scene-dark" id="about" tabindex="-1" aria-labelledby="about-title">
+      <div class="frame about-grid">
+        <div><p class="eyebrow">О проекте</p><h2 id="about-title">От симптома<br>к источнику.</h2></div>
+        <div><p>LogPulse RCA сопоставляет время, компоненты и идентификаторы запросов. Вы можете проследить, как проблема передалась между сервисами, и сверить вывод с исходным журналом.</p><p>Командный проект по кейсу Сбера «Поиск причины сбоя по логам приложения».</p><ul class="team"><li>Матвей · координация, интеграция и защита</li><li>Артём · движок анализа</li><li>Дима · интерфейс</li><li>Настикс · данные и метрики</li><li>Света · тексты постера и ручное тестирование</li></ul></div>
+      </div>
+      <a class="scene-link" href="#metrics" data-scene-link><span class="scene-arrow" aria-hidden="true"></span>Метрики качества</a>
+    </section>
+    <section class="benchmark scene" id="metrics" tabindex="-1" aria-labelledby="metrics-title"><div class="frame">
+      <div class="section-top"><div><p class="eyebrow">Эталонные сценарии</p><h2 id="metrics-title">Метрики качества</h2></div><button id="run-benchmark" class="button">Запустить проверку</button></div>
+      <p>Проверка статуса, компонента-источника и номера строки на встроенных кейсах.</p>
+      <button id="try-demo" class="text-button">Открыть пример</button>
+      <div id="benchmark-output" aria-live="polite"></div>
+      </div>
+      <a class="scene-link" href="#upload" data-scene-link><span class="scene-arrow up" aria-hidden="true"></span>К загрузке</a>
+    </section>
+    </div>
+    <div id="investigation" class="investigation" hidden>
+
+      <div class="workspace">
+        <section id="result" class="stage scene result-scene" tabindex="-1" aria-labelledby="result-title">
+          <div class="frame scene-grid"><div id="result-summary"></div><div id="root-preview"></div></div>
+          <div class="frame analytical-only" id="analysis-summary"></div>
+          <a class="scene-link icon-only" href="#chain" data-scene-link aria-label="К анатомии сбоя"><span class="scene-arrow" aria-hidden="true"></span></a>
+        </section>
+        <section id="chain" class="stage scene chain-scene scene-dark" tabindex="-1" aria-labelledby="chain-title"><div class="frame immersive-chain">
+          <div class="chain-layout">
+            <div class="chain-focus">
+              <h2 id="chain-title">Анатомия сбоя.</h2>
+              <div class="graph-tools" id="graph-tools">
+                <div class="segmented" aria-label="Представление цепочки"><button data-view="graph" aria-pressed="true">Граф</button><button data-view="list" aria-pressed="false">Список</button></div>
+                <div class="segmented" id="zoom" aria-label="Масштаб графа"><button data-zoom="out" aria-label="Уменьшить">−</button><button data-zoom="reset">100%</button><button data-zoom="in" aria-label="Увеличить">+</button></div>
+              </div>
+              <div class="replay-caption" id="replay-caption" hidden>
+                <span id="replay-count"></span><strong id="replay-component"></strong>
+              </div>
+              <div id="graph-scroller" class="graph-scroller" tabindex="0" aria-label="Прокручиваемая схема событий"><div id="graph"></div></div>
+              <div class="replay-footer" id="replay-footer" hidden>
+                <div class="replay-progress" aria-hidden="true"></div>
+                <a href="#logs" data-scene-link>Весь журнал</a>
+              </div>
+            </div>
+            <ol id="event-list" class="event-list" hidden></ol>
+          </div>
+          <div class="chain-notes">
+            <p id="chain-description"></p>
+            <div id="event-detail" class="event-detail" aria-live="polite"></div>
+          </div>
+        </div>
+        <div class="frame analytical-only" id="analysis-chain"></div>
+        <a class="scene-link" href="#logs" data-scene-link><span class="scene-arrow" aria-hidden="true"></span>Исходные логи</a>
+        </section>
+        <section id="logs" class="stage scene light-scene" tabindex="-1" aria-labelledby="logs-title"><div class="frame">
+          <div class="journal-heading"><h2 id="logs-title"><span class="immersive-only">Исходные логи.</span><span class="analytical-only">Исходный лог</span></h2><p id="journal-file" class="journal-file"></p></div>
+          <details class="evidence-fold"><summary>Подтверждающие строки</summary><div id="evidence"></div></details>
+          <p class="analytical-only analysis-legend"><span>Мятный — первопричина</span><span>Оливковый — предвестник</span><span>Терракотовый — каскад</span></p>
+          <div class="log-controls">
+            <div class="analytical-only filter-pills" role="group" aria-label="Фильтр журнала">
+              <button type="button" class="button" data-log-filter="all" aria-pressed="true">Все</button>
+              <button type="button" class="button" data-log-filter="evidence" aria-pressed="false">Ключевые</button>
+              <button type="button" class="button" data-log-filter="anomaly" aria-pressed="false">WARN / ERROR</button>
+            </div>
+            <label>Поиск <input id="query" type="search" placeholder="Текст, компонент, ID"></label>
+            <label class="immersive-only">Строки <select id="filter"><option value="all">Все уровни</option><option value="evidence">Ключевые</option><option value="anomaly">Ошибки и предупреждения</option></select></label>
+            <form id="jump"><label>Номер строки <input id="line" type="number" min="1" step="1" required></label><button class="button">Перейти</button></form>
+          </div>
+          <p id="log-count" class="log-count" role="status"></p>
+          <div id="journal" class="journal" role="region" aria-label="Строки исходного журнала" tabindex="0"><div id="log-body"></div></div>
+        </div>
+        <a class="scene-link" href="#recommendations" data-scene-link><span class="scene-arrow" aria-hidden="true"></span>Рекомендации</a>
+        </section>
+        <section id="recommendations" class="stage scene light-scene advice-scene" tabindex="-1" aria-labelledby="advice-title"><div class="frame"><h2 id="advice-title">Рекомендации</h2><p id="advice-context" hidden></p><ol id="advice" class="advice"></ol><p id="advice-empty" hidden>Движок не вернул рекомендаций для этого журнала.</p></div>
+          <a class="scene-link" href="#result" data-scene-link><span class="scene-arrow up" aria-hidden="true"></span>К результату</a>
+        </section>
+      </div>
+    </div>
+  </main>
+  <footer class="frame footer"><strong>LogPulse RCA</strong><span>Логи остаются на вашем устройстве</span></footer>
+</body>
+</html>

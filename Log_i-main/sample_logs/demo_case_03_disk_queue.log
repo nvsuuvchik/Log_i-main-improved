@@ -1,0 +1,8 @@
+{"timestamp":"2026-11-28T18:20:01Z","level":"INFO","service":"report-api","message":"Accepted export batch","trace_id":"tr-550"}
+{"timestamp":"2026-11-28T18:20:02Z","level":"INFO","service":"storage-node","message":"Writing WAL segment 00412"}
+{"timestamp":"2026-11-28T18:20:03Z","level":"WARN","service":"storage-node","message":"Disk usage critical: 97% used on /var/lib/kafka"}
+{"timestamp":"2026-11-28T18:20:04Z","level":"INFO","service":"metrics-agent","message":"Healthcheck ping ok"}
+{"timestamp":"2026-11-28T18:20:05Z","level":"FATAL","service":"storage-node","message":"Failed to flush WAL segment: ENOSPC no space left on device","trace_id":"tr-550"}
+{"timestamp":"2026-11-28T18:20:06Z","level":"ERROR","service":"kafka-broker","message":"Broker unavailable: storage-node write failed, leader stepped down","trace_id":"tr-550"}
+{"timestamp":"2026-11-28T18:20:07Z","level":"ERROR","service":"notification-worker","message":"Failed to publish event to kafka-broker: timeout waiting for ack","trace_id":"tr-550"}
+{"timestamp":"2026-11-28T18:20:08Z","level":"ERROR","service":"report-api","message":"Export request failed with 502 Bad Gateway after notification-worker error","trace_id":"tr-550"}

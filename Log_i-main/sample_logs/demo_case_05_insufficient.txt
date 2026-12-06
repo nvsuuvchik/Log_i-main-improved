@@ -1,0 +1,2 @@
+2026-11-28 12:00:01 INFO Startup
+2026-11-28 12:00:02 ERROR Request failed (500 Internal Server Error)

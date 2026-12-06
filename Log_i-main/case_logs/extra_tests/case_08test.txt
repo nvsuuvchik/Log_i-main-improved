@@ -1,0 +1,22 @@
+2026-11-18T16:00:00.100Z INFO  service=catalog-api component=Startup traceId=- event=application_started message="Сервис каталога запущен" version="5.2"
+2026-11-18T16:00:00.300Z INFO  service=catalog-api component=HttpClient traceId=- event=client_configured message="Настроен клиент сервиса рекомендаций" target="reco-engine" maxRetries=5 backoffMs=0
+2026-11-18T16:00:00.500Z INFO  service=catalog-api component=Http traceId=h-001 event=request_started message="Запрос карточки товара" path="/products/42"
+2026-11-18T16:00:00.700Z INFO  service=catalog-api component=RecoClient traceId=h-001 event=reco_request message="Запрос похожих товаров" attempt=1
+2026-11-18T16:00:00.800Z INFO  service=catalog-api component=RecoClient traceId=h-001 event=reco_response message="Рекомендации получены" status=200 durationMs=100
+2026-11-18T16:00:00.900Z INFO  service=catalog-api component=Http traceId=h-001 event=request_completed message="Карточка товара отдана" status=200
+2026-11-18T16:00:01.200Z WARN  service=catalog-api component=FeatureFlags traceId=- event=flag_updated message="Включён новый блок промо-акций на странице" flag="showPromoBanner" value=true
+2026-11-18T16:00:01.500Z INFO  service=catalog-api component=Http traceId=h-002 event=request_started message="Запрос карточки товара" path="/products/99"
+2026-11-18T16:00:01.600Z INFO  service=catalog-api component=RecoClient traceId=h-002 event=reco_request message="Запрос похожих товаров" attempt=1
+2026-11-18T16:00:02.600Z WARN  service=catalog-api component=RecoClient traceId=h-002 event=reco_timeout message="Таймаут ответа от reco-engine (кратковременный всплеск GC)" attempt=1
+2026-11-18T16:00:02.601Z INFO  service=catalog-api component=RecoClient traceId=h-002 event=reco_request message="Повторный запрос похожих товаров" attempt=2
+2026-11-18T16:00:02.602Z INFO  service=catalog-api component=RecoClient traceId=h-002 event=reco_request message="Повторный запрос похожих товаров" attempt=3
+2026-11-18T16:00:02.603Z INFO  service=catalog-api component=RecoClient traceId=h-002 event=reco_request message="Повторный запрос похожих товаров" attempt=4
+2026-11-18T16:00:02.604Z INFO  service=catalog-api component=RecoClient traceId=h-002 event=reco_request message="Повторный запрос похожих товаров" attempt=5
+2026-11-18T16:00:02.605Z INFO  service=catalog-api component=RecoClient traceId=h-002 event=reco_request message="Повторный запрос похожих товаров" attempt=6
+2026-11-18T16:00:02.700Z ERROR service=catalog-api component=RecoClient traceId=h-002 event=reco_overloaded message="Сервис reco-engine отклонил запросы: слишком много одновременных соединений (503)"
+2026-11-18T16:00:02.800Z ERROR service=catalog-api component=ProductService traceId=h-002 event=product_load_failed message="Не удалось собрать карточку товара: ошибка блока рекомендаций"
+2026-11-18T16:00:02.900Z ERROR service=catalog-api component=Http traceId=h-002 event=request_completed message="Внутренняя ошибка сервера" status=500
+2026-11-18T16:00:03.100Z INFO  service=catalog-api component=Http traceId=h-003 event=request_started message="Запрос карточки товара" path="/products/15"
+2026-11-18T16:00:03.200Z ERROR service=catalog-api component=RecoClient traceId=h-003 event=reco_overloaded message="Сервис reco-engine недоступен (503), запущено 5 мгновенных ретраев"
+2026-11-18T16:00:03.400Z ERROR service=catalog-api component=Http traceId=h-003 event=request_completed message="Внутренняя ошибка сервера" status=500
+2026-11-18T16:00:03.600Z INFO  service=catalog-api component=Http traceId=h-004 event=request_completed message="Проверка состояния" path="/health" status=200

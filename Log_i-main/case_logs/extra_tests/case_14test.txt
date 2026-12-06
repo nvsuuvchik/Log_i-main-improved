@@ -1,0 +1,15 @@
+2026-11-18T22:00:00.100Z INFO  service=receipt-worker component=Startup traceId=- event=application_started message="Сервис формирования чеков запущен" version="1.7"
+2026-11-18T22:00:00.300Z INFO  service=receipt-worker component=DiskMonitor traceId=- event=volume_stats message="Проверка дискового раздела" mount="/var/spool/receipts" freeSpaceGb=48.5 totalInodes=100000 freeInodes=12
+2026-11-18T22:00:00.500Z INFO  service=receipt-worker component=Http traceId=s-001 event=request_started message="Запрос на регистрацию чека" path="/receipts" orderId=9001
+2026-11-18T22:00:00.700Z INFO  service=receipt-worker component=SpoolWriter traceId=s-001 event=temp_file_created message="Создан временный файл чека (не удаляется после отправки)" file="/var/spool/receipts/tmp_9001.xml" sizeBytes=412
+2026-11-18T22:00:00.900Z INFO  service=receipt-worker component=Http traceId=s-001 event=request_completed message="Чек зарегистрирован" status=201
+2026-11-18T22:00:01.100Z WARN  service=receipt-worker component=OfdClient traceId=- event=slow_response message="Повышенная задержка ответа от оператора фискальных данных" latencyMs=420
+2026-11-18T22:00:01.300Z INFO  service=receipt-worker component=BatchImporter traceId=- event=batch_loaded message="Загружен пакет ночных транзакций для фискализации" count=15
+2026-11-18T22:00:02.400Z INFO  service=receipt-worker component=SpoolWriter traceId=- event=batch_progress message="Обработано 11 чеков из пакета, создано 11 файлов по ~400 байт"
+2026-11-18T22:00:02.600Z ERROR service=receipt-worker component=SpoolWriter traceId=- event=file_create_failed message="Не удалось создать файл чека: No space left on device" code="ENOSPC" path="/var/spool/receipts/tmp_9013.xml"
+2026-11-18T22:00:02.800Z INFO  service=receipt-worker component=DiskMonitor traceId=- event=volume_stats message="Проверка дискового раздела после ошибки" mount="/var/spool/receipts" freeSpaceGb=48.5 totalInodes=100000 freeInodes=0
+2026-11-18T22:00:03.000Z INFO  service=receipt-worker component=Http traceId=s-002 event=request_started message="Запрос на регистрацию чека" path="/receipts" orderId=9014
+2026-11-18T22:00:03.200Z ERROR service=receipt-worker component=SpoolWriter traceId=s-002 event=file_create_failed message="Не удалось создать файл чека: No space left on device" code="ENOSPC"
+2026-11-18T22:00:03.400Z ERROR service=receipt-worker component=ReceiptService traceId=s-002 event=fiscalization_failed message="Ошибка сохранения временного файла чека"
+2026-11-18T22:00:03.600Z ERROR service=receipt-worker component=Http traceId=s-002 event=request_completed message="Внутренняя ошибка сервера" status=500
+2026-11-18T22:00:03.800Z INFO  service=receipt-worker component=Http traceId=s-003 event=request_completed message="Проверка работоспособности" path="/health" status=200

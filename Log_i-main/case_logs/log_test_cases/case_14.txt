@@ -1,0 +1,20 @@
+2026-11-19T15:00:00.100Z INFO  service=checkout-app component=Startup traceId=- event=application_started message="Сервис оформления заказов запущен"
+2026-11-19T15:00:00.200Z INFO  service=checkout-app component=Http traceId=n-001 event=request_started message="Получен запрос" path="/checkout"
+2026-11-19T15:00:00.230Z INFO  service=pricing-service component=PriceApi traceId=n-001 event=price_calculated message="Цена рассчитана" durationMs=22
+2026-11-19T15:00:00.260Z INFO  service=checkout-app component=Http traceId=n-001 event=request_completed message="Заказ оформлен" status=201
+2026-11-19T15:00:00.500Z INFO  service=checkout-app component=Http traceId=n-002 event=request_started message="Получен запрос" path="/checkout"
+2026-11-19T15:00:00.520Z ERROR service=checkout-app component=MetricsExporter traceId=- event=metrics_push_failed message="Сервер метрик недоступен" dependency="metrics-store"
+2026-11-19T15:00:00.540Z INFO  service=checkout-app component=MetricsExporter traceId=- event=retry_scheduled message="Отправка метрик отложена" delayMs=660 blocking=false
+2026-11-19T15:00:00.570Z INFO  service=checkout-app component=PricingClient traceId=n-002 event=pricing_request_sent message="Запрошена цена" timeoutMs=1000
+2026-11-19T15:00:00.600Z INFO  service=pricing-service component=PriceApi traceId=n-002 event=request_started message="Запрошен расчёт" path="/price"
+2026-11-19T15:00:00.620Z INFO  service=pricing-service component=Config traceId=- event=config_applied message="Обновлена конфигурация налогообложения" region="EU" oldTable="tax-2026" newTable="tax-2027"
+2026-11-19T15:00:00.650Z WARN  service=pricing-service component=TaxRepository traceId=n-002 event=tax_rule_missing message="Правило для региона не найдено" table="tax-2027" region="EU"
+2026-11-19T15:00:00.670Z ERROR service=pricing-service component=PriceApi traceId=n-002 event=request_completed message="Расчёт цены невозможен" status=500
+2026-11-19T15:00:00.690Z ERROR service=checkout-app component=PricingClient traceId=n-002 event=upstream_request_failed message="Сервис расчёта цены вернул ошибку" dependencyStatus=500
+2026-11-19T15:00:00.710Z ERROR service=checkout-app component=Http traceId=n-002 event=request_completed message="Заказ не оформлен" status=502
+2026-11-19T15:00:00.900Z INFO  service=checkout-app component=Http traceId=n-003 event=request_started message="Получен запрос" path="/checkout"
+2026-11-19T15:00:00.930Z WARN  service=pricing-service component=TaxRepository traceId=n-003 event=tax_rule_missing message="Правило для региона не найдено" table="tax-2027" region="EU"
+2026-11-19T15:00:00.950Z ERROR service=pricing-service component=PriceApi traceId=n-003 event=request_completed message="Расчёт цены невозможен" status=500
+2026-11-19T15:00:00.970Z ERROR service=checkout-app component=Http traceId=n-003 event=request_completed message="Заказ не оформлен" status=502
+2026-11-19T15:00:01.200Z ERROR service=checkout-app component=MetricsExporter traceId=- event=metrics_push_failed message="Повторная отправка метрик не удалась" blocking=false
+2026-11-19T15:00:01.400Z INFO  service=checkout-app component=Http traceId=n-004 event=request_completed message="Каталог доступен" path="/catalog" status=200

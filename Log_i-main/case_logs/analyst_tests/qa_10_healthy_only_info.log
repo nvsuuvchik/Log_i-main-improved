@@ -1,0 +1,7 @@
+2026-11-20T12:00:00.100Z INFO  service=shop-app component=Startup traceId=- event=application_started message="Сервис запущен"
+2026-11-20T12:00:00.300Z INFO  service=shop-app component=Http traceId=h-001 event=request_started method="GET" path="/catalog"
+2026-11-20T12:00:00.400Z INFO  service=shop-app component=DbClient traceId=h-001 event=query_completed durationMs=12
+2026-11-20T12:00:00.500Z INFO  service=shop-app component=Http traceId=h-001 event=request_completed status=200
+2026-11-20T12:00:01.000Z INFO  service=shop-app component=Http traceId=h-002 event=request_started method="POST" path="/cart"
+2026-11-20T12:00:01.200Z INFO  service=shop-app component=Http traceId=h-002 event=request_completed status=201
+2026-11-20T12:00:02.000Z INFO  service=shop-app component=Heartbeat traceId=- event=application_running uptimeMs=2000

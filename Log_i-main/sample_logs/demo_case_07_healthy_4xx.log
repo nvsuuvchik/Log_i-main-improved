@@ -1,0 +1,6 @@
+2026-11-20T12:10:00.100Z INFO  service=portal component=Startup traceId=- event=application_started message="Сервис запущен"
+2026-11-20T12:10:00.500Z WARN  service=portal component=Validation traceId=v-1 event=request_rejected message="Не заполнено поле email" status=400
+2026-11-20T12:10:00.900Z WARN  service=portal component=Router traceId=v-2 event=route_not_found message="Страница не найдена" status=404
+2026-11-20T12:10:01.200Z WARN  service=portal component=TemplateCache traceId=- event=cache_miss message="Шаблон отсутствует в кеше"
+2026-11-20T12:10:01.500Z WARN  service=portal component=Validation traceId=v-3 event=request_rejected message="Неверный формат телефона" status=422
+2026-11-20T12:10:02.000Z INFO  service=portal component=Http traceId=v-4 event=request_completed status=200

@@ -1,0 +1,17 @@
+2026-11-19T14:00:00.100Z INFO  service=media-app component=Startup traceId=- event=application_started message="Сервис обработки изображений запущен"
+2026-11-19T14:00:00.200Z INFO  service=media-app component=MemoryMonitor traceId=- event=memory_state message="Использование heap" usedBytes=67108864 maxBytes=268435456
+2026-11-19T14:00:00.300Z INFO  service=media-app component=Http traceId=m-001 event=request_started message="Запрошена обработка изображения" path="/resize" bytes=32768
+2026-11-19T14:00:00.350Z INFO  service=media-app component=ImageProcessor traceId=m-001 event=image_processed message="Изображение обработано" durationMs=42
+2026-11-19T14:00:00.370Z INFO  service=media-app component=Http traceId=m-001 event=request_completed message="Результат отправлен" status=200
+2026-11-19T14:00:00.600Z INFO  service=media-app component=Http traceId=m-002 event=request_started message="Запрошена обработка изображения" path="/resize" bytes=8388608
+2026-11-19T14:00:00.620Z INFO  service=media-app component=ImageDecoder traceId=m-002 event=image_header_read message="Прочитаны размеры изображения" width=12000 height=10000 channels=4
+2026-11-19T14:00:00.640Z INFO  service=media-app component=ImageDecoder traceId=m-002 event=buffer_allocation_started message="Запрошен буфер декодирования" requestedBytes=480000000
+2026-11-19T14:00:00.660Z WARN  service=media-app component=GcMonitor traceId=- event=gc_completed message="Выполнена сборка мусора" beforeBytes=100663296 afterBytes=67108864 maxBytes=268435456
+2026-11-19T14:00:00.680Z ERROR service=media-app component=ImageDecoder traceId=m-002 event=allocation_failed message="Не удалось выделить буфер" exception="OutOfMemoryError" requestedBytes=480000000
+2026-11-19T14:00:00.700Z ERROR service=media-app component=ImageProcessor traceId=m-002 event=image_processing_failed message="Обработка прервана"
+2026-11-19T14:00:00.720Z ERROR service=media-app component=Http traceId=m-002 event=request_completed message="Ошибка обработки изображения" status=500
+2026-11-19T14:00:00.900Z INFO  service=media-app component=Http traceId=m-003 event=request_started message="Запрошена обработка изображения" path="/resize" bytes=65536
+2026-11-19T14:00:00.960Z INFO  service=media-app component=ImageProcessor traceId=m-003 event=image_processed message="Изображение обработано" durationMs=48
+2026-11-19T14:00:00.980Z INFO  service=media-app component=Http traceId=m-003 event=request_completed message="Результат отправлен" status=200
+2026-11-19T14:00:01.100Z INFO  service=media-app component=MemoryMonitor traceId=- event=memory_state message="Использование heap после обработки" usedBytes=69206016 maxBytes=268435456
+2026-11-19T14:00:01.300Z INFO  service=media-app component=Http traceId=m-004 event=request_completed message="Проверка жизни сервиса" path="/health" status=200

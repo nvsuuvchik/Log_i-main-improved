@@ -1,0 +1,6 @@
+2026-11-20T15:00:00.100Z INFO  service=orders-app component=Startup traceId=- event=application_started message="Сервис запущен"
+2026-11-20T15:00:00.500Z INFO  service=orders-app component=DbClient traceId=n-1 event=query_completed host="10.10.0.11" status=200
+2026-11-20T15:00:01.000Z INFO  service=orders-app component=Http traceId=n-1 event=request_completed status=200
+2026-11-20T15:00:02.000Z INFO  service=orders-app component=DbCluster traceId=- event=failover_completed message="Выполнен failover мастера БД" oldIp="10.10.0.11" newIp="10.10.0.12"
+2026-11-20T15:00:03.000Z ERROR service=orders-app component=DbClient traceId=n-2 event=connect_failed message="Connection refused to 10.10.0.11:5432" ip="10.10.0.11" exception="ConnectException"
+2026-11-20T15:00:03.200Z ERROR service=orders-app component=Http traceId=n-2 event=request_completed message="Внутренняя ошибка сервера" status=500

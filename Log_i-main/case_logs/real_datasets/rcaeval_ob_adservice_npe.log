@@ -1,0 +1,1306 @@
+currencyservice | 2024-11-18T04:51:43Z conversion request successful
+frontend | 2024-11-18T04:51:43Z ENV_PLATFORM is: aws
+currencyservice | 2024-11-18T04:51:43Z conversion request successful
+adservice | 2024-11-18T04:51:43Z received ad request (context_words=[])
+currencyservice | 2024-11-18T04:51:43Z conversion request successful
+frontend | 2024-11-18T04:51:43Z request complete
+frontend | 2024-11-18T04:51:43Z request complete
+frontend | 2024-11-18T04:51:43Z request started
+frontend | 2024-11-18T04:51:43Z serving product page
+currencyservice | 2024-11-18T04:51:43Z Getting supported currencies...
+cartservice | 2024-11-18T04:51:43Z GetCartAsync called with userId=49eac425-0b6d-4e41-b8ac-4be1a27aeb58
+currencyservice | 2024-11-18T04:51:43Z conversion request successful
+recommendationservice | 2024-11-18T04:51:43Z [Recv ListRecommendations] product_ids=['66VCHSJNUP', '2ZYFJ3GM2N', '6E92ZMYYFZ', 'OLJCESPC7Z', '1YMWWN1N4O']
+adservice | 2024-11-18T04:51:43Z received ad request (context_words=[footwear])
+frontend | 2024-11-18T04:51:43Z request complete
+frontend | 2024-11-18T04:51:44Z request started
+currencyservice | 2024-11-18T04:51:44Z conversion request successful
+adservice | 2024-11-18T04:51:44Z received ad request (context_words=[])
+currencyservice | 2024-11-18T04:51:44Z conversion request successful
+adservice | 2024-11-18T04:51:44Z received ad request (context_words=[])
+cartservice | 2024-11-18T04:51:45Z GetCartAsync called with userId=82f11995-8adf-4db5-b1c6-416954168927
+adservice | 2024-11-18T04:51:45Z received ad request (context_words=[footwear])
+adservice | 2024-11-18T04:51:45Z received ad request (context_words=[accessories])
+currencyservice | 2024-11-18T04:51:45Z Getting supported currencies...
+adservice | 2024-11-18T04:51:45Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:51:46Z received ad request (context_words=[hair, beauty])
+frontend | 2024-11-18T04:51:46Z home
+adservice | 2024-11-18T04:51:46Z received ad request (context_words=[])
+frontend | 2024-11-18T04:51:46Z request complete
+adservice | 2024-11-18T04:51:47Z received ad request (context_words=[kitchen])
+cartservice | 2024-11-18T04:51:47Z GetCartAsync called with userId=736a09b5-665e-4823-8520-b8602b0bdbff
+adservice | 2024-11-18T04:51:47Z received ad request (context_words=[hair, beauty])
+currencyservice | 2024-11-18T04:51:47Z conversion request successful
+adservice | 2024-11-18T04:51:47Z received ad request (context_words=[])
+cartservice | 2024-11-18T04:51:47Z GetCartAsync called with userId=cc66be0e-8e02-45b2-add1-49cd8f1b4b03
+adservice | 2024-11-18T04:51:47Z received ad request (context_words=[accessories])
+adservice | 2024-11-18T04:51:47Z received ad request (context_words=[])
+frontend | 2024-11-18T04:51:47Z request started
+adservice | 2024-11-18T04:51:47Z received ad request (context_words=[accessories])
+currencyservice | 2024-11-18T04:51:48Z Getting supported currencies...
+recommendationservice | 2024-11-18T04:51:48Z [Recv ListRecommendations] product_ids=['66VCHSJNUP', 'LS4PSXUNUM', '9SIQT8TOJO', '6E92ZMYYFZ', 'L9ECAV7KIM']
+adservice | 2024-11-18T04:51:48Z received ad request (context_words=[hair, beauty])
+currencyservice | 2024-11-18T04:51:48Z conversion request successful
+checkoutservice | 2024-11-18T04:51:48Z payment went through (transaction_id: 4c033477-6bde-4ff0-9501-54226579dda6)
+cartservice | 2024-11-18T04:51:48Z GetCartAsync called with userId=cc66be0e-8e02-45b2-add1-49cd8f1b4b03
+adservice | 2024-11-18T04:51:48Z received ad request (context_words=[hair, beauty])
+adservice | 2024-11-18T04:51:49Z received ad request (context_words=[kitchen])
+currencyservice | 2024-11-18T04:51:49Z Getting supported currencies...
+adservice | 2024-11-18T04:51:49Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:51:50Z received ad request (context_words=[kitchen])
+frontend | 2024-11-18T04:51:50Z serving product page
+adservice | 2024-11-18T04:51:50Z received ad request (context_words=[decor, home])
+adservice | 2024-11-18T04:51:50Z received ad request (context_words=[kitchen])
+frontend | 2024-11-18T04:51:51Z request started
+adservice | 2024-11-18T04:51:51Z received ad request (context_words=[hair, beauty])
+adservice | 2024-11-18T04:51:51Z received ad request (context_words=[hair, beauty])
+frontend | 2024-11-18T04:51:51Z request complete
+adservice | 2024-11-18T04:51:51Z received ad request (context_words=[footwear])
+frontend | 2024-11-18T04:51:51Z request started
+adservice | 2024-11-18T04:51:51Z received ad request (context_words=[accessories])
+currencyservice | 2024-11-18T04:51:51Z conversion request successful
+frontend | 2024-11-18T04:51:51Z request complete
+adservice | 2024-11-18T04:51:52Z received ad request (context_words=[kitchen])
+frontend | 2024-11-18T04:51:52Z view user cart
+currencyservice | 2024-11-18T04:51:52Z conversion request successful
+adservice | 2024-11-18T04:51:52Z received ad request (context_words=[accessories])
+shippingservice | 2024-11-18T04:51:52Z [GetQuote] completed request
+currencyservice | 2024-11-18T04:51:52Z conversion request successful
+frontend | 2024-11-18T04:51:52Z order placed
+currencyservice | 2024-11-18T04:51:52Z conversion request successful
+adservice | 2024-11-18T04:51:53Z received ad request (context_words=[accessories])
+adservice | 2024-11-18T04:51:53Z received ad request (context_words=[])
+frontend | 2024-11-18T04:51:53Z request started
+adservice | 2024-11-18T04:51:53Z received ad request (context_words=[accessories])
+currencyservice | 2024-11-18T04:51:53Z Getting supported currencies...
+checkoutservice | 2024-11-18T04:51:53Z [PlaceOrder] user_id="f3509d43-91d9-45a0-a174-70f597a55fb4" user_currency="JPY"
+paymentservice | 2024-11-18T04:51:53Z PaymentService#Charge invoked with request {"amount":{"currency_code":"JPY","units":"316036","nanos":896950234},"credit_card":{"credit_card_number":"4631712094889754","credit_card_cvv":451,"credit_card_expiration_year":2075,"credit_card_expiration_month":4}}
+paymentservice | 2024-11-18T04:51:53Z Transaction processed: visa ending 9754     Amount: JPY316036.896950234
+emailservice | 2024-11-18T04:51:53Z A request to send order confirmation email to dtaylor@example.com has been received.
+recommendationservice | 2024-11-18T04:51:53Z [Recv ListRecommendations] product_ids=['1YMWWN1N4O', 'LS4PSXUNUM', '2ZYFJ3GM2N', '66VCHSJNUP', '0PUK6V6EV0']
+adservice | 2024-11-18T04:51:53Z received ad request (context_words=[accessories])
+adservice | 2024-11-18T04:51:53Z received ad request (context_words=[accessories])
+cartservice | 2024-11-18T04:51:53Z GetCartAsync called with userId=adf41e5f-12f6-4c40-88a0-a1bcf421e416
+adservice | 2024-11-18T04:51:53Z received ad request (context_words=[])
+frontend | 2024-11-18T04:51:53Z serving product page
+adservice | 2024-11-18T04:51:53Z received ad request (context_words=[accessories])
+adservice | 2024-11-18T04:51:54Z received ad request (context_words=[kitchen])
+frontend | 2024-11-18T04:51:54Z request started
+currencyservice | 2024-11-18T04:51:54Z conversion request successful
+adservice | 2024-11-18T04:51:54Z *** shutting down gRPC ads server since JVM is shutting down
+adservice | 2024-11-18T04:51:54Z *** server shut down
+frontend | 2024-11-18T04:51:55Z failed to retrieve ads
+cartservice | 2024-11-18T04:51:55Z GetCartAsync called with userId=cc66be0e-8e02-45b2-add1-49cd8f1b4b03
+frontend | 2024-11-18T04:51:55Z failed to retrieve ads
+frontend | 2024-11-18T04:51:55Z failed to retrieve ads
+currencyservice | 2024-11-18T04:51:56Z Getting supported currencies...
+frontend | 2024-11-18T04:51:56Z failed to retrieve ads
+frontend | 2024-11-18T04:51:56Z request complete
+frontend | 2024-11-18T04:51:56Z serving product page
+frontend | 2024-11-18T04:51:57Z failed to retrieve ads
+frontend | 2024-11-18T04:51:57Z adding to cart
+frontend | 2024-11-18T04:51:57Z failed to retrieve ads
+currencyservice | 2024-11-18T04:51:57Z conversion request successful
+recommendationservice | 2024-11-18T04:51:57Z [Recv ListRecommendations] product_ids=['LS4PSXUNUM', '2ZYFJ3GM2N', '1YMWWN1N4O', '0PUK6V6EV0', 'L9ECAV7KIM']
+frontend | 2024-11-18T04:51:57Z failed to retrieve ads
+frontend | 2024-11-18T04:51:57Z failed to retrieve ads
+shippingservice | 2024-11-18T04:51:57Z [GetQuote] completed request
+paymentservice | 2024-11-18T04:51:57Z Transaction processed: visa ending 9267     Amount: JPY4688.148606970
+currencyservice | 2024-11-18T04:51:57Z Getting supported currencies...
+frontend | 2024-11-18T04:51:57Z failed to retrieve ads
+currencyservice | 2024-11-18T04:51:58Z Getting supported currencies...
+frontend | 2024-11-18T04:51:58Z failed to retrieve ads
+frontend | 2024-11-18T04:51:58Z failed to retrieve ads
+adservice | 2024-11-18T04:51:58Z Stats enabled, but temporarily unavailable
+adservice | 2024-11-18T04:51:58Z AdService starting.
+adservice | 2024-11-18T04:51:58Z Tracing enabled but temporarily unavailable
+adservice | 2024-11-18T04:51:58Z See https://github.com/GoogleCloudPlatform/microservices-demo/issues/422 for more info.
+adservice | 2024-11-18T04:51:58Z Tracing enabled - Stackdriver exporter initialized.
+frontend | 2024-11-18T04:51:59Z setting currency
+currencyservice | 2024-11-18T04:51:59Z conversion request successful
+frontend | 2024-11-18T04:51:59Z failed to retrieve ads
+frontend | 2024-11-18T04:51:59Z request complete
+frontend | 2024-11-18T04:51:59Z failed to retrieve ads
+currencyservice | 2024-11-18T04:51:59Z conversion request successful
+frontend | 2024-11-18T04:51:59Z failed to retrieve ads
+cartservice | 2024-11-18T04:51:59Z GetCartAsync called with userId=cc66be0e-8e02-45b2-add1-49cd8f1b4b03
+currencyservice | 2024-11-18T04:51:59Z conversion request successful
+frontend | 2024-11-18T04:51:59Z failed to retrieve ads
+frontend | 2024-11-18T04:51:59Z request started
+frontend | 2024-11-18T04:52:00Z failed to retrieve ads
+frontend | 2024-11-18T04:52:00Z failed to retrieve ads
+adservice | 2024-11-18T04:52:00Z Ad Service started, listening on 9555
+frontend | 2024-11-18T04:52:00Z request started
+frontend | 2024-11-18T04:52:00Z failed to retrieve ads
+frontend | 2024-11-18T04:52:01Z failed to retrieve ads
+frontend | 2024-11-18T04:52:01Z request complete
+frontend | 2024-11-18T04:52:01Z failed to retrieve ads
+recommendationservice | 2024-11-18T04:52:01Z [Recv ListRecommendations] product_ids=['LS4PSXUNUM', '2ZYFJ3GM2N', '0PUK6V6EV0', '1YMWWN1N4O', '9SIQT8TOJO']
+frontend | 2024-11-18T04:52:01Z failed to retrieve ads
+currencyservice | 2024-11-18T04:52:01Z conversion request successful
+adservice | 2024-11-18T04:52:01Z received ad request (context_words=[kitchen])
+frontend | 2024-11-18T04:52:01Z failed to retrieve ads
+adservice | 2024-11-18T04:52:01Z received ad request (context_words=[])
+frontend | 2024-11-18T04:52:01Z failed to retrieve ads
+frontend | 2024-11-18T04:52:01Z request complete
+adservice | 2024-11-18T04:52:02Z Nov 18, 2024 4:52:01 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:02Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@75a8f13b
+adservice | 2024-11-18T04:52:02Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+currencyservice | 2024-11-18T04:52:02Z conversion request successful
+adservice | 2024-11-18T04:52:02Z received ad request (context_words=[])
+currencyservice | 2024-11-18T04:52:02Z conversion request successful
+adservice | 2024-11-18T04:52:02Z received ad request (context_words=[])
+frontend | 2024-11-18T04:52:03Z serving product page
+adservice | 2024-11-18T04:52:03Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:03Z Nov 18, 2024 4:52:02 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:03Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@6f48864d
+adservice | 2024-11-18T04:52:03Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+adservice | 2024-11-18T04:52:03Z received ad request (context_words=[hair, beauty])
+adservice | 2024-11-18T04:52:03Z Nov 18, 2024 4:52:02 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:03Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@4c6cee4a
+adservice | 2024-11-18T04:52:03Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:03Z failed to retrieve ads
+frontend | 2024-11-18T04:52:03Z failed to retrieve ads
+frontend | 2024-11-18T04:52:03Z request started
+currencyservice | 2024-11-18T04:52:03Z conversion request successful
+adservice | 2024-11-18T04:52:03Z received ad request (context_words=[hair, beauty])
+adservice | 2024-11-18T04:52:03Z Nov 18, 2024 4:52:02 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:03Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@16f9b396
+adservice | 2024-11-18T04:52:03Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:03Z failed to retrieve ads
+frontend | 2024-11-18T04:52:03Z request complete
+adservice | 2024-11-18T04:52:03Z received ad request (context_words=[hair, beauty])
+adservice | 2024-11-18T04:52:03Z Nov 18, 2024 4:52:03 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:03Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@5a1fecb1
+adservice | 2024-11-18T04:52:03Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:03Z failed to retrieve ads
+currencyservice | 2024-11-18T04:52:03Z conversion request successful
+adservice | 2024-11-18T04:52:03Z received ad request (context_words=[])
+adservice | 2024-11-18T04:52:03Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:03Z Nov 18, 2024 4:52:03 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:03Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@7d71091e
+adservice | 2024-11-18T04:52:03Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:03Z failed to retrieve ads
+frontend | 2024-11-18T04:52:04Z serving product page
+adservice | 2024-11-18T04:52:04Z received ad request (context_words=[accessories])
+adservice | 2024-11-18T04:52:04Z Nov 18, 2024 4:52:03 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:04Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@7b34e89a
+adservice | 2024-11-18T04:52:04Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:04Z failed to retrieve ads
+adservice | 2024-11-18T04:52:04Z received ad request (context_words=[decor, home])
+adservice | 2024-11-18T04:52:04Z Nov 18, 2024 4:52:03 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:04Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@5330cd7d
+adservice | 2024-11-18T04:52:04Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:04Z failed to retrieve ads
+frontend | 2024-11-18T04:52:04Z request started
+adservice | 2024-11-18T04:52:04Z received ad request (context_words=[clothing, tops])
+adservice | 2024-11-18T04:52:04Z Nov 18, 2024 4:52:04 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:04Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@e9a6f90
+adservice | 2024-11-18T04:52:04Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:04Z failed to retrieve ads
+adservice | 2024-11-18T04:52:04Z received ad request (context_words=[decor, home])
+adservice | 2024-11-18T04:52:04Z Nov 18, 2024 4:52:04 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:04Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@1de49e62
+adservice | 2024-11-18T04:52:04Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:04Z failed to retrieve ads
+frontend | 2024-11-18T04:52:04Z request complete
+currencyservice | 2024-11-18T04:52:04Z conversion request successful
+shippingservice | 2024-11-18T04:52:04Z [ShipOrder] received request
+frontend | 2024-11-18T04:52:04Z home
+adservice | 2024-11-18T04:52:05Z received ad request (context_words=[])
+frontend | 2024-11-18T04:52:05Z request complete
+adservice | 2024-11-18T04:52:05Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:05Z Nov 18, 2024 4:52:04 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:05Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@23e15b13
+adservice | 2024-11-18T04:52:05Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:05Z failed to retrieve ads
+shippingservice | 2024-11-18T04:52:05Z [GetQuote] received request
+adservice | 2024-11-18T04:52:06Z received ad request (context_words=[footwear])
+adservice | 2024-11-18T04:52:06Z Nov 18, 2024 4:52:05 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:06Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@5f333ee
+adservice | 2024-11-18T04:52:06Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:06Z failed to retrieve ads
+frontend | 2024-11-18T04:52:06Z request started
+adservice | 2024-11-18T04:52:06Z received ad request (context_words=[decor, home])
+adservice | 2024-11-18T04:52:06Z Nov 18, 2024 4:52:05 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:06Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@f80eff
+adservice | 2024-11-18T04:52:06Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:06Z failed to retrieve ads
+cartservice | 2024-11-18T04:52:06Z GetCartAsync called with userId=adf41e5f-12f6-4c40-88a0-a1bcf421e416
+currencyservice | 2024-11-18T04:52:06Z conversion request successful
+adservice | 2024-11-18T04:52:06Z received ad request (context_words=[])
+adservice | 2024-11-18T04:52:06Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:06Z Nov 18, 2024 4:52:06 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:06Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@4d68ef02
+adservice | 2024-11-18T04:52:06Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+adservice | 2024-11-18T04:52:06Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:06Z Nov 18, 2024 4:52:06 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:06Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@63299a39
+adservice | 2024-11-18T04:52:06Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:06Z failed to retrieve ads
+frontend | 2024-11-18T04:52:06Z failed to retrieve ads
+frontend | 2024-11-18T04:52:07Z request started
+adservice | 2024-11-18T04:52:07Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:07Z Nov 18, 2024 4:52:07 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:07Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@7ee88119
+adservice | 2024-11-18T04:52:07Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:07Z failed to retrieve ads
+shippingservice | 2024-11-18T04:52:08Z [GetQuote] completed request
+currencyservice | 2024-11-18T04:52:08Z conversion request successful
+adservice | 2024-11-18T04:52:08Z received ad request (context_words=[])
+cartservice | 2024-11-18T04:52:08Z GetCartAsync called with userId=33421b66-55b6-413b-9ba9-3230c85c58dc
+adservice | 2024-11-18T04:52:08Z received ad request (context_words=[accessories])
+adservice | 2024-11-18T04:52:08Z Nov 18, 2024 4:52:08 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:08Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@45f77220
+adservice | 2024-11-18T04:52:08Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:08Z failed to retrieve ads
+frontend | 2024-11-18T04:52:08Z request started
+adservice | 2024-11-18T04:52:08Z received ad request (context_words=[accessories])
+adservice | 2024-11-18T04:52:08Z Nov 18, 2024 4:52:08 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:08Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@18bb0648
+adservice | 2024-11-18T04:52:08Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:08Z failed to retrieve ads
+frontend | 2024-11-18T04:52:08Z request started
+frontend | 2024-11-18T04:52:08Z request complete
+currencyservice | 2024-11-18T04:52:08Z conversion request successful
+currencyservice | 2024-11-18T04:52:09Z conversion request successful
+adservice | 2024-11-18T04:52:09Z received ad request (context_words=[decor, home])
+adservice | 2024-11-18T04:52:09Z Nov 18, 2024 4:52:09 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:09Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@a47ba34
+adservice | 2024-11-18T04:52:09Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:09Z failed to retrieve ads
+adservice | 2024-11-18T04:52:10Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:10Z Nov 18, 2024 4:52:09 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:10Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@659ac017
+adservice | 2024-11-18T04:52:10Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:10Z failed to retrieve ads
+frontend | 2024-11-18T04:52:10Z request started
+adservice | 2024-11-18T04:52:10Z received ad request (context_words=[decor, home])
+adservice | 2024-11-18T04:52:10Z Nov 18, 2024 4:52:09 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:10Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@5b6a4d36
+adservice | 2024-11-18T04:52:10Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:10Z failed to retrieve ads
+shippingservice | 2024-11-18T04:52:10Z [GetQuote] completed request
+adservice | 2024-11-18T04:52:10Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:10Z Nov 18, 2024 4:52:10 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:10Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@55f0254f
+adservice | 2024-11-18T04:52:10Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:10Z failed to retrieve ads
+frontend | 2024-11-18T04:52:10Z request complete
+currencyservice | 2024-11-18T04:52:10Z conversion request successful
+currencyservice | 2024-11-18T04:52:10Z conversion request successful
+frontend | 2024-11-18T04:52:10Z request started
+frontend | 2024-11-18T04:52:10Z ENV_PLATFORM is: aws
+adservice | 2024-11-18T04:52:10Z received ad request (context_words=[])
+adservice | 2024-11-18T04:52:11Z received ad request (context_words=[clothing, tops])
+adservice | 2024-11-18T04:52:11Z Nov 18, 2024 4:52:10 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:11Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@6ee73602
+adservice | 2024-11-18T04:52:11Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:11Z failed to retrieve ads
+currencyservice | 2024-11-18T04:52:11Z conversion request successful
+adservice | 2024-11-18T04:52:11Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:11Z Nov 18, 2024 4:52:11 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:11Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@12c7b16d
+adservice | 2024-11-18T04:52:11Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:11Z failed to retrieve ads
+adservice | 2024-11-18T04:52:11Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:11Z Nov 18, 2024 4:52:11 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:11Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@4c026921
+adservice | 2024-11-18T04:52:11Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:11Z failed to retrieve ads
+cartservice | 2024-11-18T04:52:11Z GetCartAsync called with userId=fd2169a6-17e7-4d0e-9b57-1a8b67c1ae1a
+adservice | 2024-11-18T04:52:11Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:11Z Nov 18, 2024 4:52:11 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:11Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@6cd2cf5b
+adservice | 2024-11-18T04:52:11Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:11Z failed to retrieve ads
+adservice | 2024-11-18T04:52:11Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:11Z Nov 18, 2024 4:52:11 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:11Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@38140e37
+adservice | 2024-11-18T04:52:11Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:11Z failed to retrieve ads
+currencyservice | 2024-11-18T04:52:11Z Getting supported currencies...
+currencyservice | 2024-11-18T04:52:11Z conversion request successful
+frontend | 2024-11-18T04:52:12Z request started
+adservice | 2024-11-18T04:52:12Z received ad request (context_words=[footwear])
+adservice | 2024-11-18T04:52:12Z Nov 18, 2024 4:52:11 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:12Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@baa1745
+adservice | 2024-11-18T04:52:12Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:12Z failed to retrieve ads
+adservice | 2024-11-18T04:52:12Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:12Z Nov 18, 2024 4:52:11 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:12Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@75751c07
+adservice | 2024-11-18T04:52:12Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:12Z failed to retrieve ads
+currencyservice | 2024-11-18T04:52:12Z conversion request successful
+adservice | 2024-11-18T04:52:12Z received ad request (context_words=[])
+currencyservice | 2024-11-18T04:52:12Z Getting supported currencies...
+adservice | 2024-11-18T04:52:12Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:12Z Nov 18, 2024 4:52:11 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:12Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@1a437ac2
+adservice | 2024-11-18T04:52:12Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:12Z failed to retrieve ads
+adservice | 2024-11-18T04:52:12Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:12Z Nov 18, 2024 4:52:12 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:12Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@6c392dda
+adservice | 2024-11-18T04:52:12Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:12Z failed to retrieve ads
+frontend | 2024-11-18T04:52:13Z serving product page
+adservice | 2024-11-18T04:52:13Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:13Z Nov 18, 2024 4:52:12 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:13Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@6eca2312
+adservice | 2024-11-18T04:52:13Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:13Z failed to retrieve ads
+cartservice | 2024-11-18T04:52:13Z GetCartAsync called with userId=f3509d43-91d9-45a0-a174-70f597a55fb4
+shippingservice | 2024-11-18T04:52:13Z [GetQuote] completed request
+currencyservice | 2024-11-18T04:52:13Z Getting supported currencies...
+currencyservice | 2024-11-18T04:52:13Z conversion request successful
+adservice | 2024-11-18T04:52:13Z received ad request (context_words=[])
+currencyservice | 2024-11-18T04:52:13Z conversion request successful
+currencyservice | 2024-11-18T04:52:13Z conversion request successful
+adservice | 2024-11-18T04:52:14Z received ad request (context_words=[footwear])
+adservice | 2024-11-18T04:52:14Z Nov 18, 2024 4:52:13 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:14Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@508264f3
+adservice | 2024-11-18T04:52:14Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:14Z failed to retrieve ads
+currencyservice | 2024-11-18T04:52:14Z conversion request successful
+adservice | 2024-11-18T04:52:14Z received ad request (context_words=[accessories])
+adservice | 2024-11-18T04:52:14Z Nov 18, 2024 4:52:13 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:14Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@60c2462d
+adservice | 2024-11-18T04:52:14Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:14Z failed to retrieve ads
+adservice | 2024-11-18T04:52:14Z received ad request (context_words=[decor, home])
+adservice | 2024-11-18T04:52:14Z Nov 18, 2024 4:52:14 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:14Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@3419c70a
+adservice | 2024-11-18T04:52:14Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:14Z failed to retrieve ads
+frontend | 2024-11-18T04:52:14Z request complete
+frontend | 2024-11-18T04:52:14Z request complete
+currencyservice | 2024-11-18T04:52:14Z conversion request successful
+adservice | 2024-11-18T04:52:14Z received ad request (context_words=[])
+currencyservice | 2024-11-18T04:52:15Z conversion request successful
+currencyservice | 2024-11-18T04:52:15Z conversion request successful
+adservice | 2024-11-18T04:52:15Z received ad request (context_words=[decor, home])
+adservice | 2024-11-18T04:52:15Z Nov 18, 2024 4:52:15 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:15Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@296e16e9
+adservice | 2024-11-18T04:52:15Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:15Z failed to retrieve ads
+frontend | 2024-11-18T04:52:15Z request complete
+adservice | 2024-11-18T04:52:16Z received ad request (context_words=[accessories])
+adservice | 2024-11-18T04:52:16Z Nov 18, 2024 4:52:16 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:16Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@58468930
+adservice | 2024-11-18T04:52:16Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:16Z failed to retrieve ads
+recommendationservice | 2024-11-18T04:52:16Z [Recv ListRecommendations] product_ids=['0PUK6V6EV0', 'L9ECAV7KIM', 'LS4PSXUNUM', '1YMWWN1N4O', 'OLJCESPC7Z']
+adservice | 2024-11-18T04:52:16Z received ad request (context_words=[hair, beauty])
+adservice | 2024-11-18T04:52:16Z Nov 18, 2024 4:52:16 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:16Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@248819c1
+adservice | 2024-11-18T04:52:16Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:16Z failed to retrieve ads
+adservice | 2024-11-18T04:52:17Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:17Z Nov 18, 2024 4:52:16 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:17Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@3e28f3c
+adservice | 2024-11-18T04:52:17Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:17Z failed to retrieve ads
+currencyservice | 2024-11-18T04:52:17Z conversion request successful
+adservice | 2024-11-18T04:52:17Z received ad request (context_words=[])
+frontend | 2024-11-18T04:52:17Z request complete
+currencyservice | 2024-11-18T04:52:17Z conversion request successful
+adservice | 2024-11-18T04:52:17Z received ad request (context_words=[])
+adservice | 2024-11-18T04:52:17Z received ad request (context_words=[decor, home])
+adservice | 2024-11-18T04:52:17Z Nov 18, 2024 4:52:17 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:17Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@5efff0b5
+adservice | 2024-11-18T04:52:17Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:17Z failed to retrieve ads
+cartservice | 2024-11-18T04:52:17Z GetCartAsync called with userId=49eac425-0b6d-4e41-b8ac-4be1a27aeb58
+adservice | 2024-11-18T04:52:17Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:17Z Nov 18, 2024 4:52:17 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:17Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@2a360257
+adservice | 2024-11-18T04:52:17Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:17Z failed to retrieve ads
+shippingservice | 2024-11-18T04:52:17Z [GetQuote] received request
+shippingservice | 2024-11-18T04:52:17Z [GetQuote] completed request
+frontend | 2024-11-18T04:52:17Z request complete
+frontend | 2024-11-18T04:52:18Z view user cart
+recommendationservice | 2024-11-18T04:52:18Z [Recv ListRecommendations] product_ids=['1YMWWN1N4O', '2ZYFJ3GM2N', '9SIQT8TOJO', 'LS4PSXUNUM', '66VCHSJNUP']
+adservice | 2024-11-18T04:52:18Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:18Z Nov 18, 2024 4:52:17 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:18Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@5ce6b635
+adservice | 2024-11-18T04:52:18Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:18Z failed to retrieve ads
+cartservice | 2024-11-18T04:52:18Z GetCartAsync called with userId=65f4eef7-6576-4be2-805b-c27cafa8ee53
+adservice | 2024-11-18T04:52:18Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:18Z Nov 18, 2024 4:52:18 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:18Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@2c05ebc9
+adservice | 2024-11-18T04:52:18Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:18Z failed to retrieve ads
+adservice | 2024-11-18T04:52:18Z received ad request (context_words=[])
+frontend | 2024-11-18T04:52:18Z request complete
+adservice | 2024-11-18T04:52:19Z received ad request (context_words=[footwear])
+adservice | 2024-11-18T04:52:19Z Nov 18, 2024 4:52:18 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:19Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@544cb5c0
+adservice | 2024-11-18T04:52:19Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:19Z failed to retrieve ads
+currencyservice | 2024-11-18T04:52:19Z conversion request successful
+adservice | 2024-11-18T04:52:19Z received ad request (context_words=[])
+frontend | 2024-11-18T04:52:20Z request started
+frontend | 2024-11-18T04:52:20Z ENV_PLATFORM is: aws
+adservice | 2024-11-18T04:52:20Z received ad request (context_words=[])
+frontend | 2024-11-18T04:52:20Z request started
+currencyservice | 2024-11-18T04:52:20Z conversion request successful
+adservice | 2024-11-18T04:52:20Z received ad request (context_words=[])
+adservice | 2024-11-18T04:52:20Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:20Z Nov 18, 2024 4:52:20 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:20Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@105f63c6
+adservice | 2024-11-18T04:52:20Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:20Z failed to retrieve ads
+frontend | 2024-11-18T04:52:21Z serving product page
+adservice | 2024-11-18T04:52:21Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:21Z Nov 18, 2024 4:52:20 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:21Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@33994d20
+adservice | 2024-11-18T04:52:21Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:21Z failed to retrieve ads
+currencyservice | 2024-11-18T04:52:21Z conversion request successful
+adservice | 2024-11-18T04:52:21Z received ad request (context_words=[])
+currencyservice | 2024-11-18T04:52:21Z Getting supported currencies...
+adservice | 2024-11-18T04:52:21Z received ad request (context_words=[decor, home])
+adservice | 2024-11-18T04:52:21Z Nov 18, 2024 4:52:21 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:21Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@e4037a7
+adservice | 2024-11-18T04:52:21Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:21Z failed to retrieve ads
+adservice | 2024-11-18T04:52:21Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:21Z Nov 18, 2024 4:52:21 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:21Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@37305d9b
+adservice | 2024-11-18T04:52:21Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:21Z failed to retrieve ads
+frontend | 2024-11-18T04:52:21Z view user cart
+recommendationservice | 2024-11-18T04:52:22Z [Recv ListRecommendations] product_ids=['6E92ZMYYFZ', '2ZYFJ3GM2N', 'L9ECAV7KIM', '0PUK6V6EV0', '9SIQT8TOJO']
+adservice | 2024-11-18T04:52:22Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:22Z Nov 18, 2024 4:52:21 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:22Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@cd05eff
+adservice | 2024-11-18T04:52:22Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:22Z failed to retrieve ads
+adservice | 2024-11-18T04:52:22Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:22Z Nov 18, 2024 4:52:22 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:22Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@38c8068f
+adservice | 2024-11-18T04:52:22Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:22Z failed to retrieve ads
+frontend | 2024-11-18T04:52:22Z request started
+currencyservice | 2024-11-18T04:52:23Z Getting supported currencies...
+adservice | 2024-11-18T04:52:23Z received ad request (context_words=[decor, home])
+adservice | 2024-11-18T04:52:23Z Nov 18, 2024 4:52:22 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:23Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@20b4720b
+adservice | 2024-11-18T04:52:23Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:23Z failed to retrieve ads
+adservice | 2024-11-18T04:52:24Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:24Z Nov 18, 2024 4:52:23 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:24Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@5fe7d6c3
+adservice | 2024-11-18T04:52:24Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:24Z failed to retrieve ads
+frontend | 2024-11-18T04:52:24Z adding to cart
+shippingservice | 2024-11-18T04:52:24Z [GetQuote] received request
+adservice | 2024-11-18T04:52:24Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:24Z Nov 18, 2024 4:52:23 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:24Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@1d2897b0
+adservice | 2024-11-18T04:52:24Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:24Z failed to retrieve ads
+recommendationservice | 2024-11-18T04:52:24Z [Recv ListRecommendations] product_ids=['L9ECAV7KIM', '66VCHSJNUP', '2ZYFJ3GM2N', '9SIQT8TOJO', '0PUK6V6EV0']
+adservice | 2024-11-18T04:52:24Z received ad request (context_words=[accessories])
+adservice | 2024-11-18T04:52:24Z Nov 18, 2024 4:52:23 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:24Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@4140ca68
+adservice | 2024-11-18T04:52:24Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:24Z failed to retrieve ads
+adservice | 2024-11-18T04:52:24Z received ad request (context_words=[clothing, tops])
+adservice | 2024-11-18T04:52:24Z Nov 18, 2024 4:52:24 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:24Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@7ab303c2
+adservice | 2024-11-18T04:52:24Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:24Z failed to retrieve ads
+currencyservice | 2024-11-18T04:52:24Z conversion request successful
+adservice | 2024-11-18T04:52:25Z received ad request (context_words=[])
+frontend | 2024-11-18T04:52:25Z request complete
+currencyservice | 2024-11-18T04:52:25Z conversion request successful
+adservice | 2024-11-18T04:52:25Z received ad request (context_words=[])
+adservice | 2024-11-18T04:52:25Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:25Z Nov 18, 2024 4:52:25 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:25Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@1fbe7c89
+adservice | 2024-11-18T04:52:25Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:25Z failed to retrieve ads
+cartservice | 2024-11-18T04:52:26Z GetCartAsync called with userId=e68474c6-7c27-4a5d-9e2c-d5e430b87e55
+adservice | 2024-11-18T04:52:26Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:26Z Nov 18, 2024 4:52:25 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:26Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@22795bf6
+adservice | 2024-11-18T04:52:26Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:26Z failed to retrieve ads
+currencyservice | 2024-11-18T04:52:26Z conversion request successful
+currencyservice | 2024-11-18T04:52:26Z conversion request successful
+adservice | 2024-11-18T04:52:26Z received ad request (context_words=[])
+adservice | 2024-11-18T04:52:26Z received ad request (context_words=[])
+frontend | 2024-11-18T04:52:26Z request complete
+adservice | 2024-11-18T04:52:26Z received ad request (context_words=[clothing, tops])
+adservice | 2024-11-18T04:52:26Z Nov 18, 2024 4:52:26 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:26Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@4159f311
+adservice | 2024-11-18T04:52:26Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:26Z failed to retrieve ads
+frontend | 2024-11-18T04:52:26Z serving product page
+adservice | 2024-11-18T04:52:26Z received ad request (context_words=[footwear])
+adservice | 2024-11-18T04:52:26Z Nov 18, 2024 4:52:26 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:26Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@5e3f1abd
+adservice | 2024-11-18T04:52:26Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:26Z failed to retrieve ads
+frontend | 2024-11-18T04:52:26Z request complete
+adservice | 2024-11-18T04:52:27Z received ad request (context_words=[decor, home])
+adservice | 2024-11-18T04:52:27Z Nov 18, 2024 4:52:26 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:27Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@18e9579
+adservice | 2024-11-18T04:52:27Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:27Z failed to retrieve ads
+frontend | 2024-11-18T04:52:27Z request complete
+adservice | 2024-11-18T04:52:27Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:27Z Nov 18, 2024 4:52:27 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:27Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@1b84c1e1
+adservice | 2024-11-18T04:52:27Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:27Z failed to retrieve ads
+recommendationservice | 2024-11-18T04:52:27Z [Recv ListRecommendations] product_ids=['6E92ZMYYFZ', 'LS4PSXUNUM', '9SIQT8TOJO', '0PUK6V6EV0', '66VCHSJNUP']
+adservice | 2024-11-18T04:52:27Z received ad request (context_words=[accessories])
+adservice | 2024-11-18T04:52:27Z Nov 18, 2024 4:52:27 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:27Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@68e4798e
+adservice | 2024-11-18T04:52:27Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:27Z failed to retrieve ads
+currencyservice | 2024-11-18T04:52:28Z conversion request successful
+adservice | 2024-11-18T04:52:28Z received ad request (context_words=[])
+adservice | 2024-11-18T04:52:28Z received ad request (context_words=[kitchen])
+adservice | 2024-11-18T04:52:28Z Nov 18, 2024 4:52:27 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:28Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@2e11eaaf
+adservice | 2024-11-18T04:52:28Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:28Z failed to retrieve ads
+frontend | 2024-11-18T04:52:28Z request complete
+adservice | 2024-11-18T04:52:29Z received ad request (context_words=[decor, home])
+adservice | 2024-11-18T04:52:29Z Nov 18, 2024 4:52:28 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:29Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@586b9af5
+adservice | 2024-11-18T04:52:29Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:29Z failed to retrieve ads
+frontend | 2024-11-18T04:52:29Z view user cart
+checkoutservice | 2024-11-18T04:52:29Z [PlaceOrder] user_id="736a09b5-665e-4823-8520-b8602b0bdbff" user_currency="TRY"
+cartservice | 2024-11-18T04:52:29Z EmptyCartAsync called with userId=736a09b5-665e-4823-8520-b8602b0bdbff
+shippingservice | 2024-11-18T04:52:29Z [GetQuote] completed request
+currencyservice | 2024-11-18T04:52:29Z conversion request successful
+adservice | 2024-11-18T04:52:29Z received ad request (context_words=[])
+adservice | 2024-11-18T04:52:29Z received ad request (context_words=[hair, beauty])
+adservice | 2024-11-18T04:52:29Z Nov 18, 2024 4:52:29 AM io.grpc.internal.SerializingExecutor run
+adservice | 2024-11-18T04:52:29Z SEVERE: Exception while executing runnable io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed@57508bd2
+adservice | 2024-11-18T04:52:29Z java.lang.NullPointerException: Cannot invoke "java.util.Collection.toArray()" because "<parameter1>" is null
+  	at java.base/java.util.ArrayList.addAll(Unknown Source)
+  	at hipstershop.AdService$AdServiceImpl.getAds(AdService.java:102)
+  	at hipstershop.AdServiceGrpc$MethodHandlers.invoke(AdServiceGrpc.java:210)
+  	at io.grpc.stub.ServerCalls$UnaryServerCallHandler$UnaryServerCallListener.onHalfClose(ServerCalls.java:182)
+  	at io.grpc.internal.ServerCallImpl$ServerStreamListenerImpl.halfClosed(ServerCallImpl.java:356)
+  	at io.grpc.internal.ServerImpl$JumpToApplicationThreadServerStreamListener$1HalfClosed.runInContext(ServerImpl.java:861)
+  	at io.grpc.internal.ContextRunnable.run(ContextRunnable.java:37)
+  	at io.grpc.internal.SerializingExecutor.run(SerializingExecutor.java:133)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(Unknown Source)
+  	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(Unknown Source)
+  	at java.base/java.lang.Thread.run(Unknown Source)
+frontend | 2024-11-18T04:52:29Z failed to retrieve ads

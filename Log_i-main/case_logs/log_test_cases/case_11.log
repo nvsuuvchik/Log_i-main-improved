@@ -1,0 +1,34 @@
+2026-11-19T12:00:00.100Z INFO  service=search-app component=Startup traceId=- event=application_started message="Сервис поиска запущен"
+2026-11-19T12:00:00.200Z INFO  service=search-app component=WorkerPool traceId=- event=pool_created message="Пул обработчиков создан" threads=3 queueCapacity=2
+2026-11-19T12:00:00.300Z INFO  service=search-app component=Http traceId=k-001 event=request_started message="Получен запрос" path="/search"
+2026-11-19T12:00:00.310Z INFO  service=search-app component=WorkerPool traceId=k-001 event=task_started message="Обработчик выделен" workerId="w1" active=1 queued=0
+2026-11-19T12:00:00.350Z INFO  service=search-app component=SearchClient traceId=k-001 event=query_completed message="Поиск выполнен" durationMs=40
+2026-11-19T12:00:00.360Z INFO  service=search-app component=WorkerPool traceId=k-001 event=task_completed message="Обработчик освобождён" workerId="w1" active=0 queued=0
+2026-11-19T12:00:00.370Z INFO  service=search-app component=Http traceId=k-001 event=request_completed message="Ответ отправлен" status=200
+2026-11-19T12:00:00.500Z INFO  service=search-app component=Http traceId=k-002 event=request_started message="Получен запрос" path="/search"
+2026-11-19T12:00:00.510Z INFO  service=search-app component=WorkerPool traceId=k-002 event=task_started message="Обработчик выделен" workerId="w1" active=1 queued=0
+2026-11-19T12:00:00.520Z INFO  service=search-app component=SearchClient traceId=k-002 event=query_started message="Запрос отправлен в индекс" timeoutMs=5000
+2026-11-19T12:00:00.530Z INFO  service=search-app component=Http traceId=k-003 event=request_started message="Получен запрос" path="/search"
+2026-11-19T12:00:00.540Z INFO  service=search-app component=WorkerPool traceId=k-003 event=task_started message="Обработчик выделен" workerId="w2" active=2 queued=0
+2026-11-19T12:00:00.550Z INFO  service=search-app component=SearchClient traceId=k-003 event=query_started message="Запрос отправлен в индекс" timeoutMs=5000
+2026-11-19T12:00:00.560Z INFO  service=search-app component=Http traceId=k-004 event=request_started message="Получен запрос" path="/search"
+2026-11-19T12:00:00.570Z INFO  service=search-app component=WorkerPool traceId=k-004 event=task_started message="Обработчик выделен" workerId="w3" active=3 queued=0
+2026-11-19T12:00:00.580Z INFO  service=search-app component=SearchClient traceId=k-004 event=query_started message="Запрос отправлен в индекс" timeoutMs=5000
+2026-11-19T12:00:00.700Z WARN  service=search-index component=ShardMonitor traceId=- event=shard_state message="Растёт задержка чтения сегментов" readLatencyMs=4200 previousReadLatencyMs=15
+2026-11-19T12:00:00.800Z INFO  service=search-app component=Http traceId=k-005 event=request_started message="Получен запрос" path="/search"
+2026-11-19T12:00:00.810Z WARN  service=search-app component=WorkerPool traceId=k-005 event=task_queued message="Все обработчики заняты" active=3 queued=1
+2026-11-19T12:00:00.900Z INFO  service=search-app component=Http traceId=k-006 event=request_started message="Получен запрос" path="/search"
+2026-11-19T12:00:00.910Z WARN  service=search-app component=WorkerPool traceId=k-006 event=task_queued message="Все обработчики заняты" active=3 queued=2
+2026-11-19T12:00:01.000Z INFO  service=search-app component=Http traceId=k-007 event=request_started message="Получен запрос" path="/search"
+2026-11-19T12:00:01.010Z ERROR service=search-app component=WorkerPool traceId=k-007 event=task_rejected message="Очередь заполнена" active=3 queued=2 queueCapacity=2
+2026-11-19T12:00:01.020Z ERROR service=search-app component=Http traceId=k-007 event=request_completed message="Сервис перегружен" status=503
+2026-11-19T12:00:01.100Z INFO  service=search-app component=MemoryMonitor traceId=- event=memory_state message="Использование памяти" usedBytes=134217728 limitBytes=1073741824
+2026-11-19T12:00:05.520Z ERROR service=search-app component=SearchClient traceId=k-002 event=query_timeout message="Индекс не ответил вовремя" timeoutMs=5000
+2026-11-19T12:00:05.530Z INFO  service=search-app component=WorkerPool traceId=k-002 event=task_completed message="Обработчик освобождён" workerId="w1" active=2 queued=2
+2026-11-19T12:00:05.540Z ERROR service=search-app component=Http traceId=k-002 event=request_completed message="Время ожидания истекло" status=504
+2026-11-19T12:00:05.550Z ERROR service=search-app component=SearchClient traceId=k-003 event=query_timeout message="Индекс не ответил вовремя" timeoutMs=5000
+2026-11-19T12:00:05.560Z INFO  service=search-app component=WorkerPool traceId=k-003 event=task_completed message="Обработчик освобождён" workerId="w2" active=1 queued=2
+2026-11-19T12:00:05.570Z ERROR service=search-app component=Http traceId=k-003 event=request_completed message="Время ожидания истекло" status=504
+2026-11-19T12:00:05.580Z ERROR service=search-app component=SearchClient traceId=k-004 event=query_timeout message="Индекс не ответил вовремя" timeoutMs=5000
+2026-11-19T12:00:05.590Z INFO  service=search-app component=WorkerPool traceId=k-004 event=task_completed message="Обработчик освобождён" workerId="w3" active=0 queued=2
+2026-11-19T12:00:05.600Z ERROR service=search-app component=Http traceId=k-004 event=request_completed message="Время ожидания истекло" status=504

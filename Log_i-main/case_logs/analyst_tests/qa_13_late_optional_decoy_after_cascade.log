@@ -1,0 +1,9 @@
+2026-11-20T14:00:00.100Z INFO  service=docs-app component=Startup traceId=- event=application_started message="Сервис запущен"
+2026-11-20T14:00:01.000Z INFO  service=docs-app component=Http traceId=x-1 event=request_completed path="/docs" status=200
+2026-11-20T14:00:02.000Z WARN  service=docs-app component=DiskMonitor traceId=- message="На диске осталось мало свободного места" freeBytes=4096
+2026-11-20T14:00:02.500Z ERROR service=docs-app component=StorageWriter traceId=x-2 event=write_failed message="No space left on device" code="ENOSPC"
+2026-11-20T14:00:02.700Z ERROR service=docs-app component=DocService traceId=x-2 event=doc_failed message="Не удалось создать документ"
+2026-11-20T14:00:02.900Z ERROR service=docs-app component=Http traceId=x-2 event=request_completed message="Внутренняя ошибка сервера" status=500
+2026-11-20T14:00:10.000Z INFO  service=docs-app component=Http traceId=x-3 event=request_completed path="/health" status=200
+2026-11-20T14:00:45.000Z ERROR service=docs-app component=Metrics traceId=- event=metrics_push_failed message="Не удалось отправить необязательные метрики" exception="SocketTimeoutException" affectsRequests=false
+2026-11-20T14:00:45.200Z INFO  service=docs-app component=Metrics traceId=- event=metrics_push_completed message="Повторная отправка метрик завершена"

@@ -1,0 +1,32 @@
+2026-11-18T09:00:00.200Z INFO  service=orders-app component=Startup traceId=- event=application_started message="Приложение запущено" version="1.0"
+2026-11-18T09:00:00.400Z INFO  service=orders-app component=DbClient traceId=- event=db_connected message="Подключение к базе данных установлено" host="orders-db.demo.example" port=5432
+2026-11-18T09:00:00.600Z INFO  service=orders-app component=Http traceId=a-001 event=request_started message="Получен запрос" method="POST" path="/orders"
+2026-11-18T09:00:00.800Z INFO  service=orders-app component=DbClient traceId=a-001 event=query_completed message="Заявка сохранена в базе данных" durationMs=12
+2026-11-18T09:00:01.000Z INFO  service=orders-app component=Http traceId=a-001 event=request_completed message="Запрос обработан" status=201
+2026-11-18T09:00:01.200Z INFO  service=orders-app component=Http traceId=a-002 event=request_started message="Получен запрос" method="POST" path="/orders"
+2026-11-18T09:00:01.400Z INFO  service=orders-app component=DbClient traceId=a-002 event=query_completed message="Заявка сохранена в базе данных" durationMs=12
+2026-11-18T09:00:01.600Z INFO  service=orders-app component=Http traceId=a-002 event=request_completed message="Запрос обработан" status=201
+2026-11-18T09:00:01.800Z INFO  service=orders-app component=Http traceId=a-003 event=request_started message="Получен запрос" method="POST" path="/orders"
+2026-11-18T09:00:02.000Z INFO  service=orders-app component=DbClient traceId=a-003 event=query_completed message="Заявка сохранена в базе данных" durationMs=12
+2026-11-18T09:00:02.200Z INFO  service=orders-app component=Http traceId=a-003 event=request_completed message="Запрос обработан" status=201
+2026-11-18T09:00:02.400Z WARN  service=orders-app component=Validation traceId=a-004 event=request_rejected message="В запросе отсутствует обязательное поле" field="customerId" status=400
+2026-11-18T09:00:02.600Z INFO  service=orders-app component=Config traceId=- event=config_reload_started message="Начато обновление настроек"
+2026-11-18T09:00:02.800Z INFO  service=orders-app component=Config traceId=- event=config_applied message="Применены настройки подключения к базе данных" oldHost="orders-db.demo.example" newHost="orders-dp.demo.example" port=5432
+2026-11-18T09:00:03.000Z INFO  service=orders-app component=DbClient traceId=- event=old_connection_closed message="Предыдущее подключение закрыто для применения настроек"
+2026-11-18T09:00:03.200Z INFO  service=orders-app component=Http traceId=a-005 event=request_started message="Получен запрос" method="POST" path="/orders"
+2026-11-18T09:00:03.400Z INFO  service=orders-app component=DbClient traceId=a-005 event=connection_attempt message="Попытка подключиться к базе данных" host="orders-dp.demo.example" attempt=1
+2026-11-18T09:00:03.600Z ERROR service=orders-app component=DbClient traceId=a-005 event=name_resolution_failed message="Имя узла не найдено: IP-адрес получить не удалось" host="orders-dp.demo.example" exception="UnknownHostException"
+2026-11-18T09:00:03.800Z ERROR service=orders-app component=OrderService traceId=a-005 event=order_save_failed message="Не удалось сохранить заявку: подключение к базе данных не установлено"
+2026-11-18T09:00:04.000Z ERROR service=orders-app component=Http traceId=a-005 event=request_completed message="Внутренняя ошибка обработки запроса" status=500
+2026-11-18T09:00:04.200Z INFO  service=orders-app component=Http traceId=a-006 event=request_started message="Получен запрос" method="POST" path="/orders"
+2026-11-18T09:00:04.400Z INFO  service=orders-app component=DbClient traceId=a-006 event=connection_attempt message="Попытка подключиться к базе данных" host="orders-dp.demo.example" attempt=1
+2026-11-18T09:00:04.600Z ERROR service=orders-app component=DbClient traceId=a-006 event=name_resolution_failed message="Имя узла не найдено: IP-адрес получить не удалось" host="orders-dp.demo.example" exception="UnknownHostException"
+2026-11-18T09:00:04.800Z ERROR service=orders-app component=OrderService traceId=a-006 event=order_save_failed message="Не удалось сохранить заявку: подключение к базе данных не установлено"
+2026-11-18T09:00:05.000Z ERROR service=orders-app component=Http traceId=a-006 event=request_completed message="Внутренняя ошибка обработки запроса" status=500
+2026-11-18T09:00:05.200Z INFO  service=orders-app component=Http traceId=a-007 event=request_started message="Получен запрос" method="POST" path="/orders"
+2026-11-18T09:00:05.400Z INFO  service=orders-app component=DbClient traceId=a-007 event=connection_attempt message="Попытка подключиться к базе данных" host="orders-dp.demo.example" attempt=1
+2026-11-18T09:00:05.600Z ERROR service=orders-app component=DbClient traceId=a-007 event=name_resolution_failed message="Имя узла не найдено: IP-адрес получить не удалось" host="orders-dp.demo.example" exception="UnknownHostException"
+2026-11-18T09:00:05.800Z ERROR service=orders-app component=OrderService traceId=a-007 event=order_save_failed message="Не удалось сохранить заявку: подключение к базе данных не установлено"
+2026-11-18T09:00:06.000Z ERROR service=orders-app component=Http traceId=a-007 event=request_completed message="Внутренняя ошибка обработки запроса" status=500
+2026-11-18T09:00:06.200Z INFO  service=orders-app component=Http traceId=a-008 event=request_completed message="Страница состояния приложения доступна" method="GET" path="/health" status=200
+2026-11-18T09:00:06.400Z INFO  service=orders-app component=Heartbeat traceId=- event=application_running message="Процесс приложения продолжает работать"

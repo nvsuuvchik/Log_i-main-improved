@@ -1,0 +1,19 @@
+2026-11-20T11:00:00.100Z INFO  service=ledger-app component=Startup traceId=- event=application_started message="Сервис учёта запущен"
+2026-11-20T11:00:00.300Z INFO  service=ledger-app component=Http traceId=q-001 event=request_started path="/summary"
+2026-11-20T11:00:00.400Z INFO  service=ledger-app component=DbPool traceId=q-001 event=tx_opened message="Открыта SQL-транзакция" slotId="slot-1" active=1 idle=1
+2026-11-20T11:00:00.500Z INFO  service=ledger-app component=DbClient traceId=q-001 event=sql_done message="Запрос выполнен" durationMs=11
+2026-11-20T11:00:00.600Z INFO  service=ledger-app component=DbPool traceId=q-001 event=tx_closed message="SQL-транзакция закрыта" slotId="slot-1" active=0 idle=2
+2026-11-20T11:00:00.700Z INFO  service=ledger-app component=Http traceId=q-001 event=request_completed status=200
+2026-11-20T11:00:01.000Z INFO  service=ledger-app component=Http traceId=q-002 event=request_started path="/summary/export"
+2026-11-20T11:00:01.100Z INFO  service=ledger-app component=DbPool traceId=q-002 event=tx_opened message="Открыта SQL-транзакция" slotId="slot-1" active=1 idle=1
+2026-11-20T11:00:01.200Z INFO  service=ledger-app component=ReportExporter traceId=q-002 event=export_done message="Выгрузка отдана клиенту"
+2026-11-20T11:00:01.300Z INFO  service=ledger-app component=Http traceId=q-002 event=request_completed path="/summary/export" status=200
+2026-11-20T11:00:01.600Z INFO  service=ledger-app component=Http traceId=q-003 event=request_started path="/summary/export"
+2026-11-20T11:00:01.700Z INFO  service=ledger-app component=DbPool traceId=q-003 event=tx_opened message="Открыта SQL-транзакция" slotId="slot-2" active=2 idle=0
+2026-11-20T11:00:01.800Z INFO  service=ledger-app component=ReportExporter traceId=q-003 event=export_done message="Выгрузка отдана клиенту"
+2026-11-20T11:00:01.900Z INFO  service=ledger-app component=Http traceId=q-003 event=request_completed path="/summary/export" status=200
+2026-11-20T11:00:02.100Z INFO  service=ledger-app component=Http traceId=q-004 event=request_started path="/summary"
+2026-11-20T11:00:02.200Z WARN  service=ledger-app component=DbPool traceId=q-004 event=waiting_slot message="Нет свободных слотов БД, ожидание" active=2 idle=0
+2026-11-20T11:00:05.200Z ERROR service=ledger-app component=DbPool traceId=q-004 event=slot_wait_timeout message="Таймаут ожидания свободного подключения к БД (пул подключений исчерпан)" timeoutMs=3000 active=2 idle=0
+2026-11-20T11:00:05.300Z ERROR service=ledger-app component=LedgerService traceId=q-004 event=summary_failed message="Не удалось получить сводку из БД"
+2026-11-20T11:00:05.400Z ERROR service=ledger-app component=Http traceId=q-004 event=request_completed message="Внутренняя ошибка сервера" status=500

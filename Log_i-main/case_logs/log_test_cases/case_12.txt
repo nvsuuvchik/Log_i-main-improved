@@ -1,0 +1,19 @@
+2026-11-19T13:00:00.100Z INFO  service=profile-app component=Startup traceId=- event=application_started message="Приложение запущено"
+2026-11-19T13:00:00.200Z INFO  service=profile-app component=ApiClient traceId=- event=client_initialized message="Клиент сервиса профилей создан" credentialVersion="v5"
+2026-11-19T13:00:00.300Z INFO  service=profile-app component=Http traceId=l-001 event=request_started message="Запрошен профиль" path="/profile"
+2026-11-19T13:00:00.330Z INFO  service=identity-api component=Auth traceId=l-001 event=credential_accepted message="Служебный ключ принят" credentialVersion="v5"
+2026-11-19T13:00:00.350Z INFO  service=profile-app component=Http traceId=l-001 event=request_completed message="Профиль получен" status=200
+2026-11-19T13:00:00.500Z INFO  service=identity-api component=CredentialStore traceId=- event=credential_rotated message="Активирована новая версия служебного ключа" oldVersion="v5" newVersion="v6"
+2026-11-19T13:00:00.520Z INFO  service=identity-api component=CredentialStore traceId=- event=credential_revoked message="Старая версия отозвана" credentialVersion="v5"
+2026-11-19T13:00:00.550Z WARN  service=profile-app component=SecretLoader traceId=- event=secret_refresh_failed message="Не удалось обновить настройки из хранилища секретов" reason="access_denied" retainedVersion="v5"
+2026-11-19T13:00:00.700Z INFO  service=profile-app component=Http traceId=l-002 event=request_started message="Запрошен профиль" path="/profile"
+2026-11-19T13:00:00.720Z INFO  service=profile-app component=ApiClient traceId=l-002 event=upstream_request_sent message="Отправлен запрос в сервис профилей" credentialVersion="v5"
+2026-11-19T13:00:00.740Z WARN  service=identity-api component=Auth traceId=l-002 event=credential_rejected message="Версия служебного ключа отозвана" credentialVersion="v5" status=401
+2026-11-19T13:00:00.760Z ERROR service=profile-app component=ApiClient traceId=l-002 event=upstream_request_failed message="Зависимый сервис отклонил запрос" dependencyStatus=401
+2026-11-19T13:00:00.780Z ERROR service=profile-app component=Http traceId=l-002 event=request_completed message="Не удалось получить профиль" status=502
+2026-11-19T13:00:00.900Z INFO  service=profile-app component=Http traceId=l-003 event=request_started message="Запрошен профиль" path="/profile"
+2026-11-19T13:00:00.920Z INFO  service=profile-app component=ApiClient traceId=l-003 event=upstream_request_sent message="Отправлен запрос в сервис профилей" credentialVersion="v5"
+2026-11-19T13:00:00.940Z WARN  service=identity-api component=Auth traceId=l-003 event=credential_rejected message="Версия служебного ключа отозвана" credentialVersion="v5" status=401
+2026-11-19T13:00:00.960Z ERROR service=profile-app component=Http traceId=l-003 event=request_completed message="Не удалось получить профиль" status=502
+2026-11-19T13:00:01.100Z INFO  service=profile-app component=Http traceId=l-004 event=request_completed message="Статическая страница доступна" path="/health" status=200
+2026-11-19T13:00:01.300Z INFO  service=identity-api component=Health traceId=- event=health_checked message="Сервис профилей доступен" status=200

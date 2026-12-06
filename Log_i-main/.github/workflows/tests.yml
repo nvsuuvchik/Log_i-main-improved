@@ -1,0 +1,24 @@
+name: Автотесты ядра LogPulse RCA
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test-engine:
+    name: Проверка парсера, графа и edge cases
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Получить код репозитория
+        uses: actions/checkout@v4
+
+      - name: Настроить Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Запустить автотесты ядра
+        run: node tests/run_tests.js

@@ -1,0 +1,19 @@
+2026-11-18T19:00:00.100Z INFO  service=delivery-calc component=Startup traceId=- event=application_started message="Сервис расчёта доставки запущен" version="2.2"
+2026-11-18T19:00:00.300Z INFO  service=delivery-calc component=ThreadPool traceId=- event=executor_started message="Инициализирован общий пул рабочих потоков" poolName="shared-workers" poolSize=2 activeThreads=0 queuedTasks=0
+2026-11-18T19:00:00.500Z INFO  service=delivery-calc component=Http traceId=n-001 event=request_started message="Запрос тарифа доставки" path="/delivery/quote" itemsCount=1
+2026-11-18T19:00:00.600Z INFO  service=delivery-calc component=QuoteService traceId=n-001 event=task_submitted message="Основная задача расчёта отправлена в пул" pool="shared-workers" activeThreads=1 queuedTasks=0
+2026-11-18T19:00:00.700Z INFO  service=delivery-calc component=QuoteService traceId=n-001 event=subtask_submitted message="Подзадача расчёта габаритов отправлена в тот же пул и ожидает результат (Future.get)" pool="shared-workers" activeThreads=2 queuedTasks=0
+2026-11-18T19:00:00.800Z INFO  service=delivery-calc component=DimensionCalc traceId=n-001 event=subtask_completed message="Габариты рассчитаны" activeThreads=1
+2026-11-18T19:00:00.900Z INFO  service=delivery-calc component=Http traceId=n-001 event=request_completed message="Тариф рассчитан" status=200
+2026-11-18T19:00:01.100Z INFO  service=delivery-calc component=GeoCache traceId=- event=zones_reloaded message="Обновлены тарифные зоны курьеров" zonesCount=48
+2026-11-18T19:00:01.300Z INFO  service=delivery-calc component=Http traceId=n-002 event=request_started message="Запрос тарифа доставки" path="/delivery/quote" itemsCount=3
+2026-11-18T19:00:01.350Z INFO  service=delivery-calc component=Http traceId=n-003 event=request_started message="Запрос тарифа доставки" path="/delivery/quote" itemsCount=2
+2026-11-18T19:00:01.400Z INFO  service=delivery-calc component=QuoteService traceId=n-002 event=task_submitted message="Основная задача расчёта отправлена в пул" pool="shared-workers" activeThreads=1 queuedTasks=0
+2026-11-18T19:00:01.420Z INFO  service=delivery-calc component=QuoteService traceId=n-003 event=task_submitted message="Основная задача расчёта отправлена в пул" pool="shared-workers" activeThreads=2 queuedTasks=0
+2026-11-18T19:00:01.500Z INFO  service=delivery-calc component=QuoteService traceId=n-002 event=subtask_submitted message="Подзадача расчёта габаритов отправлена в тот же пул и ожидает результат (Future.get)" pool="shared-workers" activeThreads=2 queuedTasks=1
+2026-11-18T19:00:01.520Z INFO  service=delivery-calc component=QuoteService traceId=n-003 event=subtask_submitted message="Подзадача расчёта габаритов отправлена в тот же пул и ожидает результат (Future.get)" pool="shared-workers" activeThreads=2 queuedTasks=2
+2026-11-18T19:00:06.500Z ERROR service=delivery-calc component=QuoteService traceId=n-002 event=subtask_timeout message="Истекло время ожидания подзадачи из пула" timeoutMs=5000 activeThreads=2 queuedTasks=2 exception="TimeoutException"
+2026-11-18T19:00:06.520Z ERROR service=delivery-calc component=QuoteService traceId=n-003 event=subtask_timeout message="Истекло время ожидания подзадачи из пула" timeoutMs=5000 activeThreads=2 queuedTasks=2 exception="TimeoutException"
+2026-11-18T19:00:06.600Z ERROR service=delivery-calc component=Http traceId=n-002 event=request_completed message="Ошибка расчёта доставки" status=500
+2026-11-18T19:00:06.620Z ERROR service=delivery-calc component=Http traceId=n-003 event=request_completed message="Ошибка расчёта доставки" status=500
+2026-11-18T19:00:06.800Z INFO  service=delivery-calc component=Http traceId=n-004 event=request_completed message="Статус сервиса" path="/health" status=200

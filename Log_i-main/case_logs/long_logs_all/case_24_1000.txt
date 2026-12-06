@@ -1,0 +1,1000 @@
+2026-11-20T13:00:00.100Z INFO  service=shipping-app component=Startup traceId=- event=application_started message="Приложение запущено" version="2.3"
+2026-11-20T13:00:00.200Z INFO  service=route-worker component=Deserializer traceId=- event=schema_supported message="Загружена схема входящих событий" supportedVersion=1
+2026-11-20T13:00:00.300Z INFO  service=shipping-app component=Http traceId=f-0001 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:00.400Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0001 event=query_completed message="Список отправлений прочитан" durationMs=30 itemCount=6
+2026-11-20T13:00:00.500Z INFO  service=shipping-app component=Http traceId=f-0001 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:00.600Z INFO  service=shipping-app component=Http traceId=f-0002 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:00.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0002 event=query_completed message="Список отправлений прочитан" durationMs=5 itemCount=16
+2026-11-20T13:00:00.800Z INFO  service=shipping-app component=Http traceId=f-0002 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:00.900Z INFO  service=shipping-app component=Http traceId=f-0003 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:01.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0003 event=query_completed message="Список отправлений прочитан" durationMs=39 itemCount=10
+2026-11-20T13:00:01.100Z INFO  service=shipping-app component=Http traceId=f-0003 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:01.200Z INFO  service=shipping-app component=Http traceId=f-0004 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:01.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0004 event=query_completed message="Список отправлений прочитан" durationMs=24 itemCount=7
+2026-11-20T13:00:01.400Z INFO  service=shipping-app component=Http traceId=f-0004 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:01.500Z INFO  service=shipping-app component=Http traceId=f-0005 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:01.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0005 event=query_completed message="Список отправлений прочитан" durationMs=5 itemCount=19
+2026-11-20T13:00:01.700Z INFO  service=shipping-app component=Http traceId=f-0005 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:01.800Z INFO  service=shipping-app component=Http traceId=f-0006 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:01.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0006 event=query_completed message="Список отправлений прочитан" durationMs=34 itemCount=5
+2026-11-20T13:00:02.000Z INFO  service=shipping-app component=Http traceId=f-0006 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:02.100Z INFO  service=shipping-app component=Http traceId=f-0007 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:02.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0007 event=query_completed message="Список отправлений прочитан" durationMs=56 itemCount=2
+2026-11-20T13:00:02.300Z INFO  service=shipping-app component=Http traceId=f-0007 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:02.400Z INFO  service=shipping-app component=Http traceId=f-0008 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:02.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0008 event=query_completed message="Список отправлений прочитан" durationMs=7 itemCount=18
+2026-11-20T13:00:02.600Z INFO  service=shipping-app component=Http traceId=f-0008 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:02.700Z INFO  service=shipping-app component=Http traceId=f-0009 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:02.800Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0009 event=query_completed message="Список отправлений прочитан" durationMs=60 itemCount=6
+2026-11-20T13:00:02.900Z INFO  service=shipping-app component=Http traceId=f-0009 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:03.000Z INFO  service=shipping-app component=Http traceId=f-0010 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:03.100Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0010 event=query_completed message="Список отправлений прочитан" durationMs=39 itemCount=6
+2026-11-20T13:00:03.200Z INFO  service=shipping-app component=Http traceId=f-0010 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:03.300Z INFO  service=shipping-app component=Http traceId=f-0011 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:03.400Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0011 event=query_completed message="Список отправлений прочитан" durationMs=10 itemCount=14
+2026-11-20T13:00:03.500Z INFO  service=shipping-app component=Http traceId=f-0011 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:03.600Z INFO  service=shipping-app component=Http traceId=f-0012 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:03.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0012 event=query_completed message="Список отправлений прочитан" durationMs=45 itemCount=17
+2026-11-20T13:00:03.800Z INFO  service=shipping-app component=Http traceId=f-0012 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:03.900Z INFO  service=shipping-app component=Http traceId=f-0013 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:04.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0013 event=query_completed message="Список отправлений прочитан" durationMs=33 itemCount=3
+2026-11-20T13:00:04.100Z INFO  service=shipping-app component=Http traceId=f-0013 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:04.200Z INFO  service=shipping-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=4100
+2026-11-20T13:00:04.300Z INFO  service=shipping-app component=Http traceId=f-0014 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:04.400Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0014 event=query_completed message="Список отправлений прочитан" durationMs=16 itemCount=8
+2026-11-20T13:00:04.500Z INFO  service=shipping-app component=Http traceId=f-0014 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:04.600Z INFO  service=shipping-app component=Http traceId=f-0015 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:04.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0015 event=query_completed message="Список отправлений прочитан" durationMs=36 itemCount=10
+2026-11-20T13:00:04.800Z INFO  service=shipping-app component=Http traceId=f-0015 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:04.900Z INFO  service=shipping-app component=Http traceId=f-0016 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:05.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0016 event=query_completed message="Список отправлений прочитан" durationMs=50 itemCount=9
+2026-11-20T13:00:05.100Z INFO  service=shipping-app component=Http traceId=f-0016 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:05.200Z INFO  service=shipping-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=5100
+2026-11-20T13:00:05.300Z INFO  service=shipping-app component=Http traceId=f-0017 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:05.400Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0017 event=query_completed message="Список отправлений прочитан" durationMs=9 itemCount=19
+2026-11-20T13:00:05.500Z INFO  service=shipping-app component=Http traceId=f-0017 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:05.600Z INFO  service=shipping-app component=Http traceId=f-0018 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:05.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0018 event=query_completed message="Список отправлений прочитан" durationMs=40 itemCount=14
+2026-11-20T13:00:05.800Z INFO  service=shipping-app component=Http traceId=f-0018 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:05.900Z INFO  service=shipping-app component=Http traceId=f-0019 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:06.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0019 event=query_completed message="Список отправлений прочитан" durationMs=14 itemCount=10
+2026-11-20T13:00:06.100Z INFO  service=shipping-app component=Http traceId=f-0019 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:06.200Z INFO  service=shipping-app component=Http traceId=f-0020 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:06.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0020 event=query_completed message="Список отправлений прочитан" durationMs=31 itemCount=14
+2026-11-20T13:00:06.400Z INFO  service=shipping-app component=Http traceId=f-0020 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:06.500Z INFO  service=shipping-app component=Http traceId=f-0021 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:06.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0021 event=query_completed message="Список отправлений прочитан" durationMs=29 itemCount=1
+2026-11-20T13:00:06.700Z INFO  service=shipping-app component=Http traceId=f-0021 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:06.800Z INFO  service=shipping-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=10
+2026-11-20T13:00:06.900Z INFO  service=shipping-app component=Http traceId=f-0022 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:07.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0022 event=query_completed message="Список отправлений прочитан" durationMs=5 itemCount=11
+2026-11-20T13:00:07.100Z INFO  service=shipping-app component=Http traceId=f-0022 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:07.200Z INFO  service=shipping-app component=Http traceId=f-0023 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:07.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0023 event=query_completed message="Список отправлений прочитан" durationMs=58 itemCount=11
+2026-11-20T13:00:07.400Z INFO  service=shipping-app component=Http traceId=f-0023 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:07.500Z INFO  service=shipping-app component=Http traceId=f-0024 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:07.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0024 event=query_completed message="Список отправлений прочитан" durationMs=58 itemCount=2
+2026-11-20T13:00:07.700Z INFO  service=shipping-app component=Http traceId=f-0024 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:07.800Z INFO  service=shipping-app component=Http traceId=f-0025 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:07.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0025 event=query_completed message="Список отправлений прочитан" durationMs=19 itemCount=10
+2026-11-20T13:00:08.000Z INFO  service=shipping-app component=Http traceId=f-0025 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:08.100Z INFO  service=shipping-app component=Http traceId=f-0026 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:08.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0026 event=query_completed message="Список отправлений прочитан" durationMs=62 itemCount=18
+2026-11-20T13:00:08.300Z INFO  service=shipping-app component=Http traceId=f-0026 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:08.400Z INFO  service=shipping-app component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=136
+2026-11-20T13:00:08.500Z INFO  service=shipping-app component=Http traceId=f-0027 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:08.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0027 event=query_completed message="Список отправлений прочитан" durationMs=22 itemCount=11
+2026-11-20T13:00:08.700Z INFO  service=shipping-app component=Http traceId=f-0027 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:08.800Z INFO  service=shipping-app component=Http traceId=f-0028 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:08.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0028 event=query_completed message="Список отправлений прочитан" durationMs=34 itemCount=13
+2026-11-20T13:00:09.000Z INFO  service=shipping-app component=Http traceId=f-0028 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:09.100Z INFO  service=shipping-app component=Http traceId=f-0029 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:09.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0029 event=query_completed message="Список отправлений прочитан" durationMs=34 itemCount=12
+2026-11-20T13:00:09.300Z INFO  service=shipping-app component=Http traceId=f-0029 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:09.400Z INFO  service=shipping-app component=Http traceId=f-0030 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:09.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0030 event=query_completed message="Список отправлений прочитан" durationMs=61 itemCount=5
+2026-11-20T13:00:09.600Z INFO  service=shipping-app component=Http traceId=f-0030 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:09.700Z INFO  service=shipping-app component=Http traceId=f-0031 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:09.800Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0031 event=query_completed message="Список отправлений прочитан" durationMs=24 itemCount=14
+2026-11-20T13:00:09.900Z INFO  service=shipping-app component=Http traceId=f-0031 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:10.000Z INFO  service=shipping-app component=Http traceId=f-0032 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:10.100Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0032 event=query_completed message="Список отправлений прочитан" durationMs=36 itemCount=16
+2026-11-20T13:00:10.200Z INFO  service=shipping-app component=Http traceId=f-0032 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:10.300Z INFO  service=shipping-app component=Http traceId=f-0033 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:10.400Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0033 event=query_completed message="Список отправлений прочитан" durationMs=38 itemCount=7
+2026-11-20T13:00:10.500Z INFO  service=shipping-app component=Http traceId=f-0033 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:10.600Z INFO  service=shipping-app component=Http traceId=f-0034 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:10.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0034 event=query_completed message="Список отправлений прочитан" durationMs=15 itemCount=18
+2026-11-20T13:00:10.800Z INFO  service=shipping-app component=Http traceId=f-0034 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:10.900Z INFO  service=shipping-app component=Http traceId=f-0035 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:11.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0035 event=query_completed message="Список отправлений прочитан" durationMs=25 itemCount=9
+2026-11-20T13:00:11.100Z INFO  service=shipping-app component=Http traceId=f-0035 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:11.200Z INFO  service=shipping-app component=Http traceId=f-0036 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:11.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0036 event=query_completed message="Список отправлений прочитан" durationMs=44 itemCount=17
+2026-11-20T13:00:11.400Z INFO  service=shipping-app component=Http traceId=f-0036 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:11.500Z INFO  service=shipping-app component=Http traceId=f-0037 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:11.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0037 event=query_completed message="Список отправлений прочитан" durationMs=10 itemCount=17
+2026-11-20T13:00:11.700Z INFO  service=shipping-app component=Http traceId=f-0037 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:11.800Z INFO  service=shipping-app component=Http traceId=f-0038 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:11.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0038 event=query_completed message="Список отправлений прочитан" durationMs=34 itemCount=6
+2026-11-20T13:00:12.000Z INFO  service=shipping-app component=Http traceId=f-0038 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:12.100Z WARN  service=shipping-app component=Metrics traceId=- event=metrics_delivery_delayed message="Внешний сборщик метрик временно недоступен" dependency="metrics-collector"
+2026-11-20T13:00:12.200Z ERROR service=shipping-app component=Metrics traceId=- event=metrics_push_failed message="Не удалось отправить необязательные метрики" exception="SocketTimeoutException" affectsRequests=false
+2026-11-20T13:00:12.300Z INFO  service=shipping-app component=Metrics traceId=- event=metrics_push_completed message="Повторная отправка метрик завершена"
+2026-11-20T13:00:12.400Z INFO  service=shipping-app component=Http traceId=f-0039 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:12.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0039 event=query_completed message="Список отправлений прочитан" durationMs=46 itemCount=16
+2026-11-20T13:00:12.600Z INFO  service=shipping-app component=Http traceId=f-0039 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:12.700Z INFO  service=shipping-app component=Http traceId=f-0040 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:12.800Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0040 event=query_completed message="Список отправлений прочитан" durationMs=63 itemCount=10
+2026-11-20T13:00:12.900Z INFO  service=shipping-app component=Http traceId=f-0040 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:13.000Z INFO  service=shipping-app component=Http traceId=f-0041 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:13.100Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0041 event=query_completed message="Список отправлений прочитан" durationMs=38 itemCount=13
+2026-11-20T13:00:13.200Z INFO  service=shipping-app component=Http traceId=f-0041 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:13.300Z INFO  service=shipping-app component=Http traceId=f-0042 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T13:00:13.400Z INFO  service=shipping-app component=Http traceId=f-0043 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:13.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0043 event=query_completed message="Список отправлений прочитан" durationMs=21 itemCount=14
+2026-11-20T13:00:13.600Z INFO  service=shipping-app component=Http traceId=f-0043 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:13.700Z INFO  service=shipping-app component=Http traceId=f-0044 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:13.800Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0044 event=query_completed message="Список отправлений прочитан" durationMs=70 itemCount=13
+2026-11-20T13:00:13.900Z INFO  service=shipping-app component=Http traceId=f-0044 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:14.000Z INFO  service=shipping-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=13900
+2026-11-20T13:00:14.100Z INFO  service=shipping-app component=Http traceId=f-0045 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:14.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0045 event=query_completed message="Список отправлений прочитан" durationMs=20 itemCount=16
+2026-11-20T13:00:14.300Z INFO  service=shipping-app component=Http traceId=f-0045 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:14.400Z INFO  service=shipping-app component=Http traceId=f-0046 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:14.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0046 event=query_completed message="Список отправлений прочитан" durationMs=54 itemCount=17
+2026-11-20T13:00:14.600Z INFO  service=shipping-app component=Http traceId=f-0046 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:14.700Z INFO  service=shipping-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=14600
+2026-11-20T13:00:14.800Z INFO  service=shipping-app component=Http traceId=f-0047 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:14.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0047 event=query_completed message="Список отправлений прочитан" durationMs=69 itemCount=6
+2026-11-20T13:00:15.000Z INFO  service=shipping-app component=Http traceId=f-0047 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:15.100Z INFO  service=shipping-app component=Http traceId=f-0048 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:15.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0048 event=query_completed message="Список отправлений прочитан" durationMs=36 itemCount=16
+2026-11-20T13:00:15.300Z INFO  service=shipping-app component=Http traceId=f-0048 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:15.400Z INFO  service=shipping-app component=Http traceId=f-0049 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:15.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0049 event=query_completed message="Список отправлений прочитан" durationMs=8 itemCount=11
+2026-11-20T13:00:15.600Z INFO  service=shipping-app component=Http traceId=f-0049 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:15.700Z INFO  service=shipping-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=53
+2026-11-20T13:00:15.800Z INFO  service=shipping-app component=Http traceId=f-0050 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:15.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0050 event=query_completed message="Список отправлений прочитан" durationMs=42 itemCount=15
+2026-11-20T13:00:16.000Z INFO  service=shipping-app component=Http traceId=f-0050 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:16.100Z INFO  service=shipping-app component=Http traceId=f-0051 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:16.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0051 event=query_completed message="Список отправлений прочитан" durationMs=6 itemCount=19
+2026-11-20T13:00:16.300Z INFO  service=shipping-app component=Http traceId=f-0051 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:16.400Z INFO  service=shipping-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=9
+2026-11-20T13:00:16.500Z INFO  service=shipping-app component=Http traceId=f-0052 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:16.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0052 event=query_completed message="Список отправлений прочитан" durationMs=68 itemCount=8
+2026-11-20T13:00:16.700Z INFO  service=shipping-app component=Http traceId=f-0052 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:16.800Z INFO  service=shipping-app component=Http traceId=f-0053 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:16.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0053 event=query_completed message="Список отправлений прочитан" durationMs=34 itemCount=12
+2026-11-20T13:00:17.000Z INFO  service=shipping-app component=Http traceId=f-0053 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:17.100Z INFO  service=shipping-app component=Http traceId=f-0054 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:17.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0054 event=query_completed message="Список отправлений прочитан" durationMs=51 itemCount=3
+2026-11-20T13:00:17.300Z INFO  service=shipping-app component=Http traceId=f-0054 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:17.400Z INFO  service=shipping-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=14
+2026-11-20T13:00:17.500Z INFO  service=shipping-app component=Http traceId=f-0055 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:17.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0055 event=query_completed message="Список отправлений прочитан" durationMs=54 itemCount=15
+2026-11-20T13:00:17.700Z INFO  service=shipping-app component=Http traceId=f-0055 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:17.800Z INFO  service=shipping-app component=Http traceId=f-0056 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:17.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0056 event=query_completed message="Список отправлений прочитан" durationMs=65 itemCount=4
+2026-11-20T13:00:18.000Z INFO  service=shipping-app component=Http traceId=f-0056 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:18.100Z INFO  service=shipping-app component=Http traceId=f-0057 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:18.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0057 event=query_completed message="Список отправлений прочитан" durationMs=52 itemCount=6
+2026-11-20T13:00:18.300Z INFO  service=shipping-app component=Http traceId=f-0057 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:18.400Z INFO  service=shipping-app component=Http traceId=f-0058 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:18.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0058 event=query_completed message="Список отправлений прочитан" durationMs=32 itemCount=8
+2026-11-20T13:00:18.600Z INFO  service=shipping-app component=Http traceId=f-0058 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:18.700Z INFO  service=shipping-app component=Http traceId=f-0059 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:18.800Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0059 event=query_completed message="Список отправлений прочитан" durationMs=53 itemCount=4
+2026-11-20T13:00:18.900Z INFO  service=shipping-app component=Http traceId=f-0059 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:19.000Z INFO  service=shipping-app component=Http traceId=f-0060 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:19.100Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0060 event=query_completed message="Список отправлений прочитан" durationMs=14 itemCount=1
+2026-11-20T13:00:19.200Z INFO  service=shipping-app component=Http traceId=f-0060 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:19.300Z INFO  service=shipping-app component=Http traceId=f-0061 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:19.400Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0061 event=query_completed message="Список отправлений прочитан" durationMs=23 itemCount=1
+2026-11-20T13:00:19.500Z INFO  service=shipping-app component=Http traceId=f-0061 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:19.600Z INFO  service=shipping-app component=Http traceId=f-0062 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:19.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0062 event=query_completed message="Список отправлений прочитан" durationMs=12 itemCount=19
+2026-11-20T13:00:19.800Z INFO  service=shipping-app component=Http traceId=f-0062 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:19.900Z INFO  service=shipping-app component=Http traceId=f-0063 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:20.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0063 event=query_completed message="Список отправлений прочитан" durationMs=32 itemCount=13
+2026-11-20T13:00:20.100Z INFO  service=shipping-app component=Http traceId=f-0063 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:20.200Z INFO  service=shipping-app component=Http traceId=f-0064 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:20.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0064 event=query_completed message="Список отправлений прочитан" durationMs=15 itemCount=18
+2026-11-20T13:00:20.400Z INFO  service=shipping-app component=Http traceId=f-0064 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:20.500Z INFO  service=shipping-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=20400
+2026-11-20T13:00:20.600Z INFO  service=shipping-app component=Http traceId=f-0065 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:20.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0065 event=query_completed message="Список отправлений прочитан" durationMs=66 itemCount=9
+2026-11-20T13:00:20.800Z INFO  service=shipping-app component=Http traceId=f-0065 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:20.900Z INFO  service=shipping-app component=Http traceId=f-0066 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:21.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0066 event=query_completed message="Список отправлений прочитан" durationMs=70 itemCount=2
+2026-11-20T13:00:21.100Z INFO  service=shipping-app component=Http traceId=f-0066 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:21.200Z INFO  service=shipping-app component=Http traceId=f-0067 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:21.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0067 event=query_completed message="Список отправлений прочитан" durationMs=24 itemCount=19
+2026-11-20T13:00:21.400Z INFO  service=shipping-app component=Http traceId=f-0067 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:21.500Z INFO  service=shipping-app component=Http traceId=f-0068 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:21.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0068 event=query_completed message="Список отправлений прочитан" durationMs=60 itemCount=9
+2026-11-20T13:00:21.700Z INFO  service=shipping-app component=Http traceId=f-0068 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:21.800Z INFO  service=shipping-app component=Http traceId=f-0069 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:21.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0069 event=query_completed message="Список отправлений прочитан" durationMs=35 itemCount=5
+2026-11-20T13:00:22.000Z INFO  service=shipping-app component=Http traceId=f-0069 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:22.100Z INFO  service=shipping-app component=Http traceId=f-0070 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:22.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0070 event=query_completed message="Список отправлений прочитан" durationMs=45 itemCount=4
+2026-11-20T13:00:22.300Z INFO  service=shipping-app component=Http traceId=f-0070 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:22.400Z INFO  service=shipping-app component=Http traceId=f-0071 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:22.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0071 event=query_completed message="Список отправлений прочитан" durationMs=33 itemCount=8
+2026-11-20T13:00:22.600Z INFO  service=shipping-app component=Http traceId=f-0071 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:22.700Z INFO  service=shipping-app component=Http traceId=f-0072 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:22.800Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0072 event=query_completed message="Список отправлений прочитан" durationMs=60 itemCount=1
+2026-11-20T13:00:22.900Z INFO  service=shipping-app component=Http traceId=f-0072 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:23.000Z INFO  service=shipping-app component=Http traceId=f-0073 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:23.100Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0073 event=query_completed message="Список отправлений прочитан" durationMs=8 itemCount=4
+2026-11-20T13:00:23.200Z INFO  service=shipping-app component=Http traceId=f-0073 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:23.300Z INFO  service=shipping-app component=Http traceId=f-0074 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:23.400Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0074 event=query_completed message="Список отправлений прочитан" durationMs=68 itemCount=9
+2026-11-20T13:00:23.500Z INFO  service=shipping-app component=Http traceId=f-0074 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:23.600Z INFO  service=shipping-app component=Http traceId=f-0075 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:23.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0075 event=query_completed message="Список отправлений прочитан" durationMs=56 itemCount=6
+2026-11-20T13:00:23.800Z INFO  service=shipping-app component=Http traceId=f-0075 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:23.900Z INFO  service=shipping-app component=Http traceId=f-0076 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:24.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0076 event=query_completed message="Список отправлений прочитан" durationMs=62 itemCount=3
+2026-11-20T13:00:24.100Z INFO  service=shipping-app component=Http traceId=f-0076 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:24.200Z INFO  service=shipping-app component=Http traceId=f-0077 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:24.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0077 event=query_completed message="Список отправлений прочитан" durationMs=48 itemCount=17
+2026-11-20T13:00:24.400Z INFO  service=shipping-app component=Http traceId=f-0077 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:24.500Z INFO  service=shipping-app component=Http traceId=f-0078 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:24.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0078 event=query_completed message="Список отправлений прочитан" durationMs=50 itemCount=20
+2026-11-20T13:00:24.700Z INFO  service=shipping-app component=Http traceId=f-0078 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:24.800Z INFO  service=shipping-app component=Http traceId=f-0079 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:24.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0079 event=query_completed message="Список отправлений прочитан" durationMs=19 itemCount=13
+2026-11-20T13:00:25.000Z INFO  service=shipping-app component=Http traceId=f-0079 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:25.100Z INFO  service=shipping-app component=Http traceId=f-0080 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:25.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0080 event=query_completed message="Список отправлений прочитан" durationMs=44 itemCount=14
+2026-11-20T13:00:25.300Z INFO  service=shipping-app component=Http traceId=f-0080 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:25.400Z INFO  service=shipping-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=12
+2026-11-20T13:00:25.500Z INFO  service=shipping-app component=Http traceId=f-0081 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:25.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0081 event=query_completed message="Список отправлений прочитан" durationMs=43 itemCount=14
+2026-11-20T13:00:25.700Z INFO  service=shipping-app component=Http traceId=f-0081 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:25.800Z INFO  service=shipping-app component=Http traceId=f-0082 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:25.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0082 event=query_completed message="Список отправлений прочитан" durationMs=59 itemCount=15
+2026-11-20T13:00:26.000Z INFO  service=shipping-app component=Http traceId=f-0082 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:26.100Z INFO  service=shipping-app component=Http traceId=f-0083 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:26.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0083 event=query_completed message="Список отправлений прочитан" durationMs=56 itemCount=1
+2026-11-20T13:00:26.300Z INFO  service=shipping-app component=Http traceId=f-0083 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:26.400Z INFO  service=shipping-app component=Http traceId=f-0084 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:26.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0084 event=query_completed message="Список отправлений прочитан" durationMs=10 itemCount=5
+2026-11-20T13:00:26.600Z INFO  service=shipping-app component=Http traceId=f-0084 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:26.700Z INFO  service=shipping-app component=Http traceId=f-0085 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:26.800Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0085 event=query_completed message="Список отправлений прочитан" durationMs=12 itemCount=7
+2026-11-20T13:00:26.900Z INFO  service=shipping-app component=Http traceId=f-0085 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:27.000Z INFO  service=shipping-app component=Http traceId=f-0086 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:27.100Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0086 event=query_completed message="Список отправлений прочитан" durationMs=15 itemCount=14
+2026-11-20T13:00:27.200Z INFO  service=shipping-app component=Http traceId=f-0086 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:27.300Z INFO  service=shipping-app component=Http traceId=f-0087 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:27.400Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0087 event=query_completed message="Список отправлений прочитан" durationMs=36 itemCount=11
+2026-11-20T13:00:27.500Z INFO  service=shipping-app component=Http traceId=f-0087 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:27.600Z INFO  service=shipping-app component=Http traceId=f-0088 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:27.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0088 event=query_completed message="Список отправлений прочитан" durationMs=59 itemCount=19
+2026-11-20T13:00:27.800Z INFO  service=shipping-app component=Http traceId=f-0088 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:27.900Z INFO  service=shipping-app component=Http traceId=f-0089 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:28.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0089 event=query_completed message="Список отправлений прочитан" durationMs=61 itemCount=3
+2026-11-20T13:00:28.100Z INFO  service=shipping-app component=Http traceId=f-0089 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:28.200Z INFO  service=shipping-app component=Http traceId=f-0090 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:28.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0090 event=query_completed message="Список отправлений прочитан" durationMs=33 itemCount=9
+2026-11-20T13:00:28.400Z INFO  service=shipping-app component=Http traceId=f-0090 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:28.500Z INFO  service=shipping-app component=Http traceId=f-0091 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:28.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0091 event=query_completed message="Список отправлений прочитан" durationMs=56 itemCount=18
+2026-11-20T13:00:28.700Z INFO  service=shipping-app component=Http traceId=f-0091 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:28.800Z INFO  service=shipping-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=10
+2026-11-20T13:00:28.900Z INFO  service=shipping-app component=Http traceId=f-0092 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:29.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0092 event=query_completed message="Список отправлений прочитан" durationMs=67 itemCount=12
+2026-11-20T13:00:29.100Z INFO  service=shipping-app component=Http traceId=f-0092 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:29.200Z INFO  service=shipping-app component=Http traceId=f-0093 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:29.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0093 event=query_completed message="Список отправлений прочитан" durationMs=68 itemCount=5
+2026-11-20T13:00:29.400Z INFO  service=shipping-app component=Http traceId=f-0093 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:29.500Z INFO  service=shipping-app component=Http traceId=f-0094 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:29.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0094 event=query_completed message="Список отправлений прочитан" durationMs=11 itemCount=13
+2026-11-20T13:00:29.700Z INFO  service=shipping-app component=Http traceId=f-0094 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:29.800Z INFO  service=shipping-app component=Http traceId=f-0095 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:29.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0095 event=query_completed message="Список отправлений прочитан" durationMs=49 itemCount=15
+2026-11-20T13:00:30.000Z INFO  service=shipping-app component=Http traceId=f-0095 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:30.100Z INFO  service=shipping-app component=Http traceId=f-0096 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:30.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0096 event=query_completed message="Список отправлений прочитан" durationMs=36 itemCount=18
+2026-11-20T13:00:30.300Z INFO  service=shipping-app component=Http traceId=f-0096 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:30.400Z INFO  service=shipping-app component=Http traceId=f-0097 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:30.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0097 event=query_completed message="Список отправлений прочитан" durationMs=62 itemCount=8
+2026-11-20T13:00:30.600Z INFO  service=shipping-app component=Http traceId=f-0097 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:30.700Z INFO  service=shipping-app component=Http traceId=f-0098 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:30.800Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0098 event=query_completed message="Список отправлений прочитан" durationMs=50 itemCount=9
+2026-11-20T13:00:30.900Z INFO  service=shipping-app component=Http traceId=f-0098 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:31.000Z INFO  service=shipping-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=12
+2026-11-20T13:00:31.100Z INFO  service=shipping-app component=Http traceId=f-0099 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:31.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0099 event=query_completed message="Список отправлений прочитан" durationMs=46 itemCount=18
+2026-11-20T13:00:31.300Z INFO  service=shipping-app component=Http traceId=f-0099 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:31.400Z INFO  service=shipping-app component=Http traceId=f-0100 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:31.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0100 event=query_completed message="Список отправлений прочитан" durationMs=30 itemCount=17
+2026-11-20T13:00:31.600Z INFO  service=shipping-app component=Http traceId=f-0100 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:31.700Z INFO  service=shipping-app component=Http traceId=f-0101 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:31.800Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0101 event=query_completed message="Список отправлений прочитан" durationMs=24 itemCount=3
+2026-11-20T13:00:31.900Z INFO  service=shipping-app component=Http traceId=f-0101 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:32.000Z INFO  service=shipping-app component=Http traceId=f-0102 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:32.100Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0102 event=query_completed message="Список отправлений прочитан" durationMs=15 itemCount=12
+2026-11-20T13:00:32.200Z INFO  service=shipping-app component=Http traceId=f-0102 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:32.300Z INFO  service=shipping-app component=Http traceId=f-0103 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:32.400Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0103 event=query_completed message="Список отправлений прочитан" durationMs=23 itemCount=3
+2026-11-20T13:00:32.500Z INFO  service=shipping-app component=Http traceId=f-0103 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:32.600Z INFO  service=shipping-app component=Http traceId=f-0104 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:32.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0104 event=query_completed message="Список отправлений прочитан" durationMs=9 itemCount=9
+2026-11-20T13:00:32.800Z INFO  service=shipping-app component=Http traceId=f-0104 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:32.900Z INFO  service=shipping-app component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=193
+2026-11-20T13:00:33.000Z INFO  service=shipping-app component=Http traceId=f-0105 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T13:00:33.100Z INFO  service=shipping-app component=Http traceId=f-0106 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:33.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0106 event=query_completed message="Список отправлений прочитан" durationMs=33 itemCount=5
+2026-11-20T13:00:33.300Z INFO  service=shipping-app component=Http traceId=f-0106 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:33.400Z INFO  service=shipping-app component=Http traceId=f-0107 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:33.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0107 event=query_completed message="Список отправлений прочитан" durationMs=8 itemCount=6
+2026-11-20T13:00:33.600Z INFO  service=shipping-app component=Http traceId=f-0107 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:33.700Z INFO  service=shipping-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=47
+2026-11-20T13:00:33.800Z INFO  service=shipping-app component=Http traceId=f-0108 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:33.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0108 event=query_completed message="Список отправлений прочитан" durationMs=68 itemCount=9
+2026-11-20T13:00:34.000Z INFO  service=shipping-app component=Http traceId=f-0108 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:34.100Z INFO  service=shipping-app component=Http traceId=f-0109 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:34.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0109 event=query_completed message="Список отправлений прочитан" durationMs=16 itemCount=11
+2026-11-20T13:00:34.300Z INFO  service=shipping-app component=Http traceId=f-0109 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:34.400Z INFO  service=shipping-app component=Http traceId=f-0110 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:34.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0110 event=query_completed message="Список отправлений прочитан" durationMs=31 itemCount=19
+2026-11-20T13:00:34.600Z INFO  service=shipping-app component=Http traceId=f-0110 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:34.700Z INFO  service=shipping-app component=Http traceId=f-0111 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:34.800Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0111 event=query_completed message="Список отправлений прочитан" durationMs=17 itemCount=7
+2026-11-20T13:00:34.900Z INFO  service=shipping-app component=Http traceId=f-0111 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:35.000Z INFO  service=shipping-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=44
+2026-11-20T13:00:35.100Z INFO  service=shipping-app component=Http traceId=f-0112 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:35.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0112 event=query_completed message="Список отправлений прочитан" durationMs=40 itemCount=3
+2026-11-20T13:00:35.300Z INFO  service=shipping-app component=Http traceId=f-0112 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:35.400Z INFO  service=shipping-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=20
+2026-11-20T13:00:35.500Z INFO  service=shipping-app component=Http traceId=f-0113 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:35.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0113 event=query_completed message="Список отправлений прочитан" durationMs=69 itemCount=10
+2026-11-20T13:00:35.700Z INFO  service=shipping-app component=Http traceId=f-0113 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:35.800Z INFO  service=shipping-app component=Http traceId=f-0114 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:35.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0114 event=query_completed message="Список отправлений прочитан" durationMs=63 itemCount=14
+2026-11-20T13:00:36.000Z INFO  service=shipping-app component=Http traceId=f-0114 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:36.100Z INFO  service=shipping-app component=Http traceId=f-0115 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:36.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0115 event=query_completed message="Список отправлений прочитан" durationMs=55 itemCount=18
+2026-11-20T13:00:36.300Z INFO  service=shipping-app component=Http traceId=f-0115 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:36.400Z INFO  service=shipping-app component=Http traceId=f-0116 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:36.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0116 event=query_completed message="Список отправлений прочитан" durationMs=58 itemCount=13
+2026-11-20T13:00:36.600Z INFO  service=shipping-app component=Http traceId=f-0116 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:36.700Z INFO  service=shipping-app component=Http traceId=f-0117 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:36.800Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0117 event=query_completed message="Список отправлений прочитан" durationMs=70 itemCount=10
+2026-11-20T13:00:36.900Z INFO  service=shipping-app component=Http traceId=f-0117 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:37.000Z INFO  service=shipping-app component=Http traceId=f-0118 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:37.100Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0118 event=query_completed message="Список отправлений прочитан" durationMs=7 itemCount=16
+2026-11-20T13:00:37.200Z INFO  service=shipping-app component=Http traceId=f-0118 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:37.300Z INFO  service=shipping-app component=Http traceId=f-0119 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:37.400Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0119 event=query_completed message="Список отправлений прочитан" durationMs=9 itemCount=6
+2026-11-20T13:00:37.500Z INFO  service=shipping-app component=Http traceId=f-0119 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:37.600Z INFO  service=shipping-app component=Http traceId=f-0120 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:37.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0120 event=query_completed message="Список отправлений прочитан" durationMs=55 itemCount=3
+2026-11-20T13:00:37.800Z INFO  service=shipping-app component=Http traceId=f-0120 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:37.900Z INFO  service=shipping-app component=Http traceId=f-0121 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:38.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0121 event=query_completed message="Список отправлений прочитан" durationMs=42 itemCount=1
+2026-11-20T13:00:38.100Z INFO  service=shipping-app component=Http traceId=f-0121 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:38.200Z INFO  service=shipping-app component=Http traceId=f-0122 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:38.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0122 event=query_completed message="Список отправлений прочитан" durationMs=10 itemCount=9
+2026-11-20T13:00:38.400Z INFO  service=shipping-app component=Http traceId=f-0122 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:38.500Z INFO  service=shipping-app component=Http traceId=f-0123 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:38.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0123 event=query_completed message="Список отправлений прочитан" durationMs=34 itemCount=9
+2026-11-20T13:00:38.700Z INFO  service=shipping-app component=Http traceId=f-0123 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:38.800Z INFO  service=shipping-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=47
+2026-11-20T13:00:38.900Z INFO  service=shipping-app component=Http traceId=f-0124 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:39.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0124 event=query_completed message="Список отправлений прочитан" durationMs=26 itemCount=17
+2026-11-20T13:00:39.100Z INFO  service=shipping-app component=Http traceId=f-0124 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:39.200Z INFO  service=shipping-app component=Http traceId=f-0125 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:39.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0125 event=query_completed message="Список отправлений прочитан" durationMs=12 itemCount=8
+2026-11-20T13:00:39.400Z INFO  service=shipping-app component=Http traceId=f-0125 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:39.500Z INFO  service=shipping-app component=Http traceId=f-0126 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:39.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0126 event=query_completed message="Список отправлений прочитан" durationMs=55 itemCount=8
+2026-11-20T13:00:39.700Z INFO  service=shipping-app component=Http traceId=f-0126 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:39.800Z INFO  service=shipping-app component=Http traceId=f-0127 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:39.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0127 event=query_completed message="Список отправлений прочитан" durationMs=11 itemCount=13
+2026-11-20T13:00:40.000Z INFO  service=shipping-app component=Http traceId=f-0127 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:40.100Z INFO  service=shipping-app component=Http traceId=f-0128 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:40.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0128 event=query_completed message="Список отправлений прочитан" durationMs=31 itemCount=20
+2026-11-20T13:00:40.300Z INFO  service=shipping-app component=Http traceId=f-0128 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:40.400Z INFO  service=shipping-app component=Http traceId=f-0129 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:40.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0129 event=query_completed message="Список отправлений прочитан" durationMs=9 itemCount=20
+2026-11-20T13:00:40.600Z INFO  service=shipping-app component=Http traceId=f-0129 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:40.700Z INFO  service=shipping-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=40600
+2026-11-20T13:00:40.800Z INFO  service=shipping-app component=Http traceId=f-0130 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:40.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0130 event=query_completed message="Список отправлений прочитан" durationMs=23 itemCount=19
+2026-11-20T13:00:41.000Z INFO  service=shipping-app component=Http traceId=f-0130 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:41.100Z INFO  service=shipping-app component=Http traceId=f-0131 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:41.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0131 event=query_completed message="Список отправлений прочитан" durationMs=49 itemCount=10
+2026-11-20T13:00:41.300Z INFO  service=shipping-app component=Http traceId=f-0131 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:41.400Z INFO  service=shipping-app component=Http traceId=f-0132 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:41.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0132 event=query_completed message="Список отправлений прочитан" durationMs=49 itemCount=13
+2026-11-20T13:00:41.600Z INFO  service=shipping-app component=Http traceId=f-0132 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:41.700Z INFO  service=shipping-app component=Http traceId=f-0133 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:41.800Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0133 event=query_completed message="Список отправлений прочитан" durationMs=58 itemCount=11
+2026-11-20T13:00:41.900Z INFO  service=shipping-app component=Http traceId=f-0133 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:42.000Z INFO  service=shipping-app component=Http traceId=f-0134 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:42.100Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0134 event=query_completed message="Список отправлений прочитан" durationMs=52 itemCount=7
+2026-11-20T13:00:42.200Z INFO  service=shipping-app component=Http traceId=f-0134 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:42.300Z INFO  service=shipping-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=28
+2026-11-20T13:00:42.400Z INFO  service=shipping-app component=Http traceId=f-0135 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:42.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0135 event=query_completed message="Список отправлений прочитан" durationMs=21 itemCount=2
+2026-11-20T13:00:42.600Z INFO  service=shipping-app component=Http traceId=f-0135 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:42.700Z INFO  service=shipping-app component=Http traceId=f-0136 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:42.800Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0136 event=query_completed message="Список отправлений прочитан" durationMs=15 itemCount=11
+2026-11-20T13:00:42.900Z INFO  service=shipping-app component=Http traceId=f-0136 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:43.000Z INFO  service=shipping-app component=Http traceId=f-0137 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:43.100Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0137 event=query_completed message="Список отправлений прочитан" durationMs=56 itemCount=12
+2026-11-20T13:00:43.200Z INFO  service=shipping-app component=Http traceId=f-0137 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:43.300Z INFO  service=shipping-app component=Http traceId=f-0138 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:43.400Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0138 event=query_completed message="Список отправлений прочитан" durationMs=61 itemCount=13
+2026-11-20T13:00:43.500Z INFO  service=shipping-app component=Http traceId=f-0138 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:43.600Z INFO  service=shipping-app component=Http traceId=f-0139 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:43.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0139 event=query_completed message="Список отправлений прочитан" durationMs=19 itemCount=8
+2026-11-20T13:00:43.800Z INFO  service=shipping-app component=Http traceId=f-0139 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:43.900Z INFO  service=shipping-app component=Http traceId=f-0140 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:44.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0140 event=query_completed message="Список отправлений прочитан" durationMs=49 itemCount=7
+2026-11-20T13:00:44.100Z INFO  service=shipping-app component=Http traceId=f-0140 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:44.200Z INFO  service=shipping-app component=Http traceId=f-0141 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:44.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0141 event=query_completed message="Список отправлений прочитан" durationMs=35 itemCount=18
+2026-11-20T13:00:44.400Z INFO  service=shipping-app component=Http traceId=f-0141 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:44.500Z INFO  service=shipping-app component=Http traceId=f-0142 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:44.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0142 event=query_completed message="Список отправлений прочитан" durationMs=39 itemCount=6
+2026-11-20T13:00:44.700Z INFO  service=shipping-app component=Http traceId=f-0142 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:44.800Z INFO  service=shipping-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=17
+2026-11-20T13:00:44.900Z INFO  service=shipping-app component=Http traceId=f-0143 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:45.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0143 event=query_completed message="Список отправлений прочитан" durationMs=9 itemCount=11
+2026-11-20T13:00:45.100Z INFO  service=shipping-app component=Http traceId=f-0143 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:45.200Z INFO  service=shipping-app component=Http traceId=f-0144 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:45.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0144 event=query_completed message="Список отправлений прочитан" durationMs=36 itemCount=3
+2026-11-20T13:00:45.400Z INFO  service=shipping-app component=Http traceId=f-0144 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:45.500Z INFO  service=shipping-app component=Http traceId=f-0145 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:45.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0145 event=query_completed message="Список отправлений прочитан" durationMs=24 itemCount=4
+2026-11-20T13:00:45.700Z INFO  service=shipping-app component=Http traceId=f-0145 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:45.800Z INFO  service=shipping-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=45700
+2026-11-20T13:00:45.900Z INFO  service=shipping-app component=Http traceId=f-0146 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:46.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0146 event=query_completed message="Список отправлений прочитан" durationMs=10 itemCount=5
+2026-11-20T13:00:46.100Z INFO  service=shipping-app component=Http traceId=f-0146 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:46.200Z INFO  service=shipping-app component=Http traceId=f-0147 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:46.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0147 event=query_completed message="Список отправлений прочитан" durationMs=10 itemCount=10
+2026-11-20T13:00:46.400Z INFO  service=shipping-app component=Http traceId=f-0147 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:46.500Z INFO  service=shipping-app component=Http traceId=f-0148 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T13:00:46.600Z INFO  service=shipping-app component=Http traceId=f-0149 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:46.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0149 event=query_completed message="Список отправлений прочитан" durationMs=7 itemCount=2
+2026-11-20T13:00:46.800Z INFO  service=shipping-app component=Http traceId=f-0149 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:46.900Z INFO  service=shipping-app component=Http traceId=f-0150 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:47.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0150 event=query_completed message="Список отправлений прочитан" durationMs=13 itemCount=11
+2026-11-20T13:00:47.100Z INFO  service=shipping-app component=Http traceId=f-0150 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:47.200Z INFO  service=shipping-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=17
+2026-11-20T13:00:47.300Z INFO  service=shipping-app component=Http traceId=f-0151 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:47.400Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0151 event=query_completed message="Список отправлений прочитан" durationMs=66 itemCount=15
+2026-11-20T13:00:47.500Z INFO  service=shipping-app component=Http traceId=f-0151 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:47.600Z INFO  service=shipping-app component=Http traceId=f-0152 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:47.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0152 event=query_completed message="Список отправлений прочитан" durationMs=58 itemCount=18
+2026-11-20T13:00:47.800Z INFO  service=shipping-app component=Http traceId=f-0152 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:47.900Z INFO  service=shipping-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=14
+2026-11-20T13:00:48.000Z INFO  service=shipping-app component=Http traceId=f-0153 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T13:00:48.100Z INFO  service=shipping-app component=Deployment traceId=- event=release_activated message="Активирована версия отправителя событий" oldVersion="3.1" newVersion="3.2"
+2026-11-20T13:00:48.200Z INFO  service=shipping-app component=EventPublisher traceId=- event=schema_selected message="Выбрана версия схемы исходящих событий" oldSchemaVersion=1 newSchemaVersion=2 topic="route-requests"
+2026-11-20T13:00:48.300Z INFO  service=route-worker component=Deserializer traceId=- event=schema_supported message="Версия схемы потребителя не изменена" supportedVersion=1
+2026-11-20T13:00:48.400Z INFO  service=shipping-app component=Http traceId=f-0154 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:48.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0154 event=query_completed message="Список отправлений прочитан" durationMs=12 itemCount=20
+2026-11-20T13:00:48.600Z INFO  service=shipping-app component=Http traceId=f-0154 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:48.700Z INFO  service=shipping-app component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=149
+2026-11-20T13:00:48.800Z INFO  service=shipping-app component=Http traceId=f-0155 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:48.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0155 event=query_completed message="Список отправлений прочитан" durationMs=18 itemCount=2
+2026-11-20T13:00:49.000Z INFO  service=shipping-app component=Http traceId=f-0155 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:49.100Z INFO  service=shipping-app component=Http traceId=f-0156 event=request_started message="Запрошен расчёт маршрута" method="POST" path="/routes/calculate" jobId="job-300"
+2026-11-20T13:00:49.200Z INFO  service=shipping-app component=EventPublisher traceId=f-0156 event=message_published message="Событие отправлено в очередь" messageId="route-300" jobId="job-300" schemaVersion=2 topic="route-requests"
+2026-11-20T13:00:49.300Z INFO  service=event-broker component=Delivery traceId=f-0157 event=message_delivered message="Событие доставлено обработчику" messageId="route-300" jobId="job-300" topic="route-requests"
+2026-11-20T13:00:49.400Z ERROR service=route-worker component=Deserializer traceId=f-0157 event=message_decode_failed message="Версия схемы не поддерживается обработчиком" messageId="route-300" jobId="job-300" schemaVersion=2 supportedVersion=1 exception="UnsupportedSchemaVersionException"
+2026-11-20T13:00:49.500Z WARN  service=event-broker component=Delivery traceId=f-0157 event=message_dead_lettered message="Событие перемещено в очередь необработанных" messageId="route-300" jobId="job-300"
+2026-11-20T13:00:49.600Z INFO  service=shipping-app component=RouteClient traceId=f-0156 event=waiting_for_result message="Ожидание результата расчёта" jobId="job-300" timeoutMs=2000
+2026-11-20T13:00:49.700Z INFO  service=shipping-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=49600
+2026-11-20T13:00:49.800Z INFO  service=shipping-app component=Http traceId=f-0158 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:49.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0158 event=query_completed message="Список отправлений прочитан" durationMs=67 itemCount=2
+2026-11-20T13:00:50.000Z INFO  service=shipping-app component=Http traceId=f-0158 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:50.100Z INFO  service=shipping-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=10
+2026-11-20T13:00:50.200Z INFO  service=shipping-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=17
+2026-11-20T13:00:50.300Z INFO  service=shipping-app component=Http traceId=f-0159 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:50.400Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0159 event=query_completed message="Список отправлений прочитан" durationMs=5 itemCount=16
+2026-11-20T13:00:50.500Z INFO  service=shipping-app component=Http traceId=f-0159 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:50.600Z INFO  service=shipping-app component=Http traceId=f-0160 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:50.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0160 event=query_completed message="Список отправлений прочитан" durationMs=65 itemCount=1
+2026-11-20T13:00:50.800Z INFO  service=shipping-app component=Http traceId=f-0160 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:51.600Z ERROR service=shipping-app component=RouteClient traceId=f-0156 event=result_timeout message="Результат расчёта не получен" jobId="job-300" timeoutMs=2000
+2026-11-20T13:00:51.700Z ERROR service=shipping-app component=Http traceId=f-0156 event=request_completed message="Не удалось дождаться расчёта маршрута" jobId="job-300" status=504
+2026-11-20T13:00:51.800Z INFO  service=shipping-app component=Http traceId=f-0161 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T13:00:51.900Z INFO  service=shipping-app component=Http traceId=f-0162 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:52.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0162 event=query_completed message="Список отправлений прочитан" durationMs=30 itemCount=16
+2026-11-20T13:00:52.100Z INFO  service=shipping-app component=Http traceId=f-0162 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:52.200Z INFO  service=shipping-app component=Http traceId=f-0163 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:52.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0163 event=query_completed message="Список отправлений прочитан" durationMs=27 itemCount=13
+2026-11-20T13:00:52.400Z INFO  service=shipping-app component=Http traceId=f-0163 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:52.500Z INFO  service=shipping-app component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=63
+2026-11-20T13:00:52.600Z INFO  service=shipping-app component=Http traceId=f-0164 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:52.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0164 event=query_completed message="Список отправлений прочитан" durationMs=48 itemCount=12
+2026-11-20T13:00:52.800Z INFO  service=shipping-app component=Http traceId=f-0164 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:52.900Z INFO  service=shipping-app component=Http traceId=f-0165 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:53.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0165 event=query_completed message="Список отправлений прочитан" durationMs=40 itemCount=19
+2026-11-20T13:00:53.100Z INFO  service=shipping-app component=Http traceId=f-0165 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:53.200Z INFO  service=shipping-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=35
+2026-11-20T13:00:53.300Z INFO  service=shipping-app component=Http traceId=f-0166 event=request_started message="Запрошен расчёт маршрута" method="POST" path="/routes/calculate" jobId="job-301"
+2026-11-20T13:00:53.400Z INFO  service=shipping-app component=EventPublisher traceId=f-0166 event=message_published message="Событие отправлено в очередь" messageId="route-301" jobId="job-301" schemaVersion=2 topic="route-requests"
+2026-11-20T13:00:53.500Z INFO  service=event-broker component=Delivery traceId=f-0167 event=message_delivered message="Событие доставлено обработчику" messageId="route-301" jobId="job-301" topic="route-requests"
+2026-11-20T13:00:53.600Z ERROR service=route-worker component=Deserializer traceId=f-0167 event=message_decode_failed message="Версия схемы не поддерживается обработчиком" messageId="route-301" jobId="job-301" schemaVersion=2 supportedVersion=1 exception="UnsupportedSchemaVersionException"
+2026-11-20T13:00:53.700Z WARN  service=event-broker component=Delivery traceId=f-0167 event=message_dead_lettered message="Событие перемещено в очередь необработанных" messageId="route-301" jobId="job-301"
+2026-11-20T13:00:53.800Z INFO  service=shipping-app component=RouteClient traceId=f-0166 event=waiting_for_result message="Ожидание результата расчёта" jobId="job-301" timeoutMs=2000
+2026-11-20T13:00:53.900Z INFO  service=shipping-app component=Http traceId=f-0168 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:54.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0168 event=query_completed message="Список отправлений прочитан" durationMs=39 itemCount=8
+2026-11-20T13:00:54.100Z INFO  service=shipping-app component=Http traceId=f-0168 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:54.200Z INFO  service=shipping-app component=Http traceId=f-0169 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:54.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0169 event=query_completed message="Список отправлений прочитан" durationMs=54 itemCount=6
+2026-11-20T13:00:54.400Z INFO  service=shipping-app component=Http traceId=f-0169 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:54.500Z INFO  service=shipping-app component=Http traceId=f-0170 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:54.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0170 event=query_completed message="Список отправлений прочитан" durationMs=10 itemCount=20
+2026-11-20T13:00:54.700Z INFO  service=shipping-app component=Http traceId=f-0170 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:54.800Z INFO  service=shipping-app component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=111
+2026-11-20T13:00:54.900Z INFO  service=shipping-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=54800
+2026-11-20T13:00:55.000Z INFO  service=shipping-app component=Http traceId=f-0171 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T13:00:55.800Z ERROR service=shipping-app component=RouteClient traceId=f-0166 event=result_timeout message="Результат расчёта не получен" jobId="job-301" timeoutMs=2000
+2026-11-20T13:00:55.900Z ERROR service=shipping-app component=Http traceId=f-0166 event=request_completed message="Не удалось дождаться расчёта маршрута" jobId="job-301" status=504
+2026-11-20T13:00:56.000Z INFO  service=shipping-app component=Http traceId=f-0172 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:56.100Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0172 event=query_completed message="Список отправлений прочитан" durationMs=23 itemCount=1
+2026-11-20T13:00:56.200Z INFO  service=shipping-app component=Http traceId=f-0172 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:56.300Z INFO  service=shipping-app component=Http traceId=f-0173 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:56.400Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0173 event=query_completed message="Список отправлений прочитан" durationMs=45 itemCount=14
+2026-11-20T13:00:56.500Z INFO  service=shipping-app component=Http traceId=f-0173 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:56.600Z INFO  service=shipping-app component=Http traceId=f-0174 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:56.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0174 event=query_completed message="Список отправлений прочитан" durationMs=66 itemCount=14
+2026-11-20T13:00:56.800Z INFO  service=shipping-app component=Http traceId=f-0174 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:56.900Z INFO  service=shipping-app component=Http traceId=f-0175 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:57.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0175 event=query_completed message="Список отправлений прочитан" durationMs=4 itemCount=8
+2026-11-20T13:00:57.100Z INFO  service=shipping-app component=Http traceId=f-0175 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:57.200Z INFO  service=shipping-app component=Http traceId=f-0176 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:57.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0176 event=query_completed message="Список отправлений прочитан" durationMs=6 itemCount=6
+2026-11-20T13:00:57.400Z INFO  service=shipping-app component=Http traceId=f-0176 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:57.500Z INFO  service=shipping-app component=Http traceId=f-0177 event=request_started message="Запрошен расчёт маршрута" method="POST" path="/routes/calculate" jobId="job-302"
+2026-11-20T13:00:57.600Z INFO  service=shipping-app component=EventPublisher traceId=f-0177 event=message_published message="Событие отправлено в очередь" messageId="route-302" jobId="job-302" schemaVersion=2 topic="route-requests"
+2026-11-20T13:00:57.700Z INFO  service=event-broker component=Delivery traceId=f-0178 event=message_delivered message="Событие доставлено обработчику" messageId="route-302" jobId="job-302" topic="route-requests"
+2026-11-20T13:00:57.800Z ERROR service=route-worker component=Deserializer traceId=f-0178 event=message_decode_failed message="Версия схемы не поддерживается обработчиком" messageId="route-302" jobId="job-302" schemaVersion=2 supportedVersion=1 exception="UnsupportedSchemaVersionException"
+2026-11-20T13:00:57.900Z WARN  service=event-broker component=Delivery traceId=f-0178 event=message_dead_lettered message="Событие перемещено в очередь необработанных" messageId="route-302" jobId="job-302"
+2026-11-20T13:00:58.000Z INFO  service=shipping-app component=RouteClient traceId=f-0177 event=waiting_for_result message="Ожидание результата расчёта" jobId="job-302" timeoutMs=2000
+2026-11-20T13:00:58.100Z INFO  service=shipping-app component=Http traceId=f-0179 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:58.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0179 event=query_completed message="Список отправлений прочитан" durationMs=18 itemCount=6
+2026-11-20T13:00:58.300Z INFO  service=shipping-app component=Http traceId=f-0179 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:58.400Z INFO  service=shipping-app component=Http traceId=f-0180 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:58.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0180 event=query_completed message="Список отправлений прочитан" durationMs=53 itemCount=5
+2026-11-20T13:00:58.600Z INFO  service=shipping-app component=Http traceId=f-0180 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:58.700Z INFO  service=shipping-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=38
+2026-11-20T13:00:58.800Z INFO  service=shipping-app component=Http traceId=f-0181 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:00:58.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0181 event=query_completed message="Список отправлений прочитан" durationMs=20 itemCount=12
+2026-11-20T13:00:59.000Z INFO  service=shipping-app component=Http traceId=f-0181 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:00:59.100Z INFO  service=shipping-app component=Http traceId=f-0182 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T13:00:59.200Z INFO  service=shipping-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=59100
+2026-11-20T13:01:00.000Z ERROR service=shipping-app component=RouteClient traceId=f-0177 event=result_timeout message="Результат расчёта не получен" jobId="job-302" timeoutMs=2000
+2026-11-20T13:01:00.100Z ERROR service=shipping-app component=Http traceId=f-0177 event=request_completed message="Не удалось дождаться расчёта маршрута" jobId="job-302" status=504
+2026-11-20T13:01:00.200Z INFO  service=shipping-app component=Http traceId=f-0183 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:00.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0183 event=query_completed message="Список отправлений прочитан" durationMs=31 itemCount=19
+2026-11-20T13:01:00.400Z INFO  service=shipping-app component=Http traceId=f-0183 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:00.500Z INFO  service=shipping-app component=Http traceId=f-0184 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:00.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0184 event=query_completed message="Список отправлений прочитан" durationMs=67 itemCount=11
+2026-11-20T13:01:00.700Z INFO  service=shipping-app component=Http traceId=f-0184 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:00.800Z INFO  service=shipping-app component=Http traceId=f-0185 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:00.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0185 event=query_completed message="Список отправлений прочитан" durationMs=37 itemCount=7
+2026-11-20T13:01:01.000Z INFO  service=shipping-app component=Http traceId=f-0185 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:01.100Z INFO  service=shipping-app component=Http traceId=f-0186 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:01.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0186 event=query_completed message="Список отправлений прочитан" durationMs=48 itemCount=10
+2026-11-20T13:01:01.300Z INFO  service=shipping-app component=Http traceId=f-0186 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:01.400Z INFO  service=shipping-app component=Http traceId=f-0187 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:01.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0187 event=query_completed message="Список отправлений прочитан" durationMs=19 itemCount=8
+2026-11-20T13:01:01.600Z INFO  service=shipping-app component=Http traceId=f-0187 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:01.700Z INFO  service=shipping-app component=Http traceId=f-0188 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:01.800Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0188 event=query_completed message="Список отправлений прочитан" durationMs=25 itemCount=11
+2026-11-20T13:01:01.900Z INFO  service=shipping-app component=Http traceId=f-0188 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:02.000Z INFO  service=shipping-app component=Http traceId=f-0189 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:02.100Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0189 event=query_completed message="Список отправлений прочитан" durationMs=16 itemCount=2
+2026-11-20T13:01:02.200Z INFO  service=shipping-app component=Http traceId=f-0189 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:02.300Z INFO  service=shipping-app component=Http traceId=f-0190 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:02.400Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0190 event=query_completed message="Список отправлений прочитан" durationMs=24 itemCount=18
+2026-11-20T13:01:02.500Z INFO  service=shipping-app component=Http traceId=f-0190 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:02.600Z INFO  service=shipping-app component=Http traceId=f-0191 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:02.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0191 event=query_completed message="Список отправлений прочитан" durationMs=43 itemCount=8
+2026-11-20T13:01:02.800Z INFO  service=shipping-app component=Http traceId=f-0191 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:02.900Z INFO  service=shipping-app component=Http traceId=f-0192 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:03.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0192 event=query_completed message="Список отправлений прочитан" durationMs=34 itemCount=11
+2026-11-20T13:01:03.100Z INFO  service=shipping-app component=Http traceId=f-0192 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:03.200Z INFO  service=shipping-app component=Http traceId=f-0193 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:03.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0193 event=query_completed message="Список отправлений прочитан" durationMs=46 itemCount=7
+2026-11-20T13:01:03.400Z INFO  service=shipping-app component=Http traceId=f-0193 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:03.500Z INFO  service=shipping-app component=Http traceId=f-0194 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:03.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0194 event=query_completed message="Список отправлений прочитан" durationMs=70 itemCount=20
+2026-11-20T13:01:03.700Z INFO  service=shipping-app component=Http traceId=f-0194 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:03.800Z INFO  service=shipping-app component=Http traceId=f-0195 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:03.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0195 event=query_completed message="Список отправлений прочитан" durationMs=38 itemCount=1
+2026-11-20T13:01:04.000Z INFO  service=shipping-app component=Http traceId=f-0195 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:04.100Z INFO  service=shipping-app component=Http traceId=f-0196 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:04.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0196 event=query_completed message="Список отправлений прочитан" durationMs=48 itemCount=12
+2026-11-20T13:01:04.300Z INFO  service=shipping-app component=Http traceId=f-0196 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:04.400Z INFO  service=shipping-app component=Http traceId=f-0197 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:04.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0197 event=query_completed message="Список отправлений прочитан" durationMs=7 itemCount=11
+2026-11-20T13:01:04.600Z INFO  service=shipping-app component=Http traceId=f-0197 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:04.700Z INFO  service=shipping-app component=Http traceId=f-0198 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:04.800Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0198 event=query_completed message="Список отправлений прочитан" durationMs=50 itemCount=14
+2026-11-20T13:01:04.900Z INFO  service=shipping-app component=Http traceId=f-0198 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:05.000Z INFO  service=shipping-app component=Http traceId=f-0199 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:05.100Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0199 event=query_completed message="Список отправлений прочитан" durationMs=56 itemCount=16
+2026-11-20T13:01:05.200Z INFO  service=shipping-app component=Http traceId=f-0199 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:05.300Z INFO  service=shipping-app component=Http traceId=f-0200 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:05.400Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0200 event=query_completed message="Список отправлений прочитан" durationMs=36 itemCount=12
+2026-11-20T13:01:05.500Z INFO  service=shipping-app component=Http traceId=f-0200 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:05.600Z INFO  service=shipping-app component=Http traceId=f-0201 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:05.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0201 event=query_completed message="Список отправлений прочитан" durationMs=60 itemCount=3
+2026-11-20T13:01:05.800Z INFO  service=shipping-app component=Http traceId=f-0201 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:05.900Z INFO  service=shipping-app component=Http traceId=f-0202 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:06.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0202 event=query_completed message="Список отправлений прочитан" durationMs=10 itemCount=16
+2026-11-20T13:01:06.100Z INFO  service=shipping-app component=Http traceId=f-0202 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:06.200Z INFO  service=shipping-app component=Http traceId=f-0203 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:06.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0203 event=query_completed message="Список отправлений прочитан" durationMs=5 itemCount=18
+2026-11-20T13:01:06.400Z INFO  service=shipping-app component=Http traceId=f-0203 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:06.500Z INFO  service=shipping-app component=Http traceId=f-0204 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:06.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0204 event=query_completed message="Список отправлений прочитан" durationMs=54 itemCount=15
+2026-11-20T13:01:06.700Z INFO  service=shipping-app component=Http traceId=f-0204 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:06.800Z INFO  service=shipping-app component=Http traceId=f-0205 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:06.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0205 event=query_completed message="Список отправлений прочитан" durationMs=58 itemCount=18
+2026-11-20T13:01:07.000Z INFO  service=shipping-app component=Http traceId=f-0205 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:07.100Z INFO  service=shipping-app component=Http traceId=f-0206 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:07.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0206 event=query_completed message="Список отправлений прочитан" durationMs=48 itemCount=9
+2026-11-20T13:01:07.300Z INFO  service=shipping-app component=Http traceId=f-0206 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:07.400Z INFO  service=shipping-app component=Http traceId=f-0207 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:07.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0207 event=query_completed message="Список отправлений прочитан" durationMs=50 itemCount=5
+2026-11-20T13:01:07.600Z INFO  service=shipping-app component=Http traceId=f-0207 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:07.700Z INFO  service=shipping-app component=Http traceId=f-0208 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:07.800Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0208 event=query_completed message="Список отправлений прочитан" durationMs=21 itemCount=18
+2026-11-20T13:01:07.900Z INFO  service=shipping-app component=Http traceId=f-0208 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:08.000Z INFO  service=shipping-app component=Http traceId=f-0209 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:08.100Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0209 event=query_completed message="Список отправлений прочитан" durationMs=43 itemCount=8
+2026-11-20T13:01:08.200Z INFO  service=shipping-app component=Http traceId=f-0209 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:08.300Z INFO  service=shipping-app component=Http traceId=f-0210 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:08.400Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0210 event=query_completed message="Список отправлений прочитан" durationMs=25 itemCount=2
+2026-11-20T13:01:08.500Z INFO  service=shipping-app component=Http traceId=f-0210 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:08.600Z INFO  service=shipping-app component=Http traceId=f-0211 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:08.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0211 event=query_completed message="Список отправлений прочитан" durationMs=7 itemCount=6
+2026-11-20T13:01:08.800Z INFO  service=shipping-app component=Http traceId=f-0211 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:08.900Z INFO  service=shipping-app component=Http traceId=f-0212 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:09.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0212 event=query_completed message="Список отправлений прочитан" durationMs=25 itemCount=20
+2026-11-20T13:01:09.100Z INFO  service=shipping-app component=Http traceId=f-0212 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:09.200Z INFO  service=shipping-app component=Http traceId=f-0213 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:09.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0213 event=query_completed message="Список отправлений прочитан" durationMs=31 itemCount=2
+2026-11-20T13:01:09.400Z INFO  service=shipping-app component=Http traceId=f-0213 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:09.500Z INFO  service=shipping-app component=Http traceId=f-0214 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:09.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0214 event=query_completed message="Список отправлений прочитан" durationMs=36 itemCount=5
+2026-11-20T13:01:09.700Z INFO  service=shipping-app component=Http traceId=f-0214 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:09.800Z INFO  service=shipping-app component=Http traceId=f-0215 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:09.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0215 event=query_completed message="Список отправлений прочитан" durationMs=28 itemCount=7
+2026-11-20T13:01:10.000Z INFO  service=shipping-app component=Http traceId=f-0215 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:10.100Z INFO  service=shipping-app component=Http traceId=f-0216 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:10.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0216 event=query_completed message="Список отправлений прочитан" durationMs=16 itemCount=13
+2026-11-20T13:01:10.300Z INFO  service=shipping-app component=Http traceId=f-0216 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:10.400Z INFO  service=shipping-app component=Http traceId=f-0217 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:10.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0217 event=query_completed message="Список отправлений прочитан" durationMs=17 itemCount=2
+2026-11-20T13:01:10.600Z INFO  service=shipping-app component=Http traceId=f-0217 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:10.700Z INFO  service=shipping-app component=Http traceId=f-0218 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:10.800Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0218 event=query_completed message="Список отправлений прочитан" durationMs=25 itemCount=14
+2026-11-20T13:01:10.900Z INFO  service=shipping-app component=Http traceId=f-0218 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:11.000Z INFO  service=shipping-app component=Http traceId=f-0219 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:11.100Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0219 event=query_completed message="Список отправлений прочитан" durationMs=54 itemCount=20
+2026-11-20T13:01:11.200Z INFO  service=shipping-app component=Http traceId=f-0219 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:11.300Z INFO  service=shipping-app component=Http traceId=f-0220 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:11.400Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0220 event=query_completed message="Список отправлений прочитан" durationMs=66 itemCount=5
+2026-11-20T13:01:11.500Z INFO  service=shipping-app component=Http traceId=f-0220 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:11.600Z INFO  service=shipping-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=14
+2026-11-20T13:01:11.700Z INFO  service=shipping-app component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=75
+2026-11-20T13:01:11.800Z INFO  service=shipping-app component=Http traceId=f-0221 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:11.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0221 event=query_completed message="Список отправлений прочитан" durationMs=14 itemCount=11
+2026-11-20T13:01:12.000Z INFO  service=shipping-app component=Http traceId=f-0221 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:12.100Z INFO  service=shipping-app component=Http traceId=f-0222 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:12.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0222 event=query_completed message="Список отправлений прочитан" durationMs=37 itemCount=1
+2026-11-20T13:01:12.300Z INFO  service=shipping-app component=Http traceId=f-0222 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:12.400Z INFO  service=shipping-app component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=60
+2026-11-20T13:01:12.500Z INFO  service=shipping-app component=Http traceId=f-0223 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:12.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0223 event=query_completed message="Список отправлений прочитан" durationMs=18 itemCount=6
+2026-11-20T13:01:12.700Z INFO  service=shipping-app component=Http traceId=f-0223 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:12.800Z INFO  service=shipping-app component=Http traceId=f-0224 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:12.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0224 event=query_completed message="Список отправлений прочитан" durationMs=11 itemCount=2
+2026-11-20T13:01:13.000Z INFO  service=shipping-app component=Http traceId=f-0224 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:13.100Z INFO  service=shipping-app component=Http traceId=f-0225 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:13.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0225 event=query_completed message="Список отправлений прочитан" durationMs=63 itemCount=18
+2026-11-20T13:01:13.300Z INFO  service=shipping-app component=Http traceId=f-0225 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:13.400Z INFO  service=shipping-app component=Http traceId=f-0226 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:13.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0226 event=query_completed message="Список отправлений прочитан" durationMs=59 itemCount=5
+2026-11-20T13:01:13.600Z INFO  service=shipping-app component=Http traceId=f-0226 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:13.700Z INFO  service=shipping-app component=Http traceId=f-0227 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:13.800Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0227 event=query_completed message="Список отправлений прочитан" durationMs=61 itemCount=15
+2026-11-20T13:01:13.900Z INFO  service=shipping-app component=Http traceId=f-0227 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:14.000Z INFO  service=shipping-app component=Http traceId=f-0228 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:14.100Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0228 event=query_completed message="Список отправлений прочитан" durationMs=66 itemCount=20
+2026-11-20T13:01:14.200Z INFO  service=shipping-app component=Http traceId=f-0228 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:14.300Z INFO  service=shipping-app component=Http traceId=f-0229 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:14.400Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0229 event=query_completed message="Список отправлений прочитан" durationMs=43 itemCount=5
+2026-11-20T13:01:14.500Z INFO  service=shipping-app component=Http traceId=f-0229 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:14.600Z INFO  service=shipping-app component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=80
+2026-11-20T13:01:14.700Z INFO  service=shipping-app component=Http traceId=f-0230 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:14.800Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0230 event=query_completed message="Список отправлений прочитан" durationMs=21 itemCount=17
+2026-11-20T13:01:14.900Z INFO  service=shipping-app component=Http traceId=f-0230 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:15.000Z INFO  service=shipping-app component=Http traceId=f-0231 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:15.100Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0231 event=query_completed message="Список отправлений прочитан" durationMs=8 itemCount=7
+2026-11-20T13:01:15.200Z INFO  service=shipping-app component=Http traceId=f-0231 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:15.300Z INFO  service=shipping-app component=Http traceId=f-0232 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:15.400Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0232 event=query_completed message="Список отправлений прочитан" durationMs=62 itemCount=2
+2026-11-20T13:01:15.500Z INFO  service=shipping-app component=Http traceId=f-0232 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:15.600Z INFO  service=shipping-app component=Http traceId=f-0233 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:15.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0233 event=query_completed message="Список отправлений прочитан" durationMs=52 itemCount=6
+2026-11-20T13:01:15.800Z INFO  service=shipping-app component=Http traceId=f-0233 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:15.900Z INFO  service=shipping-app component=Http traceId=f-0234 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:16.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0234 event=query_completed message="Список отправлений прочитан" durationMs=64 itemCount=3
+2026-11-20T13:01:16.100Z INFO  service=shipping-app component=Http traceId=f-0234 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:16.200Z INFO  service=shipping-app component=Http traceId=f-0235 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T13:01:16.300Z INFO  service=shipping-app component=Http traceId=f-0236 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:16.400Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0236 event=query_completed message="Список отправлений прочитан" durationMs=19 itemCount=6
+2026-11-20T13:01:16.500Z INFO  service=shipping-app component=Http traceId=f-0236 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:16.600Z INFO  service=shipping-app component=Http traceId=f-0237 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:16.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0237 event=query_completed message="Список отправлений прочитан" durationMs=49 itemCount=8
+2026-11-20T13:01:16.800Z INFO  service=shipping-app component=Http traceId=f-0237 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:16.900Z INFO  service=shipping-app component=Http traceId=f-0238 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:17.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0238 event=query_completed message="Список отправлений прочитан" durationMs=30 itemCount=4
+2026-11-20T13:01:17.100Z INFO  service=shipping-app component=Http traceId=f-0238 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:17.200Z INFO  service=shipping-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=16
+2026-11-20T13:01:17.300Z INFO  service=shipping-app component=Http traceId=f-0239 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:17.400Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0239 event=query_completed message="Список отправлений прочитан" durationMs=17 itemCount=8
+2026-11-20T13:01:17.500Z INFO  service=shipping-app component=Http traceId=f-0239 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:17.600Z INFO  service=shipping-app component=Http traceId=f-0240 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:17.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0240 event=query_completed message="Список отправлений прочитан" durationMs=46 itemCount=14
+2026-11-20T13:01:17.800Z INFO  service=shipping-app component=Http traceId=f-0240 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:17.900Z INFO  service=shipping-app component=Http traceId=f-0241 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:18.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0241 event=query_completed message="Список отправлений прочитан" durationMs=24 itemCount=1
+2026-11-20T13:01:18.100Z INFO  service=shipping-app component=Http traceId=f-0241 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:18.200Z INFO  service=shipping-app component=Http traceId=f-0242 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:18.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0242 event=query_completed message="Список отправлений прочитан" durationMs=20 itemCount=4
+2026-11-20T13:01:18.400Z INFO  service=shipping-app component=Http traceId=f-0242 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:18.500Z INFO  service=shipping-app component=Http traceId=f-0243 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:18.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0243 event=query_completed message="Список отправлений прочитан" durationMs=68 itemCount=8
+2026-11-20T13:01:18.700Z INFO  service=shipping-app component=Http traceId=f-0243 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:18.800Z INFO  service=shipping-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=41
+2026-11-20T13:01:18.900Z INFO  service=shipping-app component=Http traceId=f-0244 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:19.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0244 event=query_completed message="Список отправлений прочитан" durationMs=70 itemCount=11
+2026-11-20T13:01:19.100Z INFO  service=shipping-app component=Http traceId=f-0244 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:19.200Z INFO  service=shipping-app component=Http traceId=f-0245 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:19.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0245 event=query_completed message="Список отправлений прочитан" durationMs=51 itemCount=14
+2026-11-20T13:01:19.400Z INFO  service=shipping-app component=Http traceId=f-0245 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:19.500Z INFO  service=shipping-app component=Http traceId=f-0246 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:19.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0246 event=query_completed message="Список отправлений прочитан" durationMs=40 itemCount=14
+2026-11-20T13:01:19.700Z INFO  service=shipping-app component=Http traceId=f-0246 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:19.800Z INFO  service=shipping-app component=Http traceId=f-0247 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:19.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0247 event=query_completed message="Список отправлений прочитан" durationMs=33 itemCount=5
+2026-11-20T13:01:20.000Z INFO  service=shipping-app component=Http traceId=f-0247 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:20.100Z INFO  service=shipping-app component=Http traceId=f-0248 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:20.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0248 event=query_completed message="Список отправлений прочитан" durationMs=24 itemCount=5
+2026-11-20T13:01:20.300Z INFO  service=shipping-app component=Http traceId=f-0248 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:20.400Z INFO  service=shipping-app component=Http traceId=f-0249 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:20.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0249 event=query_completed message="Список отправлений прочитан" durationMs=56 itemCount=12
+2026-11-20T13:01:20.600Z INFO  service=shipping-app component=Http traceId=f-0249 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:20.700Z INFO  service=shipping-app component=Http traceId=f-0250 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:20.800Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0250 event=query_completed message="Список отправлений прочитан" durationMs=42 itemCount=11
+2026-11-20T13:01:20.900Z INFO  service=shipping-app component=Http traceId=f-0250 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:21.000Z INFO  service=shipping-app component=Http traceId=f-0251 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:21.100Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0251 event=query_completed message="Список отправлений прочитан" durationMs=70 itemCount=4
+2026-11-20T13:01:21.200Z INFO  service=shipping-app component=Http traceId=f-0251 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:21.300Z INFO  service=shipping-app component=Http traceId=f-0252 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:21.400Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0252 event=query_completed message="Список отправлений прочитан" durationMs=30 itemCount=14
+2026-11-20T13:01:21.500Z INFO  service=shipping-app component=Http traceId=f-0252 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:21.600Z INFO  service=shipping-app component=Http traceId=f-0253 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:21.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0253 event=query_completed message="Список отправлений прочитан" durationMs=36 itemCount=17
+2026-11-20T13:01:21.800Z INFO  service=shipping-app component=Http traceId=f-0253 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:21.900Z INFO  service=shipping-app component=Http traceId=f-0254 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:22.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0254 event=query_completed message="Список отправлений прочитан" durationMs=66 itemCount=8
+2026-11-20T13:01:22.100Z INFO  service=shipping-app component=Http traceId=f-0254 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:22.200Z INFO  service=shipping-app component=Http traceId=f-0255 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:22.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0255 event=query_completed message="Список отправлений прочитан" durationMs=70 itemCount=17
+2026-11-20T13:01:22.400Z INFO  service=shipping-app component=Http traceId=f-0255 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:22.500Z INFO  service=shipping-app component=Http traceId=f-0256 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:22.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0256 event=query_completed message="Список отправлений прочитан" durationMs=20 itemCount=8
+2026-11-20T13:01:22.700Z INFO  service=shipping-app component=Http traceId=f-0256 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:22.800Z INFO  service=shipping-app component=Http traceId=f-0257 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:22.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0257 event=query_completed message="Список отправлений прочитан" durationMs=8 itemCount=4
+2026-11-20T13:01:23.000Z INFO  service=shipping-app component=Http traceId=f-0257 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:23.100Z INFO  service=shipping-app component=Http traceId=f-0258 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:23.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0258 event=query_completed message="Список отправлений прочитан" durationMs=20 itemCount=17
+2026-11-20T13:01:23.300Z INFO  service=shipping-app component=Http traceId=f-0258 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:23.400Z INFO  service=shipping-app component=Http traceId=f-0259 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:23.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0259 event=query_completed message="Список отправлений прочитан" durationMs=36 itemCount=10
+2026-11-20T13:01:23.600Z INFO  service=shipping-app component=Http traceId=f-0259 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:23.700Z INFO  service=shipping-app component=Http traceId=f-0260 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:23.800Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0260 event=query_completed message="Список отправлений прочитан" durationMs=29 itemCount=14
+2026-11-20T13:01:23.900Z INFO  service=shipping-app component=Http traceId=f-0260 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:24.000Z INFO  service=shipping-app component=Http traceId=f-0261 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:24.100Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0261 event=query_completed message="Список отправлений прочитан" durationMs=39 itemCount=6
+2026-11-20T13:01:24.200Z INFO  service=shipping-app component=Http traceId=f-0261 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:24.300Z INFO  service=shipping-app component=Http traceId=f-0262 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:24.400Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0262 event=query_completed message="Список отправлений прочитан" durationMs=5 itemCount=9
+2026-11-20T13:01:24.500Z INFO  service=shipping-app component=Http traceId=f-0262 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:24.600Z INFO  service=shipping-app component=Http traceId=f-0263 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:24.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0263 event=query_completed message="Список отправлений прочитан" durationMs=40 itemCount=18
+2026-11-20T13:01:24.800Z INFO  service=shipping-app component=Http traceId=f-0263 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:24.900Z INFO  service=shipping-app component=Http traceId=f-0264 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:25.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0264 event=query_completed message="Список отправлений прочитан" durationMs=44 itemCount=4
+2026-11-20T13:01:25.100Z INFO  service=shipping-app component=Http traceId=f-0264 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:25.200Z INFO  service=shipping-app component=Http traceId=f-0265 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:25.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0265 event=query_completed message="Список отправлений прочитан" durationMs=66 itemCount=4
+2026-11-20T13:01:25.400Z INFO  service=shipping-app component=Http traceId=f-0265 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:25.500Z INFO  service=shipping-app component=Scheduler traceId=- event=scheduled_check_completed message="Плановая проверка завершена" durationMs=19
+2026-11-20T13:01:25.600Z INFO  service=shipping-app component=Http traceId=f-0266 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:25.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0266 event=query_completed message="Список отправлений прочитан" durationMs=38 itemCount=15
+2026-11-20T13:01:25.800Z INFO  service=shipping-app component=Http traceId=f-0266 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:25.900Z INFO  service=shipping-app component=Http traceId=f-0267 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:26.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0267 event=query_completed message="Список отправлений прочитан" durationMs=24 itemCount=9
+2026-11-20T13:01:26.100Z INFO  service=shipping-app component=Http traceId=f-0267 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:26.200Z INFO  service=shipping-app component=Http traceId=f-0268 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:26.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0268 event=query_completed message="Список отправлений прочитан" durationMs=69 itemCount=11
+2026-11-20T13:01:26.400Z INFO  service=shipping-app component=Http traceId=f-0268 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:26.500Z INFO  service=shipping-app component=Http traceId=f-0269 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T13:01:26.600Z INFO  service=shipping-app component=Http traceId=f-0270 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:26.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0270 event=query_completed message="Список отправлений прочитан" durationMs=15 itemCount=5
+2026-11-20T13:01:26.800Z INFO  service=shipping-app component=Http traceId=f-0270 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:26.900Z INFO  service=shipping-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=86800
+2026-11-20T13:01:27.000Z INFO  service=shipping-app component=Http traceId=f-0271 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:27.100Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0271 event=query_completed message="Список отправлений прочитан" durationMs=42 itemCount=8
+2026-11-20T13:01:27.200Z INFO  service=shipping-app component=Http traceId=f-0271 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:27.300Z INFO  service=shipping-app component=Http traceId=f-0272 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:27.400Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0272 event=query_completed message="Список отправлений прочитан" durationMs=37 itemCount=20
+2026-11-20T13:01:27.500Z INFO  service=shipping-app component=Http traceId=f-0272 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:27.600Z INFO  service=shipping-app component=Http traceId=f-0273 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
+2026-11-20T13:01:27.700Z INFO  service=shipping-app component=Http traceId=f-0274 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:27.800Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0274 event=query_completed message="Список отправлений прочитан" durationMs=46 itemCount=12
+2026-11-20T13:01:27.900Z INFO  service=shipping-app component=Http traceId=f-0274 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:28.000Z INFO  service=shipping-app component=Http traceId=f-0275 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:28.100Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0275 event=query_completed message="Список отправлений прочитан" durationMs=29 itemCount=8
+2026-11-20T13:01:28.200Z INFO  service=shipping-app component=Http traceId=f-0275 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:28.300Z INFO  service=shipping-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=44
+2026-11-20T13:01:28.400Z INFO  service=shipping-app component=Http traceId=f-0276 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:28.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0276 event=query_completed message="Список отправлений прочитан" durationMs=56 itemCount=15
+2026-11-20T13:01:28.600Z INFO  service=shipping-app component=Http traceId=f-0276 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:28.700Z INFO  service=shipping-app component=Http traceId=f-0277 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:28.800Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0277 event=query_completed message="Список отправлений прочитан" durationMs=43 itemCount=9
+2026-11-20T13:01:28.900Z INFO  service=shipping-app component=Http traceId=f-0277 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:29.000Z INFO  service=shipping-app component=Http traceId=f-0278 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:29.100Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0278 event=query_completed message="Список отправлений прочитан" durationMs=57 itemCount=7
+2026-11-20T13:01:29.200Z INFO  service=shipping-app component=Http traceId=f-0278 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:29.300Z INFO  service=shipping-app component=Http traceId=f-0279 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:29.400Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0279 event=query_completed message="Список отправлений прочитан" durationMs=63 itemCount=1
+2026-11-20T13:01:29.500Z INFO  service=shipping-app component=Http traceId=f-0279 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:29.600Z INFO  service=shipping-app component=Http traceId=f-0280 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:29.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0280 event=query_completed message="Список отправлений прочитан" durationMs=6 itemCount=11
+2026-11-20T13:01:29.800Z INFO  service=shipping-app component=Http traceId=f-0280 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:29.900Z INFO  service=shipping-app component=Http traceId=f-0281 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:30.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0281 event=query_completed message="Список отправлений прочитан" durationMs=23 itemCount=12
+2026-11-20T13:01:30.100Z INFO  service=shipping-app component=Http traceId=f-0281 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:30.200Z INFO  service=shipping-app component=Http traceId=f-0282 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:30.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0282 event=query_completed message="Список отправлений прочитан" durationMs=35 itemCount=7
+2026-11-20T13:01:30.400Z INFO  service=shipping-app component=Http traceId=f-0282 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:30.500Z INFO  service=shipping-app component=Http traceId=f-0283 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:30.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0283 event=query_completed message="Список отправлений прочитан" durationMs=10 itemCount=12
+2026-11-20T13:01:30.700Z INFO  service=shipping-app component=Http traceId=f-0283 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:30.800Z INFO  service=shipping-app component=Http traceId=f-0284 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:30.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0284 event=query_completed message="Список отправлений прочитан" durationMs=65 itemCount=12
+2026-11-20T13:01:31.000Z INFO  service=shipping-app component=Http traceId=f-0284 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:31.100Z INFO  service=shipping-app component=Http traceId=f-0285 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:31.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0285 event=query_completed message="Список отправлений прочитан" durationMs=70 itemCount=8
+2026-11-20T13:01:31.300Z INFO  service=shipping-app component=Http traceId=f-0285 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:31.400Z INFO  service=shipping-app component=Http traceId=f-0286 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:31.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0286 event=query_completed message="Список отправлений прочитан" durationMs=68 itemCount=5
+2026-11-20T13:01:31.600Z INFO  service=shipping-app component=Http traceId=f-0286 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:31.700Z INFO  service=shipping-app component=Http traceId=f-0287 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:31.800Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0287 event=query_completed message="Список отправлений прочитан" durationMs=5 itemCount=17
+2026-11-20T13:01:31.900Z INFO  service=shipping-app component=Http traceId=f-0287 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:32.000Z INFO  service=shipping-app component=Http traceId=f-0288 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:32.100Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0288 event=query_completed message="Список отправлений прочитан" durationMs=34 itemCount=17
+2026-11-20T13:01:32.200Z INFO  service=shipping-app component=Http traceId=f-0288 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:32.300Z INFO  service=shipping-app component=Http traceId=f-0289 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:32.400Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0289 event=query_completed message="Список отправлений прочитан" durationMs=29 itemCount=2
+2026-11-20T13:01:32.500Z INFO  service=shipping-app component=Http traceId=f-0289 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:32.600Z INFO  service=shipping-app component=Http traceId=f-0290 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:32.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0290 event=query_completed message="Список отправлений прочитан" durationMs=20 itemCount=6
+2026-11-20T13:01:32.800Z INFO  service=shipping-app component=Http traceId=f-0290 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:32.900Z INFO  service=shipping-app component=Http traceId=f-0291 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:33.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0291 event=query_completed message="Список отправлений прочитан" durationMs=14 itemCount=1
+2026-11-20T13:01:33.100Z INFO  service=shipping-app component=Http traceId=f-0291 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:33.200Z INFO  service=shipping-app component=Http traceId=f-0292 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:33.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0292 event=query_completed message="Список отправлений прочитан" durationMs=55 itemCount=7
+2026-11-20T13:01:33.400Z INFO  service=shipping-app component=Http traceId=f-0292 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:33.500Z INFO  service=shipping-app component=Cache traceId=- event=cache_state message="Проверено состояние локального кеша" entries=124
+2026-11-20T13:01:33.600Z INFO  service=shipping-app component=Http traceId=f-0293 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:33.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0293 event=query_completed message="Список отправлений прочитан" durationMs=59 itemCount=18
+2026-11-20T13:01:33.800Z INFO  service=shipping-app component=Http traceId=f-0293 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:33.900Z INFO  service=shipping-app component=Http traceId=f-0294 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:34.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0294 event=query_completed message="Список отправлений прочитан" durationMs=14 itemCount=12
+2026-11-20T13:01:34.100Z INFO  service=shipping-app component=Http traceId=f-0294 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:34.200Z INFO  service=shipping-app component=Http traceId=f-0295 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:34.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0295 event=query_completed message="Список отправлений прочитан" durationMs=69 itemCount=17
+2026-11-20T13:01:34.400Z INFO  service=shipping-app component=Http traceId=f-0295 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:34.500Z INFO  service=shipping-app component=Http traceId=f-0296 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:34.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0296 event=query_completed message="Список отправлений прочитан" durationMs=29 itemCount=18
+2026-11-20T13:01:34.700Z INFO  service=shipping-app component=Http traceId=f-0296 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:34.800Z INFO  service=shipping-app component=Http traceId=f-0297 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:34.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0297 event=query_completed message="Список отправлений прочитан" durationMs=27 itemCount=8
+2026-11-20T13:01:35.000Z INFO  service=shipping-app component=Http traceId=f-0297 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:35.100Z INFO  service=shipping-app component=Http traceId=f-0298 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:35.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0298 event=query_completed message="Список отправлений прочитан" durationMs=55 itemCount=12
+2026-11-20T13:01:35.300Z INFO  service=shipping-app component=Http traceId=f-0298 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:35.400Z INFO  service=shipping-app component=Http traceId=f-0299 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:35.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0299 event=query_completed message="Список отправлений прочитан" durationMs=34 itemCount=1
+2026-11-20T13:01:35.600Z INFO  service=shipping-app component=Http traceId=f-0299 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:35.700Z INFO  service=shipping-app component=Http traceId=f-0300 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:35.800Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0300 event=query_completed message="Список отправлений прочитан" durationMs=40 itemCount=13
+2026-11-20T13:01:35.900Z INFO  service=shipping-app component=Http traceId=f-0300 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:36.000Z INFO  service=shipping-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=36
+2026-11-20T13:01:36.100Z INFO  service=shipping-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=16
+2026-11-20T13:01:36.200Z INFO  service=shipping-app component=Http traceId=f-0301 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:36.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0301 event=query_completed message="Список отправлений прочитан" durationMs=42 itemCount=5
+2026-11-20T13:01:36.400Z INFO  service=shipping-app component=Http traceId=f-0301 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:36.500Z INFO  service=shipping-app component=Http traceId=f-0302 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:36.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0302 event=query_completed message="Список отправлений прочитан" durationMs=70 itemCount=3
+2026-11-20T13:01:36.700Z INFO  service=shipping-app component=Http traceId=f-0302 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:36.800Z INFO  service=shipping-app component=Http traceId=f-0303 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:36.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0303 event=query_completed message="Список отправлений прочитан" durationMs=15 itemCount=13
+2026-11-20T13:01:37.000Z INFO  service=shipping-app component=Http traceId=f-0303 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:37.100Z INFO  service=shipping-app component=Metrics traceId=- event=metrics_flushed message="Локальные метрики обновлены" samples=27
+2026-11-20T13:01:37.200Z INFO  service=shipping-app component=Http traceId=f-0304 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:37.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0304 event=query_completed message="Список отправлений прочитан" durationMs=6 itemCount=15
+2026-11-20T13:01:37.400Z INFO  service=shipping-app component=Http traceId=f-0304 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:37.500Z INFO  service=shipping-app component=Http traceId=f-0305 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:37.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0305 event=query_completed message="Список отправлений прочитан" durationMs=19 itemCount=10
+2026-11-20T13:01:37.700Z INFO  service=shipping-app component=Http traceId=f-0305 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:37.800Z INFO  service=shipping-app component=Http traceId=f-0306 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:37.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0306 event=query_completed message="Список отправлений прочитан" durationMs=20 itemCount=13
+2026-11-20T13:01:38.000Z INFO  service=shipping-app component=Http traceId=f-0306 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:38.100Z INFO  service=shipping-app component=Http traceId=f-0307 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:38.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0307 event=query_completed message="Список отправлений прочитан" durationMs=10 itemCount=17
+2026-11-20T13:01:38.300Z INFO  service=shipping-app component=Http traceId=f-0307 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:38.400Z INFO  service=shipping-app component=Http traceId=f-0308 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:38.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0308 event=query_completed message="Список отправлений прочитан" durationMs=12 itemCount=1
+2026-11-20T13:01:38.600Z INFO  service=shipping-app component=Http traceId=f-0308 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:38.700Z INFO  service=shipping-app component=Http traceId=f-0309 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:38.800Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0309 event=query_completed message="Список отправлений прочитан" durationMs=25 itemCount=13
+2026-11-20T13:01:38.900Z INFO  service=shipping-app component=Http traceId=f-0309 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:39.000Z INFO  service=shipping-app component=Heartbeat traceId=- event=application_running message="Процесс приложения работает" uptimeMs=98900
+2026-11-20T13:01:39.100Z INFO  service=shipping-app component=Http traceId=f-0310 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:39.200Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0310 event=query_completed message="Список отправлений прочитан" durationMs=6 itemCount=2
+2026-11-20T13:01:39.300Z INFO  service=shipping-app component=Http traceId=f-0310 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:39.400Z INFO  service=shipping-app component=Http traceId=f-0311 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:39.500Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0311 event=query_completed message="Список отправлений прочитан" durationMs=9 itemCount=14
+2026-11-20T13:01:39.600Z INFO  service=shipping-app component=Http traceId=f-0311 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:39.700Z INFO  service=shipping-app component=Http traceId=f-0312 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:39.800Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0312 event=query_completed message="Список отправлений прочитан" durationMs=58 itemCount=5
+2026-11-20T13:01:39.900Z INFO  service=shipping-app component=Http traceId=f-0312 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:40.000Z INFO  service=shipping-app component=Http traceId=f-0313 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:40.100Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0313 event=query_completed message="Список отправлений прочитан" durationMs=54 itemCount=16
+2026-11-20T13:01:40.200Z INFO  service=shipping-app component=Http traceId=f-0313 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:40.300Z INFO  service=shipping-app component=Http traceId=f-0314 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:40.400Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0314 event=query_completed message="Список отправлений прочитан" durationMs=48 itemCount=19
+2026-11-20T13:01:40.500Z INFO  service=shipping-app component=Http traceId=f-0314 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:40.600Z INFO  service=shipping-app component=Http traceId=f-0315 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:40.700Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0315 event=query_completed message="Список отправлений прочитан" durationMs=62 itemCount=2
+2026-11-20T13:01:40.800Z INFO  service=shipping-app component=Http traceId=f-0315 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:40.900Z INFO  service=shipping-app component=Http traceId=f-0316 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:41.000Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0316 event=query_completed message="Список отправлений прочитан" durationMs=58 itemCount=11
+2026-11-20T13:01:41.100Z INFO  service=shipping-app component=Http traceId=f-0316 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:41.200Z INFO  service=shipping-app component=Http traceId=f-0317 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:41.300Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0317 event=query_completed message="Список отправлений прочитан" durationMs=24 itemCount=2
+2026-11-20T13:01:41.400Z INFO  service=shipping-app component=Http traceId=f-0317 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:41.500Z INFO  service=shipping-app component=Http traceId=f-0318 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:41.600Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0318 event=query_completed message="Список отправлений прочитан" durationMs=39 itemCount=17
+2026-11-20T13:01:41.700Z INFO  service=shipping-app component=Http traceId=f-0318 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:41.800Z INFO  service=shipping-app component=Http traceId=f-0319 event=request_started message="Получен запрос" method="GET" path="/shipments"
+2026-11-20T13:01:41.900Z INFO  service=shipping-app component=ShipmentRepository traceId=f-0319 event=query_completed message="Список отправлений прочитан" durationMs=54 itemCount=8
+2026-11-20T13:01:42.000Z INFO  service=shipping-app component=Http traceId=f-0319 event=request_completed message="Запрос обработан" status=200
+2026-11-20T13:01:42.100Z INFO  service=shipping-app component=Http traceId=f-0320 event=request_completed message="Проверка жизни приложения" method="GET" path="/health" status=200
